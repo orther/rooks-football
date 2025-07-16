@@ -15,10 +15,10 @@
 
 ## Quick Start Guide
 
-### Your U8 Coaching Philosophy
+### Our U8 Coaching Philosophy
 **Ages 5-7 Need:** Games, stories, imagination, self-regulation practice, fun engagement, frequent activity changes, lots of praise
 
-**Your Success Formula:**
+**Our Success Formula:**
 - **Simple > Complex** (5 plays max)
 - **Fun > Perfect** (Engagement over perfection)
 - **Encouragement > Criticism** (5:1 positive to corrective ratio)
@@ -571,7 +571,7 @@ Defense:     X     X    X    X    X     X    X    X
 
 ## Key Success Reminders
 
-### Your Coaching Mantras
+### Our Coaching Mantras
 1. **"Simple and Fun Wins"** - Don't overcomplicate
 2. **"Encouragement Over Perfection"** - Build confidence
 3. **"Safety First, Always"** - Never compromise
@@ -594,7 +594,7 @@ Defense:     X     X    X    X    X     X    X    X
 - **Team working together**
 - **Everyone having fun**
 
-Remember: Your success isn't measured by wins and losses, but by kids who love playing flag football and want to continue playing sports. Focus on fundamentals, fun, and positive experiences, and you'll give your team the best chance to compete and win while building lifelong love of the game.
+Remember: Our success isn't measured by wins and losses, but by kids who love playing flag football and want to continue playing sports. Focus on fundamentals, fun, and positive experiences, and we'll give our team the best chance to compete and win while building lifelong love of the game.
 
 ---
 
@@ -605,7 +605,7 @@ Remember: Your success isn't measured by wins and losses, but by kids who love p
 - **USA Football Coach Planner**: Practice planning with certification
 - **Coach D's Flag Football**: Free video lessons
 
-### Your Existing Documentation
+### Our Existing Documentation
 - **coaching-certification-notes.md**: Complete safety and coaching education
 - **practice-plans.md**: Practice templates and tracking
 - **player-development.md**: Individual progress tracking

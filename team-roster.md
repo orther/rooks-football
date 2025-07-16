@@ -1,10 +1,15 @@
-# Team Roster & Contact Information
+# ![Rooks Logo](rooks-logo.svg) Team Roster & Contact Information
 
 ## Team Details
-- **Team Name**: [Enter team name]
-- **Coach**: [Your name]
+- **Team Name**: Rooks U8 Flag Football
 - **Age Group**: 5-7 years old
-- **Season**: [Enter season/year]
+- **Season**: 2025
+
+## Coaching Staff
+- **Head Coach**: Brandon
+- **Assistant Coach**: Aldo
+- **Assistant Coach**: Zach
+- **Team Mom**: Julie
 
 ## Player Roster
 

@@ -1,5 +1,7 @@
-### ROOKS U8 FLAG FOOTBALL - WEEKLY ATTENDANCE
+### ![Rooks Logo](rooks-logo.svg) ROOKS U8 FLAG FOOTBALL - WEEKLY ATTENDANCE
 **Rooks 2025**
+
+**Coaching Staff:** Brandon (Head Coach), Aldo (Asst. Coach), Zach (Asst. Coach), Julie (Team Mom)
 
 **Week of:** _________________
 

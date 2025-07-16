@@ -7,27 +7,27 @@
 
 ## PAGE 1 - QUICK START GUIDE (Portrait)
 
-### **Your U8 Coaching Philosophy**
+### **Our U8 Coaching Philosophy**
 **Ages 5-7 Need:** Games • Stories • Imagination • Self-regulation • Fun • Frequent changes • Lots of praise
 
-### **Your Success Formula**
+### **Our Success Formula**
 - **Simple > Complex** (5 plays maximum)
 - **Fun > Perfect** (Engagement over perfection)  
 - **Encouragement > Criticism** (5:1 positive to corrective ratio)
 - **Safety First** (Always)
 
-### **Free Resources to Download Now**
-1. **MOJO Sports & NFL FLAG App** - Best youth flag football training app
-2. **USA Football Coach Planner App** - Practice planning with your certification
-3. **Coach D's Flag Football** - Free video lessons for visual learning
+### **Essential Resources**
+1. **Practice Planning** - Use structured 90-minute practice format
+2. **Safety Protocols** - Review coaching certification materials
+3. **Video Learning** - Observe professional flag football techniques online
 
 ### **First Week Checklist**
-- [x] Download coaching apps
+- [x] Review practice structure
 - [ ] Review safety protocols (coaching-certification-notes.md)
 - [ ] Set up equipment (see game-day-checklist.md)
 - [ ] Plan first practice using Week 1 template (Page 7)
 
-### **Your Coaching Mantras**
+### **Our Coaching Mantras**
 1. **"Simple and Fun Wins"** - Don't overcomplicate
 2. **"Encouragement Over Perfection"** - Build confidence
 3. **"Safety First, Always"** - Never compromise
@@ -525,12 +525,12 @@
 - **Team working together**
 - **Everyone having fun**
 
-### **Free Apps & Tools**
-- **MOJO Sports & NFL FLAG App**: Best youth training app
-- **USA Football Coach Planner**: Practice planning with certification
-- **Coach D's Flag Football**: Free video lessons
+### **Additional Resources**
+- **Online Training**: Research flag football techniques and drills
+- **Practice Planning**: Use the 90-minute structured format provided
+- **Video Learning**: Study professional flag football gameplay
 
-### **Your Existing Documentation**
+### **Our Existing Documentation**
 - **coaching-certification-notes.md**: Complete safety and coaching education
 - **practice-plans.md**: Practice templates and tracking
 - **player-development.md**: Individual progress tracking
@@ -538,13 +538,13 @@
 
 ### **Emergency Contacts**
 - **Stop It Now! Helpline**: 1.888.PREVENT
-- **USA Football Support**: usaf@stopitnow.org
+- **Youth Sports Support**: Contact local youth sports organizations
 - **Local Emergency**: 911
 
 ### **Remember**
-Your success isn't measured by wins and losses, but by kids who love playing flag football and want to continue playing sports. Focus on fundamentals, fun, and positive experiences, and you'll give your team the best chance to compete and win while building lifelong love of the game.
+Our success isn't measured by wins and losses, but by kids who love playing flag football and want to continue playing sports. Focus on fundamentals, fun, and positive experiences, and we'll give our team the best chance to compete and win while building lifelong love of the game.
 
-You have excellent foundational knowledge from your USA Football certification. This guide combines that expertise with age-specific strategies for U8 success. Trust the process, stay positive, and focus on fun!
+You have the foundational knowledge needed for successful coaching. This guide provides age-specific strategies for U8 success. Trust the process, stay positive, and focus on fun!
 
 ---
 
