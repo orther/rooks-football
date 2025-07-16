@@ -8,27 +8,36 @@
 
 ## Player Roster
 
-| # | Player Name | Age | Parent/Guardian | Phone | Email | Emergency Contact | Medical Notes |
-|---|-------------|-----|-----------------|-------|--------|------------------|---------------|
-| 1 | | | | | | | |
-| 2 | | | | | | | |
-| 3 | | | | | | | |
-| 4 | | | | | | | |
-| 5 | | | | | | | |
-| 6 | | | | | | | |
-| 7 | | | | | | | |
-| 8 | | | | | | | |
-| 9 | | | | | | | |
-| 10| | | | | | | |
+| # | Player Name | Age | Birth Date | Parent/Guardian | Phone | Email | Emergency Contact | Medical Notes |
+|---|-------------|-----|------------|-----------------|-------|--------|------------------|---------------|
+| 1 | Zian Sompura | 7 | 09/07/2017 | | | | | |
+| 2 | Micah Ramirez | 7 | 03/10/2018 | | | | | |
+| 3 | Logan Nava | 7 | 04/23/2018 | | | | | |
+| 4 | Ryatt Orther | 7 | 06/06/2018 | | | | | |
+| 5 | Ryan Ray | 6 | 10/15/2018 | | | | | |
+| 6 | Hakeem Hamideh | 6 | 03/21/2019 | | | | | |
+| 7 | Ryan Williams | 5 | 10/09/2019 | | | | | |
+| 8 | Zeno Kobayashi | 5 | 11/14/2019 | | | | | |
+| 9 | Hudson Rhodes | 5 | 11/25/2019 | | | | | |
+| 10| Raheem Hamideh | 5 | 02/28/2020 | | | | | |
+| 11| Jesiah Miller | 5 | 05/05/2020 | | | | | |
 
 ## Quick Contact List
 *For easy reference during practices and games*
 
 | Player | Parent Phone | Emergency |
 |--------|-------------|-----------|
-| | | |
-| | | |
-| | | |
+| Zian Sompura | | |
+| Micah Ramirez | | |
+| Logan Nava | | |
+| Ryatt Orther | | |
+| Ryan Ray | | |
+| Hakeem Hamideh | | |
+| Ryan Williams | | |
+| Zeno Kobayashi | | |
+| Hudson Rhodes | | |
+| Raheem Hamideh | | |
+| Jesiah Miller | | |
 
 ## Team Communication
 - **Primary Contact Method**: [Text/Email/App]
