@@ -1,4 +1,4 @@
-# U8 Flag Football Coaching Guide - Print Edition
+# ![Rooks Logo](rooks-logo-v2.svg) U8 Flag Football Coaching Guide - Print Edition
 ## Simple, Reliable Success for First-Time Coaches
 
 *Print Instructions: Pages 1-2 (Portrait), Pages 3-17 (Landscape as noted)*
@@ -151,48 +151,75 @@
 ### **OFFENSIVE PLAYS**
 
 #### **1. THUNDER** (Basic Run)
-**Formation**: Line up behind QB  
+
+![Thunder Basic Run Play](diagrams/embedded/thunder-basic-run.svg)
+
+**Formation**: QB, RB, 2 WR, 4 blockers in line  
 **Action**: QB hands ball to runner  
-**Runner**: Run straight ahead  
-**Teaching Point**: Hold ball with both hands
+**Runner**: Run straight ahead behind blocks  
+**Blockers**: 4 players block defenders at line  
+**Teaching Point**: Hold ball with both hands, stay behind blocks
 
 #### **2. LIGHTNING** (Quick Pass)
-**Formation**: Receiver stands 5 yards away  
+
+![Lightning Quick Pass Play](diagrams/embedded/lightning-quick-pass.svg)
+
+**Formation**: QB, 1 WR at 5 yards, 6 blockers in line  
 **Action**: QB tosses ball underhand to receiver  
-**Receiver**: Catch with both hands, run  
-**Teaching Point**: Eyes on ball, soft hands
+**Receiver**: Catch with both hands, run behind blocks  
+**Blockers**: 6 players create pocket, then downfield blocks  
+**Teaching Point**: Eyes on ball, soft hands, trust blocks
 
 #### **3. RAINBOW** (Long Pass)
-**Formation**: Receiver runs straight ahead  
+
+![Rainbow Long Pass Play](diagrams/embedded/rainbow-long-pass.svg)
+
+**Formation**: QB, 1 WR deep, 6 blockers in line  
 **Action**: QB throws ball where receiver will be  
-**Receiver**: Run and catch in stride  
-**Teaching Point**: Keep running, reach for ball
+**Receiver**: Run deep route, catch in stride  
+**Blockers**: 6 players protect QB, then release downfield  
+**Teaching Point**: Keep running, reach for ball, blocks buy time
 
 #### **4. SNEAKY** (Reverse/Trick Play)
-**Formation**: Normal Thunder setup  
-**Action**: QB fakes handoff, tosses to trailing player  
+
+![Sneaky Reverse Play](diagrams/embedded/sneaky-reverse.svg)
+
+**Formation**: QB, RB, 1 WR trailing, 5 blockers in line  
+**Action**: QB fakes handoff to RB, tosses to trailing WR  
 **Runner**: Take ball and run opposite direction  
-**Teaching Point**: Sell the fake, be patient
+**Blockers**: Sell fake blocks, then adjust for reverse  
+**Teaching Point**: Sell the fake, be patient, trust blocks
 
 #### **5. TEAMWORK** (Pick Play)
-**Formation**: Two receivers close together  
-**Action**: One receiver runs block, other catches  
+
+![Teamwork Pick Play](diagrams/embedded/teamwork-pick-play.svg)
+
+**Formation**: QB, 2 WR close together, 5 blockers in line  
+**Action**: One WR runs pick, other catches behind screen  
 **Receivers**: Work together to get open  
-**Teaching Point**: Help your teammate
+**Blockers**: 5 players protect QB, create pocket  
+**Teaching Point**: Help your teammate, communicate
 
 ### **DEFENSIVE STRATEGY**
 
 #### **Simple Zone Defense**
-**Formation**: 3 defenders across field  
-**Action**: Each defender guards their area  
-**Goal**: Pull flags when ball carrier enters your zone  
-**Teaching Point**: Stay in your area, work together
 
-#### **Basic Flag Pulling**
+![Zone Defense Formation](diagrams/embedded/zone-defense.svg)
+
+**Formation**: 8 defenders - 4 on line, 4 in coverage  
+**Action**: Line defenders rush/contain, coverage defends zones  
+**Goal**: Pull flags when ball carrier enters your zone  
+**Teaching Point**: Stay in your area, communicate, work together
+
+#### **Basic Flag Pulling & Contact Rules**
+
+![Flag Pulling Technique](diagrams/embedded/flag-pulling-technique.svg)
+
 **Approach**: Run to ball carrier with controlled speed  
 **Position**: Get close enough to reach flag  
 **Action**: Grab flag with palm, fingers spread  
-**Teaching Point**: Pull flag, not person
+**Contact Rules**: Light blocking allowed, no tackling  
+**Teaching Point**: Pull flag, not person - contact is for blocking only
 
 ---
 

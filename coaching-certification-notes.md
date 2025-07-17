@@ -214,7 +214,7 @@
 **Key Points**:
 - **Three Key Principles for Age-Appropriate Activity Selection**:
 
-1. **Understand Where Your Athletes Are**:
+1. **Understand Where Our Athletes Are**:
    - Know their age and developmental capabilities
    - Example: 5-year-olds developing foundational hand-eye coordination vs 12-year-olds refining it
    - Assess their football experience and other sports background
@@ -226,7 +226,7 @@
    - Break into small groups by skill level to find appropriate challenge level
    - Find the "sweet spot" of challenge that engages without overwhelming
 
-3. **Give Your Players Voice**:
+3. **Give Our Players Voice**:
    - Ask players which games, activities, and drills they like and don't like
    - Balance incorporating what they need to do (your plans) with what they like to do
    - Include player input in activity selection and planning
@@ -318,7 +318,7 @@
 
 **Age-Specific Development Guidelines**:
 
-**Ages 5-7** (Your Target Group):
+**Ages 5-7** (Our Target Group):
 - **Focus**: Basic Fundamental Movement Skills (body management), Fundamental Athletic Skills, confidence, desire to play football
 - **5 Keys**:
   1. Need lots of games, stories, imagination activation for engagement and focus
@@ -532,7 +532,7 @@
 
 1. **Understanding Teaching Techniques and Activities**: Variety of teaching techniques and types of activities allows you to find different fun and engaging ways to help your players learn football skills.
 
-2. **Understanding Your Athletes**: Understanding your athletes allows you to select and effectively facilitate activities and drills, and provide effective feedback.
+2. **Understanding Our Athletes**: Understanding our athletes allows you to select and effectively facilitate activities and drills, and provide effective feedback.
 
 3. **Building Relationships and Team Culture**: It is important to build relationships and a foundational team culture.
 
@@ -929,9 +929,9 @@
 - Although no team wants to experience emergency, better to be prepared when situations arise
 - Having a plan is important first step, but implementation is crucial
 
-**After Creating Your EAP - Four Essential Steps**:
+**After Creating Our EAP - Four Essential Steps**:
 
-**1. Know Your EAP's Location and How to Activate It**:
+**1. Know Our EAP's Location and How to Activate It**:
 - Ensure you and everyone involved know where EAP is located
 - Make activation process clear for both medical and non-medical emergencies
 - Accessibility is key to effective emergency response

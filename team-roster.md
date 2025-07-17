@@ -1,4 +1,4 @@
-# ![Rooks Logo](rooks-logo.svg) Team Roster & Contact Information
+# ![Rooks Logo](rooks-logo-v2.svg) Team Roster & Contact Information
 
 ## Team Details
 - **Team Name**: Rooks U8 Flag Football

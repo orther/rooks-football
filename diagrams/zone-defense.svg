@@ -1,0 +1,341 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="600" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+  <!-- ==================== DESIGN SYSTEM DEFINITIONS ==================== -->
+  <defs>
+    <!-- PROFESSIONAL GRADIENT SYSTEM -->
+    <linearGradient id="fieldGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#5a8a6b;stop-opacity:1" />
+      <stop offset="30%" style="stop-color:#4a7c59;stop-opacity:1" />
+      <stop offset="70%" style="stop-color:#3e6b4a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2d5035;stop-opacity:1" />
+    </linearGradient>
+    
+    <radialGradient id="fieldSpotlight" cx="50%" cy="30%" r="60%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:0.12" />
+      <stop offset="100%" style="stop-color:#ffffff;stop-opacity:0.02" />
+    </radialGradient>
+    
+    <!-- TEAM BRANDED COLORS -->
+    <linearGradient id="offenseGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f3f4f6;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="defenseGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#ef4444;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#dc2626;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="coverageGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#3b82f6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1d4ed8;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- ZONE BOUNDARY GRADIENTS -->
+    <linearGradient id="zoneGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#3b82f6;stop-opacity:0.15" />
+      <stop offset="100%" style="stop-color:#1d4ed8;stop-opacity:0.08" />
+    </linearGradient>
+    
+    <!-- PROFESSIONAL SHADOW EFFECTS -->
+    <filter id="dropShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="2" dy="4" stdDeviation="4" flood-color="#000000" flood-opacity="0.3"/>
+    </filter>
+    
+    <filter id="softShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="1" dy="2" stdDeviation="2" flood-color="#000000" flood-opacity="0.2"/>
+    </filter>
+    
+    <filter id="textShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="1" dy="1" stdDeviation="1" flood-color="#000000" flood-opacity="0.5"/>
+    </filter>
+    
+    <!-- PROFESSIONAL ARROW MARKERS -->
+    <marker id="rushArrow" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#ef4444" stroke="#dc2626" stroke-width="0.5" filter="url(#softShadow)"/>
+    </marker>
+    
+    <marker id="coverageArrow" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#3b82f6" stroke="#1d4ed8" stroke-width="0.5" filter="url(#softShadow)"/>
+    </marker>
+    
+    <!-- SOPHISTICATED PATTERNS -->
+    <pattern id="fieldPattern" patternUnits="userSpaceOnUse" width="40" height="40" opacity="0.08">
+      <rect width="40" height="40" fill="none"/>
+      <path d="M 0 20 L 40 20 M 20 0 L 20 40" stroke="#ffffff" stroke-width="0.5"/>
+    </pattern>
+  </defs>
+  
+  <!-- ==================== PROFESSIONAL FIELD BACKGROUND ==================== -->
+  <rect width="800" height="600" fill="url(#fieldGradient)" rx="8"/>
+  <rect width="800" height="600" fill="url(#fieldSpotlight)" rx="8"/>
+  <rect width="800" height="600" fill="url(#fieldPattern)" rx="8"/>
+  
+  <!-- ==================== FIELD MARKINGS ==================== -->
+  <g id="fieldMarkings">
+    <!-- Main 50-yard line -->
+    <line x1="0" y1="300" x2="800" y2="300" stroke="#ffffff" stroke-width="3" opacity="0.9" filter="url(#softShadow)"/>
+    
+    <!-- Hash marks -->
+    <line x1="200" y1="0" x2="200" y2="600" stroke="#ffffff" stroke-width="1" opacity="0.6"/>
+    <line x1="400" y1="0" x2="400" y2="600" stroke="#ffffff" stroke-width="1" opacity="0.6"/>
+    <line x1="600" y1="0" x2="600" y2="600" stroke="#ffffff" stroke-width="1" opacity="0.6"/>
+    
+    <!-- Line of Scrimmage -->
+    <line x1="100" y1="300" x2="700" y2="300" stroke="#fbbf24" stroke-width="4" filter="url(#softShadow)"/>
+    <text x="80" y="295" font-family="'Segoe UI', sans-serif" font-size="14" font-weight="700" fill="#fbbf24" filter="url(#textShadow)">LOS</text>
+  </g>
+  
+  <!-- ==================== MAIN TITLE ==================== -->
+  <text x="400" y="50" text-anchor="middle" 
+        font-family="'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif" 
+        font-size="28" font-weight="800" 
+        fill="#ffffff" filter="url(#textShadow)"
+        letter-spacing="1px">
+    8v8 ZONE DEFENSE FORMATION
+  </text>
+  
+  <!-- ==================== OFFENSE (REFERENCE) ==================== -->
+  <g id="offense">
+    <text x="400" y="350" text-anchor="middle" 
+          font-family="'Segoe UI', sans-serif" 
+          font-size="16" font-weight="600" 
+          fill="#9ca3af" opacity="0.8">
+      OFFENSE
+    </text>
+    
+    <!-- Quarterback -->
+    <g transform="translate(400, 380)">
+      <circle cx="0" cy="0" r="18" fill="url(#offenseGradient)" stroke="#d1d5db" stroke-width="2" filter="url(#dropShadow)"/>
+      <text x="0" y="6" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#000000">QB</text>
+    </g>
+    
+    <!-- Offensive Line -->
+    <g transform="translate(280, 320)">
+      <circle cx="0" cy="0" r="14" fill="url(#offenseGradient)" stroke="#d1d5db" stroke-width="2" filter="url(#softShadow)"/>
+      <text x="0" y="5" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="10" font-weight="700" fill="#000000">C</text>
+    </g>
+    <g transform="translate(320, 320)">
+      <circle cx="0" cy="0" r="14" fill="url(#offenseGradient)" stroke="#d1d5db" stroke-width="2" filter="url(#softShadow)"/>
+      <text x="0" y="5" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="10" font-weight="700" fill="#000000">G</text>
+    </g>
+    <g transform="translate(400, 320)">
+      <circle cx="0" cy="0" r="14" fill="url(#offenseGradient)" stroke="#d1d5db" stroke-width="2" filter="url(#softShadow)"/>
+      <text x="0" y="5" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="10" font-weight="700" fill="#000000">C</text>
+    </g>
+    <g transform="translate(480, 320)">
+      <circle cx="0" cy="0" r="14" fill="url(#offenseGradient)" stroke="#d1d5db" stroke-width="2" filter="url(#softShadow)"/>
+      <text x="0" y="5" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="10" font-weight="700" fill="#000000">G</text>
+    </g>
+    <g transform="translate(520, 320)">
+      <circle cx="0" cy="0" r="14" fill="url(#offenseGradient)" stroke="#d1d5db" stroke-width="2" filter="url(#softShadow)"/>
+      <text x="0" y="5" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="10" font-weight="700" fill="#000000">C</text>
+    </g>
+  </g>
+  
+  <!-- ==================== DEFENSE FORMATION ==================== -->
+  <g id="defense">
+    <!-- DEFENSIVE LINE (Rush) -->
+    <g id="rushLine">
+      <text x="120" y="240" 
+            font-family="'Segoe UI', sans-serif" 
+            font-size="16" font-weight="700" 
+            fill="#ef4444" filter="url(#textShadow)">
+        RUSH LINE
+      </text>
+      
+      <!-- D-Line Players -->
+      <g transform="translate(280, 270)">
+        <rect x="-18" y="-18" width="36" height="36" fill="url(#defenseGradient)" rx="4" filter="url(#dropShadow)"/>
+        <text x="0" y="6" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#ffffff">D1</text>
+        <text x="0" y="-30" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="10" font-weight="600" fill="#ef4444">RUSH</text>
+      </g>
+      
+      <g transform="translate(350, 270)">
+        <rect x="-18" y="-18" width="36" height="36" fill="url(#defenseGradient)" rx="4" filter="url(#dropShadow)"/>
+        <text x="0" y="6" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#ffffff">D2</text>
+        <text x="0" y="-30" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="10" font-weight="600" fill="#ef4444">RUSH</text>
+      </g>
+      
+      <g transform="translate(450, 270)">
+        <rect x="-18" y="-18" width="36" height="36" fill="url(#defenseGradient)" rx="4" filter="url(#dropShadow)"/>
+        <text x="0" y="6" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#ffffff">D3</text>
+        <text x="0" y="-30" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="10" font-weight="600" fill="#ef4444">RUSH</text>
+      </g>
+      
+      <g transform="translate(520, 270)">
+        <rect x="-18" y="-18" width="36" height="36" fill="url(#defenseGradient)" rx="4" filter="url(#dropShadow)"/>
+        <text x="0" y="6" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#ffffff">D4</text>
+        <text x="0" y="-30" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="10" font-weight="600" fill="#ef4444">RUSH</text>
+      </g>
+      
+      <!-- Rush arrows -->
+      <path d="M 280 288 L 280 320" stroke="#ef4444" stroke-width="3" fill="none" marker-end="url(#rushArrow)" filter="url(#softShadow)"/>
+      <path d="M 350 288 L 350 320" stroke="#ef4444" stroke-width="3" fill="none" marker-end="url(#rushArrow)" filter="url(#softShadow)"/>
+      <path d="M 450 288 L 450 320" stroke="#ef4444" stroke-width="3" fill="none" marker-end="url(#rushArrow)" filter="url(#softShadow)"/>
+      <path d="M 520 288 L 520 320" stroke="#ef4444" stroke-width="3" fill="none" marker-end="url(#rushArrow)" filter="url(#softShadow)"/>
+    </g>
+    
+    <!-- COVERAGE ZONE DEFENDERS -->
+    <g id="coverage">
+      <text x="120" y="140" 
+            font-family="'Segoe UI', sans-serif" 
+            font-size="16" font-weight="700" 
+            fill="#3b82f6" filter="url(#textShadow)">
+        ZONE COVERAGE
+      </text>
+      
+      <!-- Coverage Players -->
+      <g transform="translate(200, 180)">
+        <rect x="-20" y="-20" width="40" height="40" fill="url(#coverageGradient)" rx="6" filter="url(#dropShadow)"/>
+        <text x="0" y="6" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#ffffff">C1</text>
+        <text x="0" y="-35" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="10" font-weight="600" fill="#3b82f6">LEFT</text>
+      </g>
+      
+      <g transform="translate(320, 180)">
+        <rect x="-20" y="-20" width="40" height="40" fill="url(#coverageGradient)" rx="6" filter="url(#dropShadow)"/>
+        <text x="0" y="6" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#ffffff">C2</text>
+        <text x="0" y="-35" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="10" font-weight="600" fill="#3b82f6">MID-L</text>
+      </g>
+      
+      <g transform="translate(480, 180)">
+        <rect x="-20" y="-20" width="40" height="40" fill="url(#coverageGradient)" rx="6" filter="url(#dropShadow)"/>
+        <text x="0" y="6" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#ffffff">C3</text>
+        <text x="0" y="-35" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="10" font-weight="600" fill="#3b82f6">MID-R</text>
+      </g>
+      
+      <g transform="translate(600, 180)">
+        <rect x="-20" y="-20" width="40" height="40" fill="url(#coverageGradient)" rx="6" filter="url(#dropShadow)"/>
+        <text x="0" y="6" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#ffffff">C4</text>
+        <text x="0" y="-35" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="10" font-weight="600" fill="#3b82f6">RIGHT</text>
+      </g>
+    </g>
+  </g>
+  
+  <!-- ==================== PROFESSIONAL ZONE BOUNDARIES ==================== -->
+  <g id="zoneBoundaries">
+    <!-- Left Zone -->
+    <rect x="100" y="80" width="150" height="220" fill="url(#zoneGradient)" 
+          stroke="#3b82f6" stroke-width="2" stroke-dasharray="8,4" 
+          rx="6" filter="url(#softShadow)"/>
+    <text x="175" y="105" text-anchor="middle" 
+          font-family="'Segoe UI', sans-serif" 
+          font-size="14" font-weight="700" 
+          fill="#3b82f6" filter="url(#textShadow)">
+      LEFT ZONE
+    </text>
+    
+    <!-- Mid-Left Zone -->
+    <rect x="250" y="80" width="150" height="220" fill="url(#zoneGradient)" 
+          stroke="#3b82f6" stroke-width="2" stroke-dasharray="8,4" 
+          rx="6" filter="url(#softShadow)"/>
+    <text x="325" y="105" text-anchor="middle" 
+          font-family="'Segoe UI', sans-serif" 
+          font-size="14" font-weight="700" 
+          fill="#3b82f6" filter="url(#textShadow)">
+      MID-LEFT
+    </text>
+    
+    <!-- Mid-Right Zone -->
+    <rect x="400" y="80" width="150" height="220" fill="url(#zoneGradient)" 
+          stroke="#3b82f6" stroke-width="2" stroke-dasharray="8,4" 
+          rx="6" filter="url(#softShadow)"/>
+    <text x="475" y="105" text-anchor="middle" 
+          font-family="'Segoe UI', sans-serif" 
+          font-size="14" font-weight="700" 
+          fill="#3b82f6" filter="url(#textShadow)">
+      MID-RIGHT
+    </text>
+    
+    <!-- Right Zone -->
+    <rect x="550" y="80" width="150" height="220" fill="url(#zoneGradient)" 
+          stroke="#3b82f6" stroke-width="2" stroke-dasharray="8,4" 
+          rx="6" filter="url(#softShadow)"/>
+    <text x="625" y="105" text-anchor="middle" 
+          font-family="'Segoe UI', sans-serif" 
+          font-size="14" font-weight="700" 
+          fill="#3b82f6" filter="url(#textShadow)">
+      RIGHT ZONE
+    </text>
+  </g>
+  
+  <!-- ==================== PROFESSIONAL STRATEGY SECTION ==================== -->
+  <g id="strategySection">
+    <rect x="50" y="420" width="700" height="140" fill="#000000" fill-opacity="0.4" rx="8" filter="url(#softShadow)"/>
+    
+    <text x="70" y="445" 
+          font-family="'Segoe UI', sans-serif" 
+          font-size="18" font-weight="700" 
+          fill="#fbbf24" filter="url(#textShadow)">
+      ZONE DEFENSE STRATEGY
+    </text>
+    
+    <!-- Rush Line Instructions -->
+    <g transform="translate(70, 465)">
+      <text x="0" y="0" 
+            font-family="'Segoe UI', sans-serif" 
+            font-size="14" font-weight="700" 
+            fill="#ef4444">
+        RUSH LINE (4 defenders):
+      </text>
+      <text x="0" y="18" 
+            font-family="'Segoe UI', sans-serif" 
+            font-size="12" font-weight="400" 
+            fill="#ffffff">
+        • Rush the QB or contain running plays
+      </text>
+      <text x="0" y="36" 
+            font-family="'Segoe UI', sans-serif" 
+            font-size="12" font-weight="400" 
+            fill="#ffffff">
+        • Stay in your gap, don't over-pursue
+      </text>
+      <text x="0" y="54" 
+            font-family="'Segoe UI', sans-serif" 
+            font-size="12" font-weight="400" 
+            fill="#ffffff">
+        • Pull flags in your area
+      </text>
+    </g>
+    
+    <!-- Coverage Instructions -->
+    <g transform="translate(420, 465)">
+      <text x="0" y="0" 
+            font-family="'Segoe UI', sans-serif" 
+            font-size="14" font-weight="700" 
+            fill="#3b82f6">
+        ZONE COVERAGE (4 defenders):
+      </text>
+      <text x="0" y="18" 
+            font-family="'Segoe UI', sans-serif" 
+            font-size="12" font-weight="400" 
+            fill="#ffffff">
+        • Cover your assigned zone
+      </text>
+      <text x="0" y="36" 
+            font-family="'Segoe UI', sans-serif" 
+            font-size="12" font-weight="400" 
+            fill="#ffffff">
+        • Stay in position, don't chase
+      </text>
+      <text x="0" y="54" 
+            font-family="'Segoe UI', sans-serif" 
+            font-size="12" font-weight="400" 
+            fill="#ffffff">
+        • Communicate with teammates
+      </text>
+    </g>
+    
+    <!-- Key Communication -->
+    <text x="400" y="555" text-anchor="middle" 
+          font-family="'Segoe UI', sans-serif" 
+          font-size="14" font-weight="700" 
+          fill="#fbbf24" filter="url(#textShadow)">
+      KEY: COMMUNICATION & TEAMWORK
+    </text>
+  </g>
+  
+  <!-- ==================== ACCESSIBILITY TITLE ==================== -->
+  <title>Zone Defense Formation Diagram</title>
+  <desc>8v8 zone defense formation showing rush line and coverage zones with player positions and responsibilities</desc>
+</svg>

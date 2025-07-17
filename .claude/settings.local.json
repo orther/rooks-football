@@ -1,10 +1,16 @@
 {
   "permissions": {
     "allow": [
-      "Bash(find:*)",
+      "Bash(brew install:*)",
       "Bash(ls:*)",
+      "Bash(pandoc:*)",
+      "Bash(python3:*)",
+      "Bash(./generate-pdfs.sh:*)",
       "Bash(git add:*)",
-      "Bash(git commit:*)"
+      "Bash(find:*)",
+      "Bash(grep:*)",
+      "mcp__context7__get-library-docs",
+      "mcp__context7__resolve-library-id"
     ],
     "deny": []
   }

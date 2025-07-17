@@ -1,0 +1,390 @@
+/* ==================== ROOKS FOOTBALL DESIGN SYSTEM ==================== */
+
+/* PROFESSIONAL TYPOGRAPHY SYSTEM */
+:root {
+  /* Font Families */
+  --font-primary: 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+  --font-monospace: 'SF Mono', 'Monaco', 'Cascadia Code', 'Roboto Mono', monospace;
+  
+  /* Font Sizes - Based on 8px grid */
+  --font-size-hero: 32px;        /* Main titles */
+  --font-size-h1: 24px;          /* Section headers */
+  --font-size-h2: 20px;          /* Subsection headers */
+  --font-size-h3: 18px;          /* Component headers */
+  --font-size-body: 14px;        /* Body text */
+  --font-size-label: 12px;       /* Player labels */
+  --font-size-annotation: 10px;  /* Annotations */
+  --font-size-small: 8px;        /* Small text */
+  
+  /* Font Weights */
+  --font-weight-black: 800;
+  --font-weight-bold: 700;
+  --font-weight-semibold: 600;
+  --font-weight-medium: 500;
+  --font-weight-regular: 400;
+  
+  /* Letter Spacing */
+  --letter-spacing-tight: -0.5px;
+  --letter-spacing-normal: 0px;
+  --letter-spacing-wide: 0.5px;
+  --letter-spacing-wider: 1px;
+}
+
+/* PROFESSIONAL COLOR SYSTEM */
+:root {
+  /* Primary Brand Colors */
+  --color-primary: #fbbf24;
+  --color-primary-dark: #f59e0b;
+  --color-primary-light: #fde68a;
+  
+  /* Secondary Brand Colors */
+  --color-secondary: #22d3ee;
+  --color-secondary-dark: #0891b2;
+  --color-secondary-light: #67e8f9;
+  
+  /* Team Colors */
+  --color-offense: #ffffff;
+  --color-offense-dark: #f0f0f0;
+  --color-offense-stroke: #d1d5db;
+  
+  --color-defense: #dc2626;
+  --color-defense-dark: #b91c1c;
+  --color-defense-light: #ef4444;
+  
+  /* Field Colors */
+  --color-field-primary: #4a7c59;
+  --color-field-dark: #3e6b4a;
+  --color-field-darker: #2d5035;
+  --color-field-light: #5a8a6b;
+  
+  /* Neutral Colors */
+  --color-white: #ffffff;
+  --color-black: #000000;
+  --color-gray-50: #f9fafb;
+  --color-gray-100: #f3f4f6;
+  --color-gray-200: #e5e7eb;
+  --color-gray-300: #d1d5db;
+  --color-gray-400: #9ca3af;
+  --color-gray-500: #6b7280;
+  --color-gray-600: #4b5563;
+  --color-gray-700: #374151;
+  --color-gray-800: #1f2937;
+  --color-gray-900: #111827;
+  
+  /* Semantic Colors */
+  --color-success: #059669;
+  --color-success-dark: #047857;
+  --color-warning: #d97706;
+  --color-warning-dark: #b45309;
+  --color-error: #dc2626;
+  --color-error-dark: #b91c1c;
+  
+  /* Special Colors */
+  --color-ball: #8b4513;
+  --color-ball-dark: #654321;
+  --color-line-scrimmage: #fbbf24;
+  --color-field-lines: #ffffff;
+}
+
+/* GRID SYSTEM */
+:root {
+  /* Base Grid Unit */
+  --grid-unit: 8px;
+  
+  /* Spacing Scale */
+  --spacing-xs: calc(var(--grid-unit) * 0.5);  /* 4px */
+  --spacing-sm: var(--grid-unit);              /* 8px */
+  --spacing-md: calc(var(--grid-unit) * 2);    /* 16px */
+  --spacing-lg: calc(var(--grid-unit) * 3);    /* 24px */
+  --spacing-xl: calc(var(--grid-unit) * 4);    /* 32px */
+  --spacing-2xl: calc(var(--grid-unit) * 6);   /* 48px */
+  --spacing-3xl: calc(var(--grid-unit) * 8);   /* 64px */
+  
+  /* Player Dimensions */
+  --player-size-sm: calc(var(--grid-unit) * 2);    /* 16px */
+  --player-size-md: calc(var(--grid-unit) * 3);    /* 24px */
+  --player-size-lg: calc(var(--grid-unit) * 5);    /* 40px */
+  
+  /* Border Radius */
+  --border-radius-sm: 2px;
+  --border-radius-md: 4px;
+  --border-radius-lg: 8px;
+  --border-radius-xl: 12px;
+  --border-radius-full: 50%;
+  
+  /* Stroke Widths */
+  --stroke-thin: 1px;
+  --stroke-medium: 2px;
+  --stroke-thick: 3px;
+  --stroke-extra-thick: 4px;
+}
+
+/* SHADOW SYSTEM */
+:root {
+  /* Shadow Definitions */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.2);
+  --shadow-md: 0 2px 4px 0 rgba(0, 0, 0, 0.3);
+  --shadow-lg: 0 4px 8px 0 rgba(0, 0, 0, 0.25);
+  --shadow-xl: 0 8px 16px 0 rgba(0, 0, 0, 0.2);
+  
+  /* Text Shadow */
+  --text-shadow-sm: 1px 1px 1px rgba(0, 0, 0, 0.4);
+  --text-shadow-md: 1px 1px 2px rgba(0, 0, 0, 0.5);
+  --text-shadow-lg: 2px 2px 4px rgba(0, 0, 0, 0.6);
+}
+
+/* OPACITY SYSTEM */
+:root {
+  --opacity-disabled: 0.5;
+  --opacity-subtle: 0.7;
+  --opacity-medium: 0.8;
+  --opacity-visible: 0.9;
+  --opacity-full: 1.0;
+}
+
+/* ANIMATION SYSTEM */
+:root {
+  --transition-fast: 0.15s ease-out;
+  --transition-normal: 0.3s ease-out;
+  --transition-slow: 0.5s ease-out;
+  
+  --easing-linear: linear;
+  --easing-ease: ease;
+  --easing-ease-in: ease-in;
+  --easing-ease-out: ease-out;
+  --easing-ease-in-out: ease-in-out;
+}
+
+/* COMPONENT STYLES */
+
+/* Player Components */
+.player-offense {
+  fill: var(--color-offense);
+  stroke: var(--color-offense-stroke);
+  stroke-width: var(--stroke-medium);
+  filter: url(#dropShadow);
+}
+
+.player-defense {
+  fill: var(--color-defense);
+  stroke: var(--color-defense-dark);
+  stroke-width: var(--stroke-medium);
+  filter: url(#dropShadow);
+}
+
+.player-special {
+  fill: var(--color-success);
+  stroke: var(--color-success-dark);
+  stroke-width: var(--stroke-medium);
+  filter: url(#dropShadow);
+}
+
+/* Text Styles */
+.text-hero {
+  font-family: var(--font-primary);
+  font-size: var(--font-size-hero);
+  font-weight: var(--font-weight-black);
+  letter-spacing: var(--letter-spacing-wider);
+  fill: var(--color-white);
+  filter: url(#textShadow);
+}
+
+.text-title {
+  font-family: var(--font-primary);
+  font-size: var(--font-size-h1);
+  font-weight: var(--font-weight-bold);
+  letter-spacing: var(--letter-spacing-wide);
+  fill: var(--color-primary);
+  filter: url(#textShadow);
+}
+
+.text-subtitle {
+  font-family: var(--font-primary);
+  font-size: var(--font-size-h2);
+  font-weight: var(--font-weight-semibold);
+  letter-spacing: var(--letter-spacing-normal);
+  fill: var(--color-gray-200);
+  opacity: var(--opacity-visible);
+}
+
+.text-body {
+  font-family: var(--font-primary);
+  font-size: var(--font-size-body);
+  font-weight: var(--font-weight-regular);
+  fill: var(--color-white);
+  opacity: var(--opacity-medium);
+}
+
+.text-label {
+  font-family: var(--font-primary);
+  font-size: var(--font-size-label);
+  font-weight: var(--font-weight-bold);
+  fill: var(--color-black);
+}
+
+.text-annotation {
+  font-family: var(--font-primary);
+  font-size: var(--font-size-annotation);
+  font-weight: var(--font-weight-medium);
+  fill: var(--color-gray-400);
+}
+
+.text-number {
+  font-family: var(--font-monospace);
+  font-size: var(--font-size-body);
+  font-weight: var(--font-weight-semibold);
+  fill: var(--color-white);
+}
+
+/* Arrow Styles */
+.arrow-primary {
+  stroke: var(--color-primary);
+  stroke-width: var(--stroke-extra-thick);
+  fill: none;
+  marker-end: url(#primaryArrow);
+  filter: url(#softShadow);
+}
+
+.arrow-secondary {
+  stroke: var(--color-secondary);
+  stroke-width: var(--stroke-thick);
+  fill: none;
+  marker-end: url(#secondaryArrow);
+  stroke-dasharray: 8, 4;
+  filter: url(#softShadow);
+}
+
+.arrow-defense {
+  stroke: var(--color-defense);
+  stroke-width: var(--stroke-thick);
+  fill: none;
+  marker-end: url(#defenseArrow);
+  filter: url(#softShadow);
+}
+
+/* Field Styles */
+.field-background {
+  fill: url(#fieldGradient);
+}
+
+.field-spotlight {
+  fill: url(#fieldSpotlight);
+}
+
+.field-pattern {
+  fill: url(#fieldPattern);
+}
+
+.field-lines {
+  stroke: var(--color-field-lines);
+  stroke-width: var(--stroke-medium);
+  opacity: var(--opacity-visible);
+}
+
+.field-yard-lines {
+  stroke: var(--color-field-lines);
+  stroke-width: var(--stroke-thin);
+  opacity: var(--opacity-subtle);
+}
+
+.line-of-scrimmage {
+  stroke: var(--color-line-scrimmage);
+  stroke-width: var(--stroke-thick);
+  filter: url(#softShadow);
+}
+
+/* Utility Classes */
+.shadow-sm { filter: url(#softShadow); }
+.shadow-md { filter: url(#dropShadow); }
+
+.opacity-50 { opacity: var(--opacity-disabled); }
+.opacity-70 { opacity: var(--opacity-subtle); }
+.opacity-80 { opacity: var(--opacity-medium); }
+.opacity-90 { opacity: var(--opacity-visible); }
+
+.border-radius-sm { rx: var(--border-radius-sm); }
+.border-radius-md { rx: var(--border-radius-md); }
+.border-radius-lg { rx: var(--border-radius-lg); }
+
+/* RESPONSIVE DESIGN */
+
+/* For print media */
+@media print {
+  :root {
+    --shadow-sm: none;
+    --shadow-md: none;
+    --shadow-lg: none;
+    --shadow-xl: none;
+    --text-shadow-sm: none;
+    --text-shadow-md: none;
+    --text-shadow-lg: none;
+  }
+  
+  .shadow-sm, .shadow-md { filter: none; }
+}
+
+/* For high contrast mode */
+@media (prefers-contrast: high) {
+  :root {
+    --color-offense: #000000;
+    --color-offense-stroke: #ffffff;
+    --color-defense: #ffffff;
+    --color-defense-dark: #000000;
+    --color-field-primary: #000000;
+    --color-field-lines: #ffffff;
+  }
+}
+
+/* For reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --transition-fast: 0s;
+    --transition-normal: 0s;
+    --transition-slow: 0s;
+  }
+}
+
+/* ACCESSIBILITY ENHANCEMENTS */
+
+/* Screen reader only content */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Focus styles for interactive elements */
+.focusable:focus {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+  .player-offense {
+    fill: var(--color-black);
+    stroke: var(--color-white);
+    stroke-width: var(--stroke-thick);
+  }
+  
+  .player-defense {
+    fill: var(--color-white);
+    stroke: var(--color-black);
+    stroke-width: var(--stroke-thick);
+  }
+  
+  .field-background {
+    fill: var(--color-white);
+  }
+  
+  .field-lines {
+    stroke: var(--color-black);
+    stroke-width: var(--stroke-thick);
+  }
+}

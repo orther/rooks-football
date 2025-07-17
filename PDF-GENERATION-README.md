@@ -186,4 +186,4 @@ rooks-football/
 
 ---
 
-**Remember**: Your success isn't measured by wins and losses, but by kids who love playing flag football and want to continue playing sports. Focus on fundamentals, fun, and positive experiences!
+**Remember**: Our success isn't measured by wins and losses, but by kids who love playing flag football and want to continue playing sports. Focus on fundamentals, fun, and positive experiences!

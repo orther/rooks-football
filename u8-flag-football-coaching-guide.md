@@ -1,4 +1,4 @@
-# U8 Flag Football Coaching Guide
+# ![Rooks Logo](rooks-logo-v2.svg) U8 Flag Football Coaching Guide
 ## Simple, Reliable Success for First-Time Coaches
 
 ### Table of Contents
@@ -180,15 +180,10 @@
 ### Offensive Plays
 
 #### 1. **Thunder** (Basic Run)
-```
-Offense:     WR    B    B    B    B    WR
-            (go)  (block) (block) (block) (block) (go)
-                         QB
-                         RB→→→→→ (run through gap)
 
-Defense:     X     X    X    X    X     X    X    X
-            (rush) (rush) (rush) (rush) (cover) (cover) (cover) (cover)
-```
+![Thunder Basic Run Play](diagrams/embedded/thunder-basic-run.svg)
+
+*Professional diagram showing 8v8 formation with blocking assignments and defensive positioning.*
 - **Formation**: QB, RB, 2 WR, 4 blockers in line
 - **Action**: QB hands ball to runner
 - **Runner**: Run straight ahead behind blocks
@@ -196,17 +191,10 @@ Defense:     X     X    X    X    X     X    X    X
 - **Teaching Point**: Hold ball with both hands, stay behind blocks
 
 #### 2. **Lightning** (Quick Pass)
-```
-Offense:     B    B    B    B    B    B
-            (pocket) (pocket) (pocket) (pocket) (pocket) (pocket)
-                         QB
-                          ↓
-                         WR (catch at 5 yards)
-                         ↓→→→→→ (run after catch)
 
-Defense:     X     X    X    X    X     X    X    X
-            (rush) (rush) (rush) (rush) (cover) (cover) (cover) (cover)
-```
+![Lightning Quick Pass Play](diagrams/embedded/lightning-quick-pass.svg)
+
+*Professional diagram showing quick passing formation with pocket protection and downfield blocking.*
 - **Formation**: QB, 1 WR at 5 yards, 6 blockers in line
 - **Action**: QB tosses ball underhand to receiver
 - **Receiver**: Catch with both hands, run behind blocks
@@ -214,19 +202,10 @@ Defense:     X     X    X    X    X     X    X    X
 - **Teaching Point**: Eyes on ball, soft hands, trust blocks
 
 #### 3. **Rainbow** (Long Pass)
-```
-Offense:     B    B    B    B    B    B
-            (protect) (protect) (protect) (protect) (protect) (protect)
-                         QB
-                          ↑
-                         WR (runs deep)
-                         ↑
-                         ↑ (catch in stride)
-                         ↑
 
-Defense:     X     X    X    X    X     X    X    X
-            (rush) (rush) (rush) (rush) (cover) (cover) (cover) (cover)
-```
+![Rainbow Long Pass Play](diagrams/embedded/rainbow-long-pass.svg)
+
+*Professional diagram showing deep passing formation with extended protection and timing routes.*
 - **Formation**: QB, 1 WR deep, 6 blockers in line
 - **Action**: QB throws ball where receiver will be
 - **Receiver**: Run deep route, catch in stride
@@ -234,16 +213,10 @@ Defense:     X     X    X    X    X     X    X    X
 - **Teaching Point**: Keep running, reach for ball, blocks buy time
 
 #### 4. **Sneaky** (Reverse/Trick Play)
-```
-Offense:     B    B    B    B    B         WR
-            (fake) (fake) (fake) (fake) (fake)     (trailing)
-                         QB
-                   RB→→→ (fake run)
-                   ←←←←←←←←←← (real run)
 
-Defense:     X     X    X    X    X     X    X    X
-            (rush) (rush) (rush) (rush) (cover) (cover) (cover) (cover)
-```
+![Sneaky Reverse Play](diagrams/embedded/sneaky-reverse.svg)
+
+*Professional diagram showing misdirection play with fake handoff and reverse action.*
 - **Formation**: QB, RB, 1 WR trailing, 5 blockers in line
 - **Action**: QB fakes handoff to RB, tosses to trailing WR
 - **Runner**: Take ball and run opposite direction
@@ -251,17 +224,10 @@ Defense:     X     X    X    X    X     X    X    X
 - **Teaching Point**: Sell the fake, be patient, trust blocks
 
 #### 5. **Teamwork** (Pick Play)
-```
-Offense:     B    B    B    B    B
-            (pocket) (pocket) (pocket) (pocket) (pocket)
-                         QB
-                          ↓
-                    WR1--WR2 (pick/screen)
-                         ↓→→→→→ (catch behind pick)
 
-Defense:     X     X    X    X    X     X    X    X
-            (rush) (rush) (rush) (rush) (cover) (cover) (cover) (cover)
-```
+![Teamwork Pick Play](diagrams/embedded/teamwork-pick-play.svg)
+
+*Professional diagram showing coordinated receiver play with pick/screen action.*
 - **Formation**: QB, 2 WR close together, 5 blockers in line
 - **Action**: One WR runs pick, other catches behind screen
 - **Receivers**: Work together to get open
@@ -271,12 +237,22 @@ Defense:     X     X    X    X    X     X    X    X
 ### Defensive Strategy
 
 #### Simple Zone Defense
+
+![Zone Defense Formation](diagrams/embedded/zone-defense.svg)
+
+*Professional diagram showing 8v8 zone defense with coverage responsibilities.*
+
 - **Formation**: 8 defenders - 4 on line, 4 in coverage
 - **Action**: Line defenders rush/contain, coverage defends zones
 - **Goal**: Pull flags when ball carrier enters your zone
 - **Teaching Point**: Stay in your area, communicate, work together
 
 #### Basic Flag Pulling & Contact Rules
+
+![Flag Pulling Technique](diagrams/embedded/flag-pulling-technique.svg)
+
+*Professional diagram showing proper flag pulling technique and contact rules.*
+
 - **Approach**: Run to ball carrier with controlled speed
 - **Position**: Get close enough to reach flag
 - **Action**: Grab flag with palm, fingers spread

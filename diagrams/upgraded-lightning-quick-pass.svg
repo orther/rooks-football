@@ -1,0 +1,382 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="600" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+  <title>LIGHTNING - Quick Pass Play Diagram</title>
+  <desc>Professional football play diagram showing quick pass from quarterback to receiver with blocking scheme</desc>
+  
+  <!-- ==================== DESIGN SYSTEM DEFINITIONS ==================== -->
+  <defs>
+    <!-- PROFESSIONAL GRADIENT SYSTEM -->
+    <linearGradient id="fieldGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#5a8a6b;stop-opacity:1" />
+      <stop offset="30%" style="stop-color:#4a7c59;stop-opacity:1" />
+      <stop offset="70%" style="stop-color:#3e6b4a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2d5035;stop-opacity:1" />
+    </linearGradient>
+    
+    <radialGradient id="fieldSpotlight" cx="50%" cy="30%" r="60%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:0.15" />
+      <stop offset="100%" style="stop-color:#ffffff;stop-opacity:0.02" />
+    </radialGradient>
+    
+    <linearGradient id="offenseGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f0f0f0;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="defenseGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#dc2626;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#b91c1c;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="primaryActionGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#fbbf24;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f59e0b;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="secondaryActionGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#22d3ee;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0891b2;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- PROFESSIONAL SHADOW EFFECTS -->
+    <filter id="dropShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="2" dy="4" stdDeviation="3" flood-color="#000000" flood-opacity="0.3"/>
+    </filter>
+    
+    <filter id="softShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="1" dy="2" stdDeviation="2" flood-color="#000000" flood-opacity="0.2"/>
+    </filter>
+    
+    <filter id="textShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="1" dy="1" stdDeviation="1" flood-color="#000000" flood-opacity="0.4"/>
+    </filter>
+    
+    <!-- PROFESSIONAL ARROW MARKERS -->
+    <marker id="primaryArrow" markerWidth="14" markerHeight="10" refX="12" refY="5" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 14 5, 0 10" fill="#fbbf24" stroke="#f59e0b" stroke-width="0.5" filter="url(#softShadow)"/>
+    </marker>
+    
+    <marker id="secondaryArrow" markerWidth="12" markerHeight="8" refX="10" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 12 4, 0 8" fill="#22d3ee" stroke="#0891b2" stroke-width="0.5" filter="url(#softShadow)"/>
+    </marker>
+    
+    <marker id="defenseArrow" markerWidth="10" markerHeight="6" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 10 3, 0 6" fill="#dc2626" stroke="#b91c1c" stroke-width="0.5" filter="url(#softShadow)"/>
+    </marker>
+    
+    <!-- SOPHISTICATED PATTERNS -->
+    <pattern id="fieldPattern" patternUnits="userSpaceOnUse" width="40" height="40" opacity="0.08">
+      <rect width="40" height="40" fill="none"/>
+      <path d="M 0 20 L 40 20 M 20 0 L 20 40" stroke="#ffffff" stroke-width="0.5"/>
+    </pattern>
+  </defs>
+  
+  <!-- ==================== FIELD BACKGROUND ==================== -->
+  <g id="field">
+    <rect width="800" height="600" fill="url(#fieldGradient)" rx="8"/>
+    <rect width="800" height="600" fill="url(#fieldSpotlight)" rx="8"/>
+    <rect width="800" height="600" fill="url(#fieldPattern)" rx="8"/>
+    
+    <!-- Field markings with professional styling -->
+    <g id="fieldLines" stroke="#ffffff" stroke-width="2" opacity="0.9">
+      <line x1="0" y1="300" x2="800" y2="300"/> <!-- 50-yard line -->
+      <line x1="200" y1="0" x2="200" y2="600" stroke-width="1" opacity="0.6"/> <!-- 25-yard line -->
+      <line x1="400" y1="0" x2="400" y2="600" stroke-width="1" opacity="0.6"/> <!-- 50-yard line -->
+      <line x1="600" y1="0" x2="600" y2="600" stroke-width="1" opacity="0.6"/> <!-- 75-yard line -->
+    </g>
+  </g>
+  
+  <!-- ==================== TITLE AND HEADER ==================== -->
+  <g id="header">
+    <text x="400" y="48" text-anchor="middle" 
+          font-family="'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif" 
+          font-size="28" font-weight="800" 
+          fill="#ffffff" filter="url(#textShadow)"
+          letter-spacing="1px">
+      LIGHTNING - Quick Pass Play
+    </text>
+    
+    <text x="400" y="72" text-anchor="middle" 
+          font-family="'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif" 
+          font-size="16" font-weight="600" 
+          fill="#e5e7eb" opacity="0.9"
+          letter-spacing="0.5px">
+      Fast execution, timing-based passing attack
+    </text>
+  </g>
+  
+  <!-- ==================== LINE OF SCRIMMAGE ==================== -->
+  <g id="lineOfScrimmage">
+    <line x1="100" y1="300" x2="700" y2="300" stroke="#fbbf24" stroke-width="4" filter="url(#softShadow)"/>
+    <text x="70" y="295" 
+          font-family="'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif" 
+          font-size="14" font-weight="700" 
+          fill="#fbbf24" filter="url(#textShadow)">
+      LOS
+    </text>
+  </g>
+  
+  <!-- ==================== OFFENSIVE PLAYERS ==================== -->
+  <g id="offense">
+    
+    <!-- Offensive Line (6 blockers) -->
+    <g id="offensiveLine">
+      <!-- Left Guard -->
+      <g transform="translate(250, 330)">
+        <circle cx="0" cy="0" r="20" fill="url(#offenseGradient)" stroke="#d1d5db" stroke-width="2" filter="url(#dropShadow)"/>
+        <text x="0" y="6" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#000000">LG</text>
+        <text x="0" y="40" text-anchor="middle" font-family="'SF Mono', monospace" font-size="10" font-weight="600" fill="#ffffff">1</text>
+      </g>
+      
+      <!-- Center -->
+      <g transform="translate(300, 330)">
+        <circle cx="0" cy="0" r="20" fill="url(#offenseGradient)" stroke="#d1d5db" stroke-width="2" filter="url(#dropShadow)"/>
+        <text x="0" y="6" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#000000">C</text>
+        <text x="0" y="40" text-anchor="middle" font-family="'SF Mono', monospace" font-size="10" font-weight="600" fill="#ffffff">2</text>
+      </g>
+      
+      <!-- Right Guard -->
+      <g transform="translate(350, 330)">
+        <circle cx="0" cy="0" r="20" fill="url(#offenseGradient)" stroke="#d1d5db" stroke-width="2" filter="url(#dropShadow)"/>
+        <text x="0" y="6" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#000000">RG</text>
+        <text x="0" y="40" text-anchor="middle" font-family="'SF Mono', monospace" font-size="10" font-weight="600" fill="#ffffff">3</text>
+      </g>
+      
+      <!-- Right Tackle -->
+      <g transform="translate(400, 330)">
+        <circle cx="0" cy="0" r="20" fill="url(#offenseGradient)" stroke="#d1d5db" stroke-width="2" filter="url(#dropShadow)"/>
+        <text x="0" y="6" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#000000">RT</text>
+        <text x="0" y="40" text-anchor="middle" font-family="'SF Mono', monospace" font-size="10" font-weight="600" fill="#ffffff">4</text>
+      </g>
+      
+      <!-- Tight End -->
+      <g transform="translate(450, 330)">
+        <circle cx="0" cy="0" r="20" fill="url(#offenseGradient)" stroke="#d1d5db" stroke-width="2" filter="url(#dropShadow)"/>
+        <text x="0" y="6" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#000000">TE</text>
+        <text x="0" y="40" text-anchor="middle" font-family="'SF Mono', monospace" font-size="10" font-weight="600" fill="#ffffff">5</text>
+      </g>
+      
+      <!-- Wing Back -->
+      <g transform="translate(500, 330)">
+        <circle cx="0" cy="0" r="20" fill="url(#offenseGradient)" stroke="#d1d5db" stroke-width="2" filter="url(#dropShadow)"/>
+        <text x="0" y="6" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#000000">WB</text>
+        <text x="0" y="40" text-anchor="middle" font-family="'SF Mono', monospace" font-size="10" font-weight="600" fill="#ffffff">6</text>
+      </g>
+    </g>
+    
+    <!-- Quarterback -->
+    <g id="quarterback" transform="translate(400, 380)">
+      <circle cx="0" cy="0" r="24" fill="url(#offenseGradient)" stroke="#d1d5db" stroke-width="3" filter="url(#dropShadow)"/>
+      <text x="0" y="7" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="14" font-weight="700" fill="#000000">QB</text>
+      <text x="0" y="50" text-anchor="middle" font-family="'SF Mono', monospace" font-size="12" font-weight="600" fill="#ffffff">7</text>
+    </g>
+    
+    <!-- Wide Receiver -->
+    <g id="wideReceiver" transform="translate(400, 240)">
+      <circle cx="0" cy="0" r="20" fill="url(#offenseGradient)" stroke="#d1d5db" stroke-width="2" filter="url(#dropShadow)"/>
+      <text x="0" y="6" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#000000">WR</text>
+      <text x="0" y="40" text-anchor="middle" font-family="'SF Mono', monospace" font-size="10" font-weight="600" fill="#ffffff">8</text>
+    </g>
+    
+  </g>
+  
+  <!-- ==================== DEFENSIVE PLAYERS ==================== -->
+  <g id="defense">
+    
+    <!-- Defensive Line (4 rushers) -->
+    <g id="defensiveLine">
+      <g transform="translate(290, 250)">
+        <rect x="-16" y="-16" width="32" height="32" fill="url(#defenseGradient)" rx="4" filter="url(#dropShadow)"/>
+        <text x="0" y="6" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#ffffff">DE</text>
+        <text x="0" y="-30" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="8" font-weight="600" fill="#ffffff">RUSH</text>
+      </g>
+      
+      <g transform="translate(350, 250)">
+        <rect x="-16" y="-16" width="32" height="32" fill="url(#defenseGradient)" rx="4" filter="url(#dropShadow)"/>
+        <text x="0" y="6" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#ffffff">DT</text>
+        <text x="0" y="-30" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="8" font-weight="600" fill="#ffffff">RUSH</text>
+      </g>
+      
+      <g transform="translate(410, 250)">
+        <rect x="-16" y="-16" width="32" height="32" fill="url(#defenseGradient)" rx="4" filter="url(#dropShadow)"/>
+        <text x="0" y="6" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#ffffff">DT</text>
+        <text x="0" y="-30" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="8" font-weight="600" fill="#ffffff">RUSH</text>
+      </g>
+      
+      <g transform="translate(470, 250)">
+        <rect x="-16" y="-16" width="32" height="32" fill="url(#defenseGradient)" rx="4" filter="url(#dropShadow)"/>
+        <text x="0" y="6" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#ffffff">DE</text>
+        <text x="0" y="-30" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="8" font-weight="600" fill="#ffffff">RUSH</text>
+      </g>
+    </g>
+    
+    <!-- Coverage (4 defenders) -->
+    <g id="coverage">
+      <g transform="translate(220, 180)">
+        <rect x="-16" y="-16" width="32" height="32" fill="#0066cc" rx="4" filter="url(#dropShadow)"/>
+        <text x="0" y="6" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#ffffff">CB</text>
+        <text x="0" y="-30" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="8" font-weight="600" fill="#ffffff">COVER</text>
+      </g>
+      
+      <g transform="translate(290, 180)">
+        <rect x="-16" y="-16" width="32" height="32" fill="#0066cc" rx="4" filter="url(#dropShadow)"/>
+        <text x="0" y="6" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#ffffff">LB</text>
+        <text x="0" y="-30" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="8" font-weight="600" fill="#ffffff">COVER</text>
+      </g>
+      
+      <g transform="translate(470, 180)">
+        <rect x="-16" y="-16" width="32" height="32" fill="#0066cc" rx="4" filter="url(#dropShadow)"/>
+        <text x="0" y="6" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#ffffff">LB</text>
+        <text x="0" y="-30" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="8" font-weight="600" fill="#ffffff">COVER</text>
+      </g>
+      
+      <g transform="translate(540, 180)">
+        <rect x="-16" y="-16" width="32" height="32" fill="#0066cc" rx="4" filter="url(#dropShadow)"/>
+        <text x="0" y="6" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#ffffff">CB</text>
+        <text x="0" y="-30" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="8" font-weight="600" fill="#ffffff">COVER</text>
+      </g>
+    </g>
+    
+  </g>
+  
+  <!-- ==================== PLAY ACTION ARROWS ==================== -->
+  <g id="playAction">
+    
+    <!-- Quick pass from QB to WR -->
+    <g id="quickPass">
+      <path d="M 400 380 L 400 260" stroke="#fbbf24" stroke-width="5" fill="none" 
+            marker-end="url(#primaryArrow)" stroke-dasharray="10,5" filter="url(#softShadow)"/>
+      <text x="420" y="320" font-family="'Segoe UI', sans-serif" font-size="14" font-weight="700" fill="#fbbf24" filter="url(#textShadow)">
+        Quick Pass
+      </text>
+    </g>
+    
+    <!-- WR running after catch -->
+    <g id="runAfterCatch">
+      <path d="M 400 240 Q 480 220 560 200" stroke="#fbbf24" stroke-width="4" fill="none" 
+            marker-end="url(#primaryArrow)" filter="url(#softShadow)"/>
+      <text x="480" y="210" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#fbbf24" filter="url(#textShadow)">
+        Run After Catch
+      </text>
+    </g>
+    
+    <!-- Pocket protection -->
+    <g id="pocketProtection">
+      <path d="M 250 330 L 250 270" stroke="#22d3ee" stroke-width="3" fill="none" 
+            marker-end="url(#secondaryArrow)" filter="url(#softShadow)"/>
+      <path d="M 300 330 L 300 270" stroke="#22d3ee" stroke-width="3" fill="none" 
+            marker-end="url(#secondaryArrow)" filter="url(#softShadow)"/>
+      <path d="M 350 330 L 350 270" stroke="#22d3ee" stroke-width="3" fill="none" 
+            marker-end="url(#secondaryArrow)" filter="url(#softShadow)"/>
+      <path d="M 400 330 L 400 270" stroke="#22d3ee" stroke-width="3" fill="none" 
+            marker-end="url(#secondaryArrow)" filter="url(#softShadow)"/>
+      <path d="M 450 330 L 450 270" stroke="#22d3ee" stroke-width="3" fill="none" 
+            marker-end="url(#secondaryArrow)" filter="url(#softShadow)"/>
+      <path d="M 500 330 L 500 270" stroke="#22d3ee" stroke-width="3" fill="none" 
+            marker-end="url(#secondaryArrow)" filter="url(#softShadow)"/>
+    </g>
+    
+    <!-- Downfield blocking -->
+    <g id="downfieldBlocking">
+      <path d="M 450 330 Q 500 290 540 260" stroke="#059669" stroke-width="3" fill="none" 
+            marker-end="url(#secondaryArrow)" stroke-dasharray="6,3" filter="url(#softShadow)"/>
+      <path d="M 500 330 Q 540 290 570 260" stroke="#059669" stroke-width="3" fill="none" 
+            marker-end="url(#secondaryArrow)" stroke-dasharray="6,3" filter="url(#softShadow)"/>
+      <text x="570" y="270" font-family="'Segoe UI', sans-serif" font-size="10" font-weight="600" fill="#059669">
+        Downfield Blocks
+      </text>
+    </g>
+    
+    <!-- Defensive rush -->
+    <g id="defensiveRush">
+      <path d="M 290 250 L 290 310" stroke="#dc2626" stroke-width="2" fill="none" 
+            marker-end="url(#defenseArrow)" filter="url(#softShadow)"/>
+      <path d="M 350 250 L 350 310" stroke="#dc2626" stroke-width="2" fill="none" 
+            marker-end="url(#defenseArrow)" filter="url(#softShadow)"/>
+      <path d="M 410 250 L 410 310" stroke="#dc2626" stroke-width="2" fill="none" 
+            marker-end="url(#defenseArrow)" filter="url(#softShadow)"/>
+      <path d="M 470 250 L 470 310" stroke="#dc2626" stroke-width="2" fill="none" 
+            marker-end="url(#defenseArrow)" filter="url(#softShadow)"/>
+    </g>
+    
+  </g>
+  
+  <!-- ==================== PROFESSIONAL LEGEND ==================== -->
+  <g id="legend" transform="translate(60, 480)">
+    
+    <!-- Legend background -->
+    <rect x="-20" y="-20" width="680" height="100" fill="#000000" opacity="0.7" rx="8" filter="url(#softShadow)"/>
+    
+    <!-- Legend title -->
+    <text x="0" y="0" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="700" fill="#ffffff">
+      LEGEND
+    </text>
+    
+    <!-- Offense legend -->
+    <g transform="translate(0, 25)">
+      <circle cx="12" cy="0" r="12" fill="url(#offenseGradient)" stroke="#d1d5db" stroke-width="1"/>
+      <text x="35" y="5" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="600" fill="#ffffff">
+        Offense
+      </text>
+    </g>
+    
+    <!-- Defense legend -->
+    <g transform="translate(120, 25)">
+      <rect x="0" y="-12" width="24" height="24" fill="url(#defenseGradient)" rx="2"/>
+      <text x="35" y="5" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="600" fill="#ffffff">
+        Defense
+      </text>
+    </g>
+    
+    <!-- Primary action legend -->
+    <g transform="translate(220, 25)">
+      <line x1="0" y1="0" x2="30" y2="0" stroke="#fbbf24" stroke-width="4" marker-end="url(#primaryArrow)"/>
+      <text x="40" y="5" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="600" fill="#ffffff">
+        Pass/Run
+      </text>
+    </g>
+    
+    <!-- Secondary action legend -->
+    <g transform="translate(320, 25)">
+      <line x1="0" y1="0" x2="30" y2="0" stroke="#22d3ee" stroke-width="3" marker-end="url(#secondaryArrow)"/>
+      <text x="40" y="5" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="600" fill="#ffffff">
+        Blocking
+      </text>
+    </g>
+    
+    <!-- Downfield legend -->
+    <g transform="translate(420, 25)">
+      <line x1="0" y1="0" x2="30" y2="0" stroke="#059669" stroke-width="3" stroke-dasharray="6,3" marker-end="url(#secondaryArrow)"/>
+      <text x="40" y="5" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="600" fill="#ffffff">
+        Downfield
+      </text>
+    </g>
+    
+    <!-- Defensive rush legend -->
+    <g transform="translate(520, 25)">
+      <line x1="0" y1="0" x2="30" y2="0" stroke="#dc2626" stroke-width="2" marker-end="url(#defenseArrow)"/>
+      <text x="40" y="5" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="600" fill="#ffffff">
+        Rush
+      </text>
+    </g>
+    
+  </g>
+  
+  <!-- ==================== TIMING INFORMATION ==================== -->
+  <g id="timing" transform="translate(600, 120)">
+    <rect x="-10" y="-10" width="180" height="80" fill="#000000" opacity="0.7" rx="4" filter="url(#softShadow)"/>
+    <text x="0" y="10" font-family="'Segoe UI', sans-serif" font-size="14" font-weight="700" fill="#fbbf24">
+      TIMING
+    </text>
+    <text x="0" y="30" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="600" fill="#ffffff">
+      • QB drops back 3 steps
+    </text>
+    <text x="0" y="45" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="600" fill="#ffffff">
+      • WR runs 5-yard slant
+    </text>
+    <text x="0" y="60" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="600" fill="#ffffff">
+      • Release ball at 1.5 seconds
+    </text>
+  </g>
+  
+</svg>
