@@ -19,7 +19,10 @@
       "mcp__playwright__browser_close",
       "mcp__playwright__browser_console_messages",
       "Bash(pdftotext:*)",
-      "Bash(npm run generate:*)"
+      "Bash(npm run generate:*)",
+      "Bash(mkdir:*)",
+      "Bash(cp:*)",
+      "mcp__playwright__browser_evaluate"
     ],
     "deny": []
   }
