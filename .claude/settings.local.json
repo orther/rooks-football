@@ -27,7 +27,9 @@
       "Bash(git push:*)",
       "Bash(git commit:*)",
       "Bash(gh repo view:*)",
-      "Bash(gh:*)"
+      "Bash(gh:*)",
+      "Bash(textutil:*)",
+      "Bash(pip install:*)"
     ],
     "deny": []
   }
