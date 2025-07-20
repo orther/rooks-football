@@ -1,0 +1,112 @@
+<svg width="400" height="300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .field { fill: #2d5a27; stroke: white; stroke-width: 2; }
+      .line { stroke: white; stroke-width: 2; fill: none; }
+      .offense { fill: #ffd700; stroke: #333; stroke-width: 2; }
+      .defense { fill: #ff4444; stroke: #333; stroke-width: 2; }
+      .text { font-family: Arial, sans-serif; font-size: 12px; font-weight: bold; text-anchor: middle; }
+      .deep-zone { fill: rgba(255, 68, 68, 0.2); stroke: #ff4444; stroke-width: 2; stroke-dasharray: 5,5; }
+      .short-zone { fill: rgba(255, 68, 68, 0.1); stroke: #ff4444; stroke-width: 1; stroke-dasharray: 3,3; }
+      .rush { stroke: #ffff00; stroke-width: 2; fill: none; marker-end: url(#arrowhead); }
+    </style>
+    <marker id="arrowhead" markerWidth="5" markerHeight="3.5" refX="0" refY="1.75" orient="auto">
+      <polygon points="0 0, 5 1.75, 0 3.5" fill="#ffff00" />
+    </marker>
+  </defs>
+  
+  <!-- Field -->
+  <rect class="field" width="400" height="300"/>
+  
+  <!-- Line of Scrimmage -->
+  <line class="line" x1="0" y1="150" x2="400" y2="150"/>
+  
+  <!-- Title -->
+  <text x="200" y="25" class="text" fill="white" font-size="16">Prevent Defense 8v8</text>
+  
+  <!-- Deep Coverage Zones -->
+  <rect class="deep-zone" x="20" y="30" width="90" height="80"/>
+  <text x="65" y="75" class="text" fill="white" font-size="10">Deep Left</text>
+  
+  <rect class="deep-zone" x="110" y="30" width="90" height="80"/>
+  <text x="155" y="75" class="text" fill="white" font-size="10">Deep Middle L</text>
+  
+  <rect class="deep-zone" x="200" y="30" width="90" height="80"/>
+  <text x="245" y="75" class="text" fill="white" font-size="10">Deep Middle R</text>
+  
+  <rect class="deep-zone" x="290" y="30" width="90" height="80"/>
+  <text x="335" y="75" class="text" fill="white" font-size="10">Deep Right</text>
+  
+  <!-- Short Coverage Zones -->
+  <rect class="short-zone" x="100" y="110" width="100" height="40"/>
+  <text x="150" y="135" class="text" fill="white" font-size="10">Short Middle L</text>
+  
+  <rect class="short-zone" x="200" y="110" width="100" height="40"/>
+  <text x="250" y="135" class="text" fill="white" font-size="10">Short Middle R</text>
+  
+  <!-- Offensive Players -->
+  <circle class="offense" cx="200" cy="200" r="15"/>
+  <text class="text" x="200" y="205" fill="black">QB</text>
+  
+  <circle class="offense" cx="100" cy="180" r="15"/>
+  <text class="text" x="100" y="185" fill="black">WR</text>
+  
+  <circle class="offense" cx="300" cy="180" r="15"/>
+  <text class="text" x="300" y="185" fill="black">WR</text>
+  
+  <circle class="offense" cx="200" cy="230" r="15"/>
+  <text class="text" x="200" y="235" fill="black">RB</text>
+  
+  <circle class="offense" cx="150" cy="180" r="15"/>
+  <text class="text" x="150" y="185" fill="black">LT</text>
+  
+  <circle class="offense" cx="180" cy="180" r="15"/>
+  <text class="text" x="180" y="185" fill="black">LG</text>
+  
+  <circle class="offense" cx="200" cy="180" r="15"/>
+  <text class="text" x="200" y="185" fill="black">C</text>
+  
+  <circle class="offense" cx="220" cy="180" r="15"/>
+  <text class="text" x="220" y="185" fill="black">RG</text>
+  
+  <circle class="offense" cx="250" cy="180" r="15"/>
+  <text class="text" x="250" y="185" fill="black">RT</text>
+  
+  <!-- Defensive Players -->
+  <!-- Limited Rush (2 players) -->
+  <rect class="defense" x="170" y="140" width="20" height="20"/>
+  <text class="text" x="180" y="155" fill="white">DT</text>
+  
+  <rect class="defense" x="210" y="140" width="20" height="20"/>
+  <text class="text" x="220" y="155" fill="white">DT</text>
+  
+  <!-- Deep Coverage (4 players) -->
+  <rect class="defense" x="55" y="90" width="20" height="20"/>
+  <text class="text" x="65" y="105" fill="white">CB</text>
+  
+  <rect class="defense" x="145" y="90" width="20" height="20"/>
+  <text class="text" x="155" y="105" fill="white">S</text>
+  
+  <rect class="defense" x="235" y="90" width="20" height="20"/>
+  <text class="text" x="245" y="105" fill="white">S</text>
+  
+  <rect class="defense" x="325" y="90" width="20" height="20"/>
+  <text class="text" x="335" y="105" fill="white">CB</text>
+  
+  <!-- Short Coverage (2 players) -->
+  <rect class="defense" x="140" y="125" width="20" height="20"/>
+  <text class="text" x="150" y="140" fill="white">LB</text>
+  
+  <rect class="defense" x="240" y="125" width="20" height="20"/>
+  <text class="text" x="250" y="140" fill="white">LB</text>
+  
+  <!-- Limited rush arrows -->
+  <line class="rush" x1="180" y1="160" x2="200" y2="180"/>
+  <line class="rush" x1="220" y1="160" x2="200" y2="180"/>
+  
+  <!-- Coverage emphasis text -->
+  <text x="200" y="270" class="text" fill="yellow" font-size="12">PREVENT BIG PLAYS - FORCE SHORT THROWS</text>
+  
+  <!-- Legend -->
+  <text x="20" y="290" class="text" fill="white" font-size="10">● = Offense  ■ = Defense  ⟶ = Contain Rush  □ = Deep Coverage  ◇ = Short Coverage</text>
+</svg>

@@ -10,7 +10,16 @@
       "Bash(find:*)",
       "Bash(grep:*)",
       "mcp__context7__get-library-docs",
-      "mcp__context7__resolve-library-id"
+      "mcp__context7__resolve-library-id",
+      "WebFetch(domain:vanseodesign.com)",
+      "Bash(node:*)",
+      "mcp__playwright__browser_navigate",
+      "mcp__playwright__browser_click",
+      "mcp__playwright__browser_take_screenshot",
+      "mcp__playwright__browser_close",
+      "mcp__playwright__browser_console_messages",
+      "Bash(pdftotext:*)",
+      "Bash(npm run generate:*)"
     ],
     "deny": []
   }

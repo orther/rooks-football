@@ -1,0 +1,184 @@
+[
+  {
+    "title": "Power Run 8v8 Contact",
+    "formation": "8v8 Contact Formation",
+    "type": "run",
+    "definition": {
+      "offense": {
+        "QB": { "position": [200, 200], "number": 7, "label": "QB" },
+        "RB": { "position": [200, 220], "number": 23, "label": "RB" },
+        "WR": { "position": [350, 180], "number": 8, "label": "WR" },
+        "CB": { "position": [200, 180], "number": 55, "label": "C" },
+        "LB": { "position": [160, 180], "number": 77, "label": "LG" },
+        "RG": { "position": [240, 180], "number": 66, "label": "RG" },
+        "LT": { "position": [120, 180], "number": 70, "label": "LT" },
+        "RT": { "position": [280, 180], "number": 75, "label": "RT" }
+      },
+      "defense": {
+        "LE": { "position": [120, 120], "number": 91, "label": "LE" },
+        "LDT": { "position": [160, 120], "number": 95, "label": "LDT" },
+        "RDT": { "position": [240, 120], "number": 98, "label": "RDT" },
+        "RE": { "position": [280, 120], "number": 94, "label": "RE" },
+        "LLB": { "position": [150, 90], "number": 54, "label": "LLB" },
+        "RLB": { "position": [250, 90], "number": 52, "label": "RLB" },
+        "LS": { "position": [180, 60], "number": 21, "label": "LS" },
+        "RS": { "position": [220, 60], "number": 24, "label": "RS" }
+      },
+      "actions": [
+        { "type": "handoff", "from": "QB", "to": "RB" },
+        { "type": "run", "from": "RB", "direction": "power", "yards": 6 },
+        { "type": "block", "from": "CB", "to": "LDT" },
+        { "type": "block", "from": "LG", "to": "LE" },
+        { "type": "block", "from": "RG", "to": "RDT" },
+        { "type": "block", "from": "RT", "to": "RE" },
+        { "type": "block", "from": "LT", "to": "LLB" }
+      ]
+    }
+  },
+  {
+    "title": "Quick Slant 8v8 Contact",
+    "formation": "8v8 Pocket Protection",
+    "type": "pass",
+    "definition": {
+      "offense": {
+        "QB": { "position": [200, 200], "number": 7, "label": "QB" },
+        "WR": { "position": [320, 180], "number": 8, "label": "WR" },
+        "CB": { "position": [200, 180], "number": 55, "label": "C" },
+        "LG": { "position": [160, 180], "number": 77, "label": "LG" },
+        "RG": { "position": [240, 180], "number": 66, "label": "RG" },
+        "LT": { "position": [120, 180], "number": 70, "label": "LT" },
+        "RT": { "position": [280, 180], "number": 75, "label": "RT" },
+        "FB": { "position": [200, 220], "number": 44, "label": "FB" }
+      },
+      "defense": {
+        "LE": { "position": [120, 120], "number": 91, "label": "LE" },
+        "LDT": { "position": [160, 120], "number": 95, "label": "LDT" },
+        "RDT": { "position": [240, 120], "number": 98, "label": "RDT" },
+        "RE": { "position": [280, 120], "number": 94, "label": "RE" },
+        "LLB": { "position": [150, 90], "number": 54, "label": "LLB" },
+        "RLB": { "position": [250, 90], "number": 52, "label": "RLB" },
+        "LS": { "position": [180, 60], "number": 21, "label": "LS" },
+        "RS": { "position": [220, 60], "number": 24, "label": "RS" }
+      },
+      "actions": [
+        { "type": "route", "from": "WR", "path": "slant", "yards": 7 },
+        { "type": "pass", "from": "QB", "to": "WR", "style": "quick" },
+        { "type": "block", "from": "CB", "to": "LDT" },
+        { "type": "block", "from": "LG", "to": "LE" },
+        { "type": "block", "from": "RG", "to": "RDT" },
+        { "type": "block", "from": "RT", "to": "RE" },
+        { "type": "block", "from": "LT", "to": "LLB" },
+        { "type": "block", "from": "FB", "to": "RLB" }
+      ]
+    }
+  },
+  {
+    "title": "Basic 4-4 Zone Defense",
+    "formation": "8v8 Zone Coverage",
+    "type": "defense",
+    "definition": {
+      "offense": {
+        "QB": { "position": [200, 220], "number": 7, "label": "QB" },
+        "RB": { "position": [200, 240], "number": 23, "label": "RB" },
+        "WR1": { "position": [120, 200], "number": 8, "label": "WR" },
+        "WR2": { "position": [280, 200], "number": 11, "label": "WR" },
+        "LT": { "position": [160, 200], "number": 70, "label": "LT" },
+        "RT": { "position": [240, 200], "number": 75, "label": "RT" },
+        "C": { "position": [200, 200], "number": 55, "label": "C" },
+        "TE": { "position": [320, 210], "number": 88, "label": "TE" }
+      },
+      "defense": {
+        "LE": { "position": [160, 140], "number": 91, "label": "LE" },
+        "LDT": { "position": [190, 140], "number": 95, "label": "LDT" },
+        "RDT": { "position": [210, 140], "number": 98, "label": "RDT" },
+        "RE": { "position": [240, 140], "number": 94, "label": "RE" },
+        "LLB": { "position": [150, 100], "number": 54, "label": "LLB" },
+        "RLB": { "position": [250, 100], "number": 52, "label": "RLB" },
+        "LS": { "position": [170, 60], "number": 21, "label": "LS" },
+        "RS": { "position": [230, 60], "number": 24, "label": "RS" }
+      },
+      "actions": [
+        { "type": "zone", "player": "LLB", "area": "short_left", "coverage": "0-10_yards" },
+        { "type": "zone", "player": "RLB", "area": "short_right", "coverage": "0-10_yards" },
+        { "type": "zone", "player": "LS", "area": "deep_left", "coverage": "10+_yards" },
+        { "type": "zone", "player": "RS", "area": "deep_right", "coverage": "10+_yards" },
+        { "type": "rush", "player": "LE", "target": "QB" },
+        { "type": "rush", "player": "LDT", "target": "QB" },
+        { "type": "rush", "player": "RDT", "target": "QB" },
+        { "type": "rush", "player": "RE", "target": "QB" }
+      ]
+    }
+  },
+  {
+    "title": "Sweep Right 8v8",
+    "formation": "8v8 Outside Run",
+    "type": "run",
+    "definition": {
+      "offense": {
+        "QB": { "position": [200, 200], "number": 7, "label": "QB" },
+        "RB": { "position": [240, 220], "number": 23, "label": "RB" },
+        "WR": { "position": [350, 180], "number": 8, "label": "WR" },
+        "CB": { "position": [200, 180], "number": 55, "label": "C" },
+        "LG": { "position": [160, 180], "number": 77, "label": "LG" },
+        "RG": { "position": [240, 180], "number": 66, "label": "RG" },
+        "LT": { "position": [120, 180], "number": 70, "label": "LT" },
+        "RT": { "position": [280, 180], "number": 75, "label": "RT" }
+      },
+      "defense": {
+        "LE": { "position": [120, 120], "number": 91, "label": "LE" },
+        "LDT": { "position": [160, 120], "number": 95, "label": "LDT" },
+        "RDT": { "position": [240, 120], "number": 98, "label": "RDT" },
+        "RE": { "position": [280, 120], "number": 94, "label": "RE" },
+        "LLB": { "position": [150, 90], "number": 54, "label": "LLB" },
+        "RLB": { "position": [250, 90], "number": 52, "label": "RLB" },
+        "LS": { "position": [180, 60], "number": 21, "label": "LS" },
+        "RS": { "position": [220, 60], "number": 24, "label": "RS" }
+      },
+      "actions": [
+        { "type": "pitch", "from": "QB", "to": "RB" },
+        { "type": "run", "from": "RB", "direction": "outside", "yards": 8 },
+        { "type": "pull_block", "from": "LG", "to": "RLB" },
+        { "type": "pull_block", "from": "RG", "to": "RS" },
+        { "type": "block", "from": "RT", "to": "RE" },
+        { "type": "block", "from": "WR", "to": "LS" }
+      ]
+    }
+  },
+  {
+    "title": "Goal Line Defense 8v8",
+    "formation": "6-2 Goal Line",
+    "type": "defense",
+    "definition": {
+      "offense": {
+        "QB": { "position": [200, 220], "number": 7, "label": "QB" },
+        "RB": { "position": [200, 240], "number": 23, "label": "RB" },
+        "WR1": { "position": [120, 200], "number": 8, "label": "WR" },
+        "WR2": { "position": [280, 200], "number": 11, "label": "WR" },
+        "LT": { "position": [160, 200], "number": 70, "label": "LT" },
+        "RT": { "position": [240, 200], "number": 75, "label": "RT" },
+        "C": { "position": [200, 200], "number": 55, "label": "C" },
+        "TE": { "position": [320, 210], "number": 88, "label": "TE" }
+      },
+      "defense": {
+        "LE": { "position": [140, 150], "number": 91, "label": "LE" },
+        "LDT": { "position": [170, 150], "number": 95, "label": "LDT" },
+        "NT": { "position": [200, 150], "number": 92, "label": "NT" },
+        "RDT": { "position": [230, 150], "number": 98, "label": "RDT" },
+        "RE": { "position": [260, 150], "number": 94, "label": "RE" },
+        "OLB": { "position": [300, 150], "number": 56, "label": "OLB" },
+        "LS": { "position": [170, 80], "number": 21, "label": "LS" },
+        "RS": { "position": [230, 80], "number": 24, "label": "RS" }
+      },
+      "actions": [
+        { "type": "gap_control", "player": "LE", "gap": "C_gap" },
+        { "type": "gap_control", "player": "LDT", "gap": "A_gap" },
+        { "type": "gap_control", "player": "NT", "gap": "center" },
+        { "type": "gap_control", "player": "RDT", "gap": "A_gap" },
+        { "type": "gap_control", "player": "RE", "gap": "C_gap" },
+        { "type": "gap_control", "player": "OLB", "gap": "outside" },
+        { "type": "deep_coverage", "player": "LS", "area": "goal_line" },
+        { "type": "deep_coverage", "player": "RS", "area": "goal_line" }
+      ]
+    }
+  }
+]

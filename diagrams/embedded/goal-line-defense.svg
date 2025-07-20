@@ -1,0 +1,111 @@
+<svg width="400" height="300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .field { fill: #2d5a27; stroke: white; stroke-width: 2; }
+      .line { stroke: white; stroke-width: 2; fill: none; }
+      .goal-line { stroke: red; stroke-width: 4; fill: none; }
+      .offense { fill: #ffd700; stroke: #333; stroke-width: 2; }
+      .defense { fill: #ff4444; stroke: #333; stroke-width: 2; }
+      .text { font-family: Arial, sans-serif; font-size: 12px; font-weight: bold; text-anchor: middle; }
+      .gap { fill: rgba(255, 68, 68, 0.5); stroke: #ff4444; stroke-width: 2; }
+      .rush { stroke: #ffff00; stroke-width: 3; fill: none; marker-end: url(#arrowhead); }
+    </style>
+    <marker id="arrowhead" markerWidth="5" markerHeight="3.5" refX="0" refY="1.75" orient="auto">
+      <polygon points="0 0, 5 1.75, 0 3.5" fill="#ffff00" />
+    </marker>
+  </defs>
+  
+  <!-- Field -->
+  <rect class="field" width="400" height="300"/>
+  
+  <!-- Line of Scrimmage -->
+  <line class="line" x1="0" y1="150" x2="400" y2="150"/>
+  
+  <!-- Goal Line -->
+  <line class="goal-line" x1="0" y1="80" x2="400" y2="80"/>
+  <text x="20" y="75" class="text" fill="red" font-size="14">GOAL LINE</text>
+  
+  <!-- Title -->
+  <text x="200" y="25" class="text" fill="white" font-size="16">Goal Line Defense 8v8</text>
+  
+  <!-- Gap Control Indicators -->
+  <rect class="gap" x="135" y="140" width="15" height="20"/>
+  <text x="142" y="153" class="text" fill="white" font-size="8">A</text>
+  
+  <rect class="gap" x="185" y="140" width="15" height="20"/>
+  <text x="192" y="153" fill="white" font-size="8">B</text>
+  
+  <rect class="gap" x="205" y="140" width="15" height="20"/>
+  <text x="212" y="153" fill="white" font-size="8">B</text>
+  
+  <rect class="gap" x="250" y="140" width="15" height="20"/>
+  <text x="257" y="153" fill="white" font-size="8">A</text>
+  
+  <rect class="gap" x="295" y="140" width="15" height="20"/>
+  <text x="302" y="153" fill="white" font-size="8">C</text>
+  
+  <!-- Offensive Players -->
+  <circle class="offense" cx="200" cy="200" r="15"/>
+  <text class="text" x="200" y="205" fill="black">QB</text>
+  
+  <circle class="offense" cx="200" cy="230" r="15"/>
+  <text class="text" x="200" y="235" fill="black">RB</text>
+  
+  <circle class="offense" cx="120" cy="180" r="15"/>
+  <text class="text" x="120" y="185" fill="black">WR</text>
+  
+  <circle class="offense" cx="280" cy="180" r="15"/>
+  <text class="text" x="280" y="185" fill="black">WR</text>
+  
+  <circle class="offense" cx="150" cy="180" r="15"/>
+  <text class="text" x="150" y="185" fill="black">LT</text>
+  
+  <circle class="offense" cx="180" cy="180" r="15"/>
+  <text class="text" x="180" y="185" fill="black">LG</text>
+  
+  <circle class="offense" cx="200" cy="180" r="15"/>
+  <text class="text" x="200" y="185" fill="black">C</text>
+  
+  <circle class="offense" cx="220" cy="180" r="15"/>
+  <text class="text" x="220" y="185" fill="black">RG</text>
+  
+  <circle class="offense" cx="250" cy="180" r="15"/>
+  <text class="text" x="250" y="185" fill="black">RT</text>
+  
+  <!-- Defensive Players (6 on line) -->
+  <rect class="defense" x="130" y="140" width="20" height="20"/>
+  <text class="text" x="140" y="155" fill="white">LE</text>
+  
+  <rect class="defense" x="160" y="140" width="20" height="20"/>
+  <text class="text" x="170" y="155" fill="white">DT</text>
+  
+  <rect class="defense" x="190" y="140" width="20" height="20"/>
+  <text class="text" x="200" y="155" fill="white">NT</text>
+  
+  <rect class="defense" x="220" y="140" width="20" height="20"/>
+  <text class="text" x="230" y="155" fill="white">DT</text>
+  
+  <rect class="defense" x="250" y="140" width="20" height="20"/>
+  <text class="text" x="260" y="155" fill="white">RE</text>
+  
+  <rect class="defense" x="290" y="140" width="20" height="20"/>
+  <text class="text" x="300" y="155" fill="white">OLB</text>
+  
+  <!-- 2 Safeties Deep -->
+  <rect class="defense" x="160" y="100" width="20" height="20"/>
+  <text class="text" x="170" y="115" fill="white">SS</text>
+  
+  <rect class="defense" x="220" y="100" width="20" height="20"/>
+  <text class="text" x="230" y="115" fill="white">FS</text>
+  
+  <!-- Gap control arrows -->
+  <line class="rush" x1="140" y1="160" x2="150" y2="180"/>
+  <line class="rush" x1="170" y1="160" x2="180" y2="180"/>
+  <line class="rush" x1="200" y1="160" x2="200" y2="180"/>
+  <line class="rush" x1="230" y1="160" x2="220" y2="180"/>
+  <line class="rush" x1="260" y1="160" x2="250" y2="180"/>
+  <line class="rush" x1="300" y1="160" x2="280" y2="180"/>
+  
+  <!-- Legend -->
+  <text x="20" y="280" class="text" fill="white" font-size="10">● = Offense  ■ = Defense  ⟶ = Gap Control  ■ = Gap Assignment</text>
+</svg>

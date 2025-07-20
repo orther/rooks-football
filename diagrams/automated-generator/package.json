@@ -1,0 +1,32 @@
+{
+  "name": "football-diagram-generator",
+  "version": "1.0.0",
+  "description": "Automated football diagram generation using Playwright and custom Mermaid extension",
+  "main": "playwright-automation.js",
+  "scripts": {
+    "install-playwright": "npx playwright install chromium",
+    "generate": "node playwright-automation.js",
+    "generate-custom": "node playwright-automation.js",
+    "serve": "npx http-server . -p 8080 -c-1",
+    "test": "node test-generator.js"
+  },
+  "keywords": [
+    "football",
+    "diagrams",
+    "automation",
+    "playwright",
+    "mermaid",
+    "svg"
+  ],
+  "author": "Rooks Football",
+  "license": "MIT",
+  "dependencies": {
+    "playwright": "^1.40.0"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
