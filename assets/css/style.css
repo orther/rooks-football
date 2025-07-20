@@ -1,0 +1,507 @@
+/* Rooks Football 8v8 Website Styles */
+
+/* Reset and Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', 'Helvetica', sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #f8f9fa;
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6 {
+  margin-bottom: 1rem;
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1.5rem;
+}
+
+h2 {
+  font-size: 2rem;
+  border-bottom: 3px solid #3498db;
+  padding-bottom: 0.5rem;
+  margin: 2rem 0 1rem 0;
+}
+
+h3 {
+  font-size: 1.5rem;
+  color: #e74c3c;
+  margin: 1.5rem 0 1rem 0;
+}
+
+h4 {
+  font-size: 1.2rem;
+  color: #f39c12;
+  margin: 1rem 0 0.5rem 0;
+}
+
+p {
+  margin-bottom: 1rem;
+  font-size: 1rem;
+}
+
+/* Layout */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.content {
+  background: white;
+  padding: 2rem;
+  margin: 2rem 0;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* Header */
+.header {
+  background: linear-gradient(135deg, #2c3e50 0%, #3498db 100%);
+  color: white;
+  padding: 1rem 0;
+  margin-bottom: 2rem;
+}
+
+.header h1 {
+  color: white;
+  text-align: center;
+  margin: 0;
+}
+
+.header .tagline {
+  text-align: center;
+  font-size: 1.1rem;
+  margin-top: 0.5rem;
+  opacity: 0.9;
+}
+
+/* Logo */
+.logo {
+  max-width: 60px;
+  height: auto;
+  vertical-align: middle;
+  margin-right: 1rem;
+}
+
+/* Navigation */
+.nav {
+  background: #34495e;
+  padding: 1rem 0;
+  margin-bottom: 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.nav li {
+  margin: 0;
+}
+
+.nav a {
+  display: block;
+  padding: 0.75rem 1.5rem;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+  font-weight: 500;
+}
+
+.nav a:hover,
+.nav a.active {
+  background-color: #3498db;
+}
+
+/* Cards and Grid */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin: 2rem 0;
+}
+
+.card {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  border-left: 4px solid #3498db;
+}
+
+.card h3 {
+  margin-top: 0;
+  color: #2c3e50;
+}
+
+.card.offense {
+  border-left-color: #e74c3c;
+}
+
+.card.defense {
+  border-left-color: #2ecc71;
+}
+
+.card.teaching {
+  border-left-color: #f39c12;
+}
+
+.card.print {
+  border-left-color: #9b59b6;
+}
+
+/* Play Diagrams */
+.play-diagram {
+  text-align: center;
+  margin: 2rem 0;
+}
+
+.play-diagram svg {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.5rem 0;
+  background: white;
+}
+
+th, td {
+  padding: 0.75rem;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+th {
+  background-color: #f8f9fa;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+tr:hover {
+  background-color: #f8f9fa;
+}
+
+/* Lists */
+ul, ol {
+  margin: 1rem 0 1rem 2rem;
+}
+
+li {
+  margin: 0.5rem 0;
+}
+
+.checklist {
+  list-style: none;
+  margin-left: 0;
+}
+
+.checklist li::before {
+  content: "✅ ";
+  margin-right: 0.5rem;
+}
+
+/* Buttons and Links */
+.btn {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  background-color: #3498db;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+  font-weight: 500;
+  margin: 0.5rem 0.5rem 0.5rem 0;
+}
+
+.btn:hover {
+  background-color: #2980b9;
+}
+
+.btn.offense {
+  background-color: #e74c3c;
+}
+
+.btn.offense:hover {
+  background-color: #c0392b;
+}
+
+.btn.defense {
+  background-color: #2ecc71;
+}
+
+.btn.defense:hover {
+  background-color: #27ae60;
+}
+
+.btn.print {
+  background-color: #9b59b6;
+}
+
+.btn.print:hover {
+  background-color: #8e44ad;
+}
+
+/* Alerts and Callouts */
+.alert {
+  padding: 1rem;
+  margin: 1.5rem 0;
+  border-radius: 5px;
+  border-left: 4px solid;
+}
+
+.alert.success {
+  background-color: #d4edda;
+  border-color: #28a745;
+  color: #155724;
+}
+
+.alert.warning {
+  background-color: #fff3cd;
+  border-color: #ffc107;
+  color: #856404;
+}
+
+.alert.danger {
+  background-color: #f8d7da;
+  border-color: #dc3545;
+  color: #721c24;
+}
+
+.alert.info {
+  background-color: #d1ecf1;
+  border-color: #17a2b8;
+  color: #0c5460;
+}
+
+/* Coaching Points */
+.coaching-points {
+  background: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin: 1.5rem 0;
+  border-left: 4px solid #f39c12;
+}
+
+.coaching-points h4 {
+  margin-top: 0;
+  color: #f39c12;
+}
+
+/* Footer */
+.footer {
+  background: #2c3e50;
+  color: white;
+  padding: 2rem 0;
+  text-align: center;
+  margin-top: 4rem;
+}
+
+.footer p {
+  margin: 0;
+  opacity: 0.8;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .container {
+    padding: 0 15px;
+  }
+  
+  .content {
+    padding: 1.5rem;
+    margin: 1rem 0;
+  }
+  
+  h1 {
+    font-size: 2rem;
+  }
+  
+  h2 {
+    font-size: 1.5rem;
+  }
+  
+  .nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .nav a {
+    padding: 0.5rem 1rem;
+  }
+  
+  .cards {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  
+  table {
+    font-size: 0.9rem;
+  }
+  
+  th, td {
+    padding: 0.5rem;
+  }
+}
+
+/* Print Styles */
+@media print {
+  /* Hide navigation and interactive elements */
+  .nav,
+  .btn,
+  .header,
+  .footer {
+    display: none !important;
+  }
+  
+  /* Reset page styles for printing */
+  body {
+    background: white;
+    color: black;
+    font-size: 12pt;
+    line-height: 1.4;
+  }
+  
+  .container {
+    max-width: none;
+    padding: 0;
+  }
+  
+  .content {
+    background: white;
+    box-shadow: none;
+    margin: 0;
+    padding: 0;
+  }
+  
+  /* Typography for print */
+  h1 {
+    font-size: 24pt;
+    margin-bottom: 20pt;
+    page-break-after: avoid;
+  }
+  
+  h2 {
+    font-size: 18pt;
+    margin: 20pt 0 10pt 0;
+    page-break-after: avoid;
+    border-bottom: 2pt solid black;
+  }
+  
+  h3 {
+    font-size: 14pt;
+    margin: 15pt 0 8pt 0;
+    page-break-after: avoid;
+  }
+  
+  h4 {
+    font-size: 12pt;
+    margin: 10pt 0 5pt 0;
+    page-break-after: avoid;
+  }
+  
+  p {
+    margin-bottom: 10pt;
+  }
+  
+  /* Page breaks */
+  .page-break {
+    page-break-before: always;
+  }
+  
+  .no-break {
+    page-break-inside: avoid;
+  }
+  
+  /* Tables for print */
+  table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 10pt 0;
+    page-break-inside: auto;
+  }
+  
+  th, td {
+    border: 1pt solid black;
+    padding: 5pt;
+    font-size: 10pt;
+  }
+  
+  th {
+    background-color: #f0f0f0 !important;
+    -webkit-print-color-adjust: exact;
+  }
+  
+  /* Play diagrams for print */
+  .play-diagram svg {
+    max-width: 100%;
+    height: auto;
+    page-break-inside: avoid;
+  }
+  
+  /* Cards for print */
+  .card {
+    border: 1pt solid black;
+    padding: 10pt;
+    margin: 10pt 0;
+    background: white !important;
+    box-shadow: none;
+    page-break-inside: avoid;
+  }
+  
+  /* Lists for print */
+  ul, ol {
+    margin: 10pt 0 10pt 20pt;
+  }
+  
+  li {
+    margin: 5pt 0;
+  }
+  
+  /* Alerts for print */
+  .alert {
+    border: 2pt solid black;
+    padding: 10pt;
+    margin: 10pt 0;
+    background: white !important;
+    color: black !important;
+  }
+  
+  /* Links for print */
+  a {
+    color: black;
+    text-decoration: underline;
+  }
+  
+  /* Print-specific utilities */
+  .print-only {
+    display: block !important;
+  }
+  
+  .no-print {
+    display: none !important;
+  }
+}

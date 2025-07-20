@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="350" height="200" viewBox="0 0 350 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Field background -->
+  <rect width="350" height="200" fill="#4a7c59" stroke="#ffffff" stroke-width="1"/>
+  
+  <!-- Field lines -->
+  <line x1="0" y1="100" x2="350" y2="100" stroke="#ffffff" stroke-width="1"/>
+  <line x1="87.5" y1="0" x2="87.5" y2="200" stroke="#ffffff" stroke-width="1" opacity="0.3"/>
+  <line x1="175" y1="0" x2="175" y2="200" stroke="#ffffff" stroke-width="1" opacity="0.3"/>
+  <line x1="262.5" y1="0" x2="262.5" y2="200" stroke="#ffffff" stroke-width="1" opacity="0.3"/>
+  
+  <!-- Title -->
+  <text x="175" y="15" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#ffffff">SNEAKY - Reverse/Trick</text>
+  
+  <!-- Line of Scrimmage -->
+  <line x1="25" y1="100" x2="325" y2="100" stroke="#ffff00" stroke-width="2"/>
+  
+  <!-- OFFENSE (Below line of scrimmage) -->
+  
+  <!-- Blockers (5 in line) -->
+  <circle cx="105" cy="115" r="8" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+  <text x="105" y="118" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7" font-weight="bold" fill="#000000">B</text>
+  
+  <circle cx="135" cy="115" r="8" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+  <text x="135" y="118" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7" font-weight="bold" fill="#000000">B</text>
+  
+  <circle cx="165" cy="115" r="8" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+  <text x="165" y="118" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7" font-weight="bold" fill="#000000">B</text>
+  
+  <circle cx="195" cy="115" r="8" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+  <text x="195" y="118" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7" font-weight="bold" fill="#000000">B</text>
+  
+  <circle cx="225" cy="115" r="8" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+  <text x="225" y="118" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7" font-weight="bold" fill="#000000">B</text>
+  
+  <!-- Quarterback -->
+  <circle cx="165" cy="140" r="8" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+  <text x="165" y="143" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7" font-weight="bold" fill="#000000">QB</text>
+  
+  <!-- Running Back (fake handoff) -->
+  <circle cx="195" cy="140" r="8" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+  <text x="195" y="143" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7" font-weight="bold" fill="#000000">RB</text>
+  
+  <!-- Wide Receiver (reverse runner) -->
+  <circle cx="85" cy="115" r="8" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+  <text x="85" y="118" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7" font-weight="bold" fill="#000000">WR</text>
+  
+  <!-- DEFENSE (Above line of scrimmage) -->
+  
+  <!-- Defensive Line (4 rushers) -->
+  <rect x="125" y="78" width="14" height="14" fill="#ff0000" stroke="#000000" stroke-width="1"/>
+  <text x="132" y="88" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7" font-weight="bold" fill="#ffffff">D</text>
+  
+  <rect x="158" y="78" width="14" height="14" fill="#ff0000" stroke="#000000" stroke-width="1"/>
+  <text x="165" y="88" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7" font-weight="bold" fill="#ffffff">D</text>
+  
+  <rect x="188" y="78" width="14" height="14" fill="#ff0000" stroke="#000000" stroke-width="1"/>
+  <text x="195" y="88" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7" font-weight="bold" fill="#ffffff">D</text>
+  
+  <rect x="218" y="78" width="14" height="14" fill="#ff0000" stroke="#000000" stroke-width="1"/>
+  <text x="225" y="88" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7" font-weight="bold" fill="#ffffff">D</text>
+  
+  <!-- Coverage (4 defenders) -->
+  <rect x="78" y="55" width="14" height="14" fill="#ff0000" stroke="#000000" stroke-width="1"/>
+  <text x="85" y="65" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7" font-weight="bold" fill="#ffffff">C</text>
+  
+  <rect x="115" y="55" width="14" height="14" fill="#ff0000" stroke="#000000" stroke-width="1"/>
+  <text x="122" y="65" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7" font-weight="bold" fill="#ffffff">C</text>
+  
+  <rect x="235" y="55" width="14" height="14" fill="#ff0000" stroke="#000000" stroke-width="1"/>
+  <text x="242" y="65" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7" font-weight="bold" fill="#ffffff">C</text>
+  
+  <rect x="265" y="55" width="14" height="14" fill="#ff0000" stroke="#000000" stroke-width="1"/>
+  <text x="272" y="65" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7" font-weight="bold" fill="#ffffff">C</text>
+  
+  <!-- PLAY ACTION ARROWS -->
+  
+  <!-- Fake handoff from QB to RB -->
+  <path d="M 165 140 L 195 140" stroke="#ff6600" stroke-width="2" fill="none" marker-end="url(#arrowhead-fake)" stroke-dasharray="5,3"/>
+  <text x="175" y="155" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="bold" fill="#ff6600">FAKE</text>
+  
+  <!-- RB fake run -->
+  <path d="M 195 140 L 195 100 L 195 85" stroke="#ff6600" stroke-width="1" fill="none" marker-end="url(#arrowhead-fake)" stroke-dasharray="3,2"/>
+  <text x="205" y="95" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="bold" fill="#ff6600">Fake</text>
+  
+  <!-- Real handoff from QB to WR -->
+  <path d="M 165 140 L 85 115" stroke="#ffff00" stroke-width="2" fill="none" marker-end="url(#arrowhead)"/>
+  <text x="115" y="135" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="bold" fill="#ffffff">Reverse</text>
+  
+  <!-- WR motion and run -->
+  <path d="M 85 115 L 125 115" stroke="#00ff00" stroke-width="1" fill="none" marker-end="url(#arrowhead)" stroke-dasharray="2,2"/>
+  
+  <!-- WR reverse run -->
+  <path d="M 125 115 L 70 115 L 70 80" stroke="#ffff00" stroke-width="2" fill="none" marker-end="url(#arrowhead)"/>
+  <text x="50" y="95" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="bold" fill="#ffffff">RUN</text>
+  
+  <!-- Blocking assignments -->
+  <path d="M 105 115 L 105 92" stroke="#0099ff" stroke-width="1" fill="none" marker-end="url(#arrowhead)"/>
+  <path d="M 135 115 L 135 92" stroke="#0099ff" stroke-width="1" fill="none" marker-end="url(#arrowhead)"/>
+  <path d="M 165 115 L 165 92" stroke="#0099ff" stroke-width="1" fill="none" marker-end="url(#arrowhead)"/>
+  <path d="M 195 115 L 195 92" stroke="#0099ff" stroke-width="1" fill="none" marker-end="url(#arrowhead)"/>
+  <path d="M 225 115 L 225 92" stroke="#0099ff" stroke-width="1" fill="none" marker-end="url(#arrowhead)"/>
+  
+  <!-- Arrow markers -->
+  <defs>
+    <marker id="arrowhead" markerWidth="6" markerHeight="4" refX="5" refY="2" orient="auto">
+      <polygon points="0 0, 6 2, 0 4" fill="#ffff00"/>
+    </marker>
+    <marker id="arrowhead-fake" markerWidth="6" markerHeight="4" refX="5" refY="2" orient="auto">
+      <polygon points="0 0, 6 2, 0 4" fill="#ff6600"/>
+    </marker>
+  </defs>
+  
+  <!-- Key action labels -->
+  <text x="135" y="128" font-family="Arial, Helvetica, sans-serif" font-size="7" font-weight="bold" fill="#ffffff">Motion</text>
+</svg>

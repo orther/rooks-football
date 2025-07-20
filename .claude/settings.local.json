@@ -22,7 +22,12 @@
       "Bash(npm run generate:*)",
       "Bash(mkdir:*)",
       "Bash(cp:*)",
-      "mcp__playwright__browser_evaluate"
+      "mcp__playwright__browser_evaluate",
+      "Bash(gh repo create:*)",
+      "Bash(git push:*)",
+      "Bash(git commit:*)",
+      "Bash(gh repo view:*)",
+      "Bash(gh:*)"
     ],
     "deny": []
   }
