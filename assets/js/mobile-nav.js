@@ -1,54 +1,70 @@
 // Hamburger Menu Functionality
-document.addEventListener('DOMContentLoaded', function() {
-    const hamburger = document.getElementById('hamburger');
-    const navMenu = document.getElementById('nav-menu');
-    const navOverlay = document.getElementById('nav-overlay');
+(function() {
+    'use strict';
     
-    // Only initialize if elements exist
-    if (!hamburger || !navMenu || !navOverlay) {
-        return;
-    }
-    
-    function toggleMenu() {
-        hamburger.classList.toggle('active');
-        navMenu.classList.toggle('active');
-        navOverlay.classList.toggle('active');
+    function initializeMobileNav() {
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('nav-menu');
+        const navOverlay = document.getElementById('nav-overlay');
         
-        // Prevent body scrolling when menu is open
-        document.body.style.overflow = navMenu.classList.contains('active') ? 'hidden' : '';
+        // Only initialize if elements exist
+        if (!hamburger || !navMenu || !navOverlay) {
+            console.warn('Mobile nav elements not found. Hamburger menu will not work.');
+            return;
+        }
+        
+        function toggleMenu() {
+            hamburger.classList.toggle('active');
+            navMenu.classList.toggle('active');
+            navOverlay.classList.toggle('active');
+            
+            // Prevent body scrolling when menu is open
+            document.body.style.overflow = navMenu.classList.contains('active') ? 'hidden' : '';
+        }
+        
+        function closeMenu() {
+            hamburger.classList.remove('active');
+            navMenu.classList.remove('active');
+            navOverlay.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+        
+        // Toggle menu on hamburger click
+        hamburger.addEventListener('click', toggleMenu);
+        
+        // Close menu on overlay click
+        navOverlay.addEventListener('click', closeMenu);
+        
+        // Close menu on navigation link click (mobile)
+        navMenu.addEventListener('click', function(e) {
+            if (e.target.tagName === 'A') {
+                closeMenu();
+            }
+        });
+        
+        // Close menu on escape key
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape' && navMenu.classList.contains('active')) {
+                closeMenu();
+            }
+        });
+        
+        // Close menu on window resize if screen becomes larger
+        window.addEventListener('resize', function() {
+            if (window.innerWidth > 768) {
+                closeMenu();
+            }
+        });
+        
+        console.log('Mobile navigation initialized successfully');
     }
     
-    function closeMenu() {
-        hamburger.classList.remove('active');
-        navMenu.classList.remove('active');
-        navOverlay.classList.remove('active');
-        document.body.style.overflow = '';
-    }
+    // Expose the initialization function globally
+    window.RooksMobileNav = {
+        init: initializeMobileNav
+    };
     
-    // Toggle menu on hamburger click
-    hamburger.addEventListener('click', toggleMenu);
+    // Also initialize on DOMContentLoaded as fallback
+    document.addEventListener('DOMContentLoaded', initializeMobileNav);
     
-    // Close menu on overlay click
-    navOverlay.addEventListener('click', closeMenu);
-    
-    // Close menu on navigation link click (mobile)
-    navMenu.addEventListener('click', function(e) {
-        if (e.target.tagName === 'A') {
-            closeMenu();
-        }
-    });
-    
-    // Close menu on escape key
-    document.addEventListener('keydown', function(e) {
-        if (e.key === 'Escape' && navMenu.classList.contains('active')) {
-            closeMenu();
-        }
-    });
-    
-    // Close menu on window resize if screen becomes larger
-    window.addEventListener('resize', function() {
-        if (window.innerWidth > 768) {
-            closeMenu();
-        }
-    });
-});
+})();

@@ -126,14 +126,21 @@
         const config = PAGE_CONFIGS[pageKey];
         if (!config) return '';
         
+        // Determine the root href based on base path
+        const rootHref = config.basePath === '' ? '#' : config.basePath;
+        
         return `
         <header class="header">
             <div class="container">
-                <h1>
-                    <img src="${config.logoPath}" alt="Rooks Logo" class="logo">
-                    ${config.title}
-                </h1>
-                <p class="tagline">${config.tagline}</p>
+                <div class="header-content">
+                    <a href="${rootHref}" class="logo-link">
+                        <img src="${config.logoPath}" alt="Rooks Logo" class="logo">
+                    </a>
+                    <div class="header-text">
+                        <h1>${config.title}</h1>
+                        <p class="tagline">${config.tagline}</p>
+                    </div>
+                </div>
             </div>
         </header>`;
     }
@@ -209,6 +216,14 @@
             
             if (navPlaceholder) {
                 navPlaceholder.outerHTML = createNavigation(pageKey, activePage || pageKey);
+                
+                // Initialize mobile navigation after DOM elements are created
+                // Use setTimeout to ensure DOM has been fully updated
+                setTimeout(function() {
+                    if (window.RooksMobileNav && window.RooksMobileNav.init) {
+                        window.RooksMobileNav.init();
+                    }
+                }, 0);
             }
             
             if (footerPlaceholder) {
