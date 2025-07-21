@@ -66,57 +66,57 @@
         'power-run': {
             title: 'Power Run Play - Rooks 8v8 Flag Football',
             tagline: 'Short Yardage Workhorse Play',
-            logoPath: '../../assets/rooks-logo-v2.svg',
-            basePath: '../../',
+            logoPath: '../assets/rooks-logo-v2.svg',
+            basePath: '../',
             footerMessage: 'Remember: Simple execution beats complex plays!'
         },
         'quick-slant': {
             title: 'Quick Slant Play - Rooks 8v8 Flag Football',
             tagline: 'Bread & Butter Passing Play',
-            logoPath: '../../assets/rooks-logo-v2.svg',
-            basePath: '../../',
+            logoPath: '../assets/rooks-logo-v2.svg',
+            basePath: '../',
             footerMessage: 'Remember: Quick beats complex - trust your timing!'
         },
         'deep-post': {
             title: 'Deep Post Play - Rooks 8v8 Flag Football',
             tagline: 'Big Play Special',
-            logoPath: '../../assets/rooks-logo-v2.svg',
-            basePath: '../../',
+            logoPath: '../assets/rooks-logo-v2.svg',
+            basePath: '../',
             footerMessage: 'Remember: Big plays require big patience - trust the system!'
         },
         'sweep-right': {
             title: 'Sweep Right Play - Rooks 8v8 Flag Football',
             tagline: 'Outside Running Attack',
-            logoPath: '../../assets/rooks-logo-v2.svg',
-            basePath: '../../',
+            logoPath: '../assets/rooks-logo-v2.svg',
+            basePath: '../',
             footerMessage: 'Remember: Get to the edge, then cut upfield!'
         },
         'pick-play': {
             title: 'Pick Play - Rooks 8v8 Flag Football',
             tagline: 'Coordinated Passing Attack',
-            logoPath: '../../assets/rooks-logo-v2.svg',
-            basePath: '../../',
+            logoPath: '../assets/rooks-logo-v2.svg',
+            basePath: '../',
             footerMessage: 'Remember: Timing between WRs is critical!'
         },
         '44-zone': {
             title: '4-4 Zone Defense - Rooks 8v8 Flag Football',
             tagline: 'Base Defensive Scheme',
-            logoPath: '../../assets/rooks-logo-v2.svg',
-            basePath: '../../',
+            logoPath: '../assets/rooks-logo-v2.svg',
+            basePath: '../',
             footerMessage: 'Zone discipline and teamwork win games!'
         },
         'goal-line': {
             title: 'Goal Line Defense - Rooks 8v8 Flag Football',
             tagline: 'Short Yardage Stopper',
-            logoPath: '../../assets/rooks-logo-v2.svg',
-            basePath: '../../',
+            logoPath: '../assets/rooks-logo-v2.svg',
+            basePath: '../',
             footerMessage: 'Aggressive gap control stops everything!'
         },
         'prevent': {
             title: 'Prevent Defense - Rooks 8v8 Flag Football',
             tagline: 'Big Play Prevention',
-            logoPath: '../../assets/rooks-logo-v2.svg',
-            basePath: '../../',
+            logoPath: '../assets/rooks-logo-v2.svg',
+            basePath: '../',
             footerMessage: 'Smart coverage prevents big plays!'
         },
         // Teaching guide pages
