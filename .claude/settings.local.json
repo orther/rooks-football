@@ -29,7 +29,9 @@
       "Bash(gh repo view:*)",
       "Bash(gh:*)",
       "Bash(textutil:*)",
-      "Bash(pip install:*)"
+      "Bash(pip install:*)",
+      "mcp__playwright__browser_snapshot",
+      "mcp__playwright__browser_resize"
     ],
     "deny": []
   }

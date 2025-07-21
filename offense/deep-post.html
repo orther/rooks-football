@@ -8,29 +8,11 @@
     <meta name="description" content="Detailed breakdown of the Deep Post play for 8v8 contact flag football with extended protection and deep route timing.">
 </head>
 <body>
-    <header class="header">
-        <div class="container">
-            <h1>
-                <img src="../assets/rooks-logo-v2.svg" alt="Rooks Logo" class="logo">
-                Deep Post Play
-            </h1>
-            <p class="tagline">Deep Passing Play with Extended Protection</p>
-        </div>
-    </header>
-
-    <nav class="nav">
-        <div class="container">
-            <ul>
-                <li><a href="../">Home</a></li>
-                <li><a href="../offense/">Offensive Plays</a></li>
-                <li><a href="../defense/">Defensive Schemes</a></li>
-                <li><a href="../teaching/">Teaching System</a></li>
-                <li><a href="../practice/">Practice Plans</a></li>
-                <li><a href="../gameday/">Game Day</a></li>
-                <li><a href="../print/">Print Sheets</a></li>
-            </ul>
-        </div>
-    </nav>
+    <!-- Shared header placeholder -->
+    <div data-include="header"></div>
+    
+    <!-- Shared navigation placeholder -->
+    <div data-include="navigation"></div>
 
     <main class="container">
         <section class="content">
@@ -339,5 +321,13 @@
             <p>&copy; 2025 Rooks Football. Remember: Big plays require big patience - trust the system!</p>
         </div>
     </footer>
+    <script src="../assets/js/shared-header.js"></script>
+    <script src="../assets/js/mobile-nav.js"></script>
+    <script>
+        // Initialize shared components for deep-post page
+        document.addEventListener('DOMContentLoaded', function() {
+            RooksSharedComponents.init('deep-post', 'offense');
+        });
+    </script>
 </body>
 </html>

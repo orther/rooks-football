@@ -8,30 +8,11 @@
     <meta name="description" content="Printable quick reference sheets for 8v8 contact flag football, optimized for lamination and sideline use.">
 </head>
 <body>
-    <header class="header">
-        <div class="container">
-            <h1>
-                <img src="../assets/rooks-logo-v2.svg" alt="Rooks Logo" class="logo">
-                Printable Quick Reference Sheets
-            </h1>
-            <p class="tagline">Game Day Ready - Print, Laminate, and Take to the Field</p>
-        </div>
-    </header>
-
-    <nav class="nav">
-        <div class="container">
-            <ul>
-                <li><a href="../">Home</a></li>
-                <li><a href="../offense/">Offense</a></li>
-                <li><a href="../defense/">Defense</a></li>
-                <li><a href="../teaching/">Teaching</a></li>
-                <li><a href="../practice/">Practice</a></li>
-                <li><a href="../gameday/">Game Day</a></li>
-                <li><a href="../rules/">Rules</a></li>
-                <li><a href="#" class="active">Print</a></li>
-            </ul>
-        </div>
-    </nav>
+    <!-- Shared header placeholder -->
+    <div data-include="header"></div>
+    
+    <!-- Shared navigation placeholder -->
+    <div data-include="navigation"></div>
 
     <main class="container">
         <section class="content">
@@ -396,5 +377,13 @@
             <p>&copy; 2025 Rooks Football. Prepared coaches build confident teams!</p>
         </div>
     </footer>
+    <script src="../assets/js/shared-header.js"></script>
+    <script src="../assets/js/mobile-nav.js"></script>
+    <script>
+        // Initialize shared components for print page
+        document.addEventListener('DOMContentLoaded', function() {
+            RooksSharedComponents.init('print', 'print');
+        });
+    </script>
 </body>
 </html>

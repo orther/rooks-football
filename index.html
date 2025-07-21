@@ -8,30 +8,11 @@
     <meta name="description" content="Complete 8v8 Limited Contact Flag Football system for Pop Warner coaches, including playbooks, teaching guides, and printable resources.">
 </head>
 <body>
-    <header class="header">
-        <div class="container">
-            <h1>
-                <img src="assets/rooks-logo-v2.svg" alt="Rooks Logo" class="logo">
-                Rooks 2025 - Pop Warner 8v8 Limited Contact Flag Football
-            </h1>
-            <p class="tagline">Complete System for First-Time Coaches & Parents</p>
-        </div>
-    </header>
-
-    <nav class="nav">
-        <div class="container">
-            <ul>
-                <li><a href="#" class="active">Home</a></li>
-                <li><a href="offense/">Offense</a></li>
-                <li><a href="defense/">Defense</a></li>
-                <li><a href="teaching/">Teaching</a></li>
-                <li><a href="practice/">Practice</a></li>
-                <li><a href="gameday/">Game Day</a></li>
-                <li><a href="rules/">Rules</a></li>
-                <li><a href="print/">Print</a></li>
-            </ul>
-        </div>
-    </nav>
+    <!-- Shared header placeholder -->
+    <div data-include="header"></div>
+    
+    <!-- Shared navigation placeholder -->
+    <div data-include="navigation"></div>
 
     <main class="container">
         <section class="content">
@@ -217,11 +198,12 @@
         </div>
     </footer>
 
+    <script src="assets/js/shared-header.js"></script>
+    <script src="assets/js/mobile-nav.js"></script>
     <script>
-        // Simple navigation highlighting
+        // Initialize shared components for home page
         document.addEventListener('DOMContentLoaded', function() {
-            // Add any interactive features here
-            console.log('Rooks Football System loaded successfully!');
+            RooksSharedComponents.init('home', 'home');
         });
     </script>
 </body>

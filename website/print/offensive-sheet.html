@@ -37,7 +37,12 @@
 
     <nav class="nav no-print">
         <div class="container">
-            <ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul id="nav-menu">
                 <li><a href="../">Home</a></li>
                 <li><a href="../offense/">Offensive Plays</a></li>
                 <li><a href="../defense/">Defensive Schemes</a></li>
@@ -47,6 +52,7 @@
                 <li><a href="#" class="active">Print Sheets</a></li>
             </ul>
         </div>
+        <div class="nav-overlay" id="nav-overlay"></div>
     </nav>
 
     <div class="no-print" style="background: #e8f5e8; padding: 1rem; text-align: center; margin: 1rem 0;">
@@ -353,5 +359,6 @@
             <p>&copy; 2025 Rooks Football. Simple execution beats complex plays!</p>
         </div>
     </footer>
+    <script src="../assets/js/mobile-nav.js"></script>
 </body>
 </html>

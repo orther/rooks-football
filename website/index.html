@@ -20,7 +20,12 @@
 
     <nav class="nav">
         <div class="container">
-            <ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul id="nav-menu">
                 <li><a href="#" class="active">Home</a></li>
                 <li><a href="offense/">Offensive Plays</a></li>
                 <li><a href="defense/">Defensive Schemes</a></li>
@@ -31,6 +36,7 @@
                 <li><a href="print/">Print Sheets</a></li>
             </ul>
         </div>
+        <div class="nav-overlay" id="nav-overlay"></div>
     </nav>
 
     <main class="container">
@@ -217,12 +223,6 @@
         </div>
     </footer>
 
-    <script>
-        // Simple navigation highlighting
-        document.addEventListener('DOMContentLoaded', function() {
-            // Add any interactive features here
-            console.log('Rooks Football System loaded successfully!');
-        });
-    </script>
+    <script src="assets/js/mobile-nav.js"></script>
 </body>
 </html>
