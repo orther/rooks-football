@@ -34,12 +34,12 @@
   <text class="text" x="200" y="205" fill="black">QB</text>
   
   <!-- WR1 (receiver) -->
-  <circle class="offense" cx="300" cy="180" r="15"/>
-  <text class="text" x="300" y="185" fill="black">WR1</text>
+  <circle class="offense" cx="320" cy="180" r="15"/>
+  <text class="text" x="320" y="185" fill="black">WR1</text>
   
   <!-- WR2 (picker) -->
-  <circle class="offense" cx="320" cy="180" r="15"/>
-  <text class="text" x="320" y="185" fill="black">WR2</text>
+  <circle class="offense" cx="360" cy="180" r="15"/>
+  <text class="text" x="360" y="185" fill="black">WR2</text>
   
   <!-- Offensive Line -->
   <circle class="offense" cx="120" cy="180" r="15"/>
@@ -84,10 +84,10 @@
   
   <!-- Actions -->
   <!-- WR1 crossing route -->
-  <path class="route" d="M 300 165 L 260 140 L 220 120 L 180 110"/>
+  <path class="route" d="M 320 165 L 260 140 L 220 120 L 180 110"/>
   
   <!-- WR2 pick route -->
-  <path class="route" d="M 320 165 L 300 140 L 280 120" stroke="#ff00ff"/>
+  <path class="route" d="M 360 165 L 320 140 L 280 120" stroke="#ff00ff"/>
   
   <!-- Pick action -->
   <circle cx="280" cy="120" r="20" fill="none" stroke="#ff00ff" stroke-width="3" stroke-dasharray="3,3"/>
