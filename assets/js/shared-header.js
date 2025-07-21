@@ -174,25 +174,26 @@
         
         const basePath = config.basePath;
         
-        const navItems = [
-            { name: 'Home', href: basePath || '#', key: 'home' },
-            { 
+        // Define navigation sections
+        const navSections = {
+            'home': { name: 'Home', href: basePath || '#', key: 'home' },
+            'playbook': { 
                 name: 'Playbook', 
                 key: 'playbook',
                 items: [
-                    { name: 'Offense', href: `${basePath}offense/`, key: 'offense' },
+                    { name: 'Offense Overview', href: `${basePath}offense/`, key: 'offense' },
                     { name: 'Power Run', href: `${basePath}offense/power-run.html`, key: 'power-run' },
                     { name: 'Quick Slant', href: `${basePath}offense/quick-slant.html`, key: 'quick-slant' },
                     { name: 'Deep Post', href: `${basePath}offense/deep-post.html`, key: 'deep-post' },
                     { name: 'Sweep Right', href: `${basePath}offense/sweep-right.html`, key: 'sweep-right' },
                     { name: 'Pick Play', href: `${basePath}offense/pick-play.html`, key: 'pick-play' },
-                    { name: 'Defense', href: `${basePath}defense/`, key: 'defense' },
+                    { name: 'Defense Overview', href: `${basePath}defense/`, key: 'defense' },
                     { name: '4-4 Zone', href: `${basePath}defense/basic-44-zone.html`, key: '44-zone' },
                     { name: 'Goal Line', href: `${basePath}defense/goal-line-defense.html`, key: 'goal-line' },
                     { name: 'Prevent', href: `${basePath}defense/prevent-defense.html`, key: 'prevent' }
                 ]
             },
-            { 
+            'coaching': { 
                 name: 'Coaching', 
                 key: 'coaching',
                 items: [
@@ -202,7 +203,7 @@
                     { name: 'Gap Running', href: `${basePath}teaching/gap-running.html`, key: 'gap-running' }
                 ]
             },
-            { 
+            'planning': { 
                 name: 'Planning', 
                 key: 'planning',
                 items: [
@@ -211,7 +212,7 @@
                     { name: 'Rules', href: `${basePath}rules/`, key: 'rules' }
                 ]
             },
-            { 
+            'resources': { 
                 name: 'Resources', 
                 key: 'resources',
                 items: [
@@ -221,43 +222,93 @@
                     { name: 'Defensive Sheet', href: `${basePath}print/defensive-sheet.html`, key: 'defensive-sheet' }
                 ]
             }
-        ];
+        };
         
-        // Helper function to check if current page is in dropdown
-        function isInDropdown(dropdownItems, activePage) {
-            return dropdownItems.some(item => item.key === activePage);
+        // Helper function to check if current page is in section
+        function isInSection(sectionItems, activePage) {
+            if (!sectionItems) return false;
+            return sectionItems.some(item => item.key === activePage);
         }
         
-        const navItemsHtml = navItems.map(item => {
-            if (item.items) {
-                // Dropdown menu item
-                const isDropdownActive = isInDropdown(item.items, activePage);
-                const dropdownItemsHtml = item.items.map(subItem => 
-                    `<li><a href="${subItem.href}"${activePage === subItem.key ? ' class="active"' : ''}>${subItem.name}</a></li>`
+        // Determine active section
+        let activeSection = 'home';
+        for (const [sectionKey, section] of Object.entries(navSections)) {
+            if (section.key === activePage || (section.items && isInSection(section.items, activePage))) {
+                activeSection = sectionKey;
+                break;
+            }
+        }
+        
+        // Generate main navigation
+        const mainNavItems = Object.values(navSections).map(section => {
+            const isActive = activeSection === section.key;
+            const count = section.items ? section.items.length : '';
+            const countAttr = section.items ? ` data-count="${count}"` : '';
+            
+            if (section.items) {
+                return `<li><a href="#" data-section="${section.key}"${countAttr} class="${isActive ? 'active' : ''}">${section.name}</a></li>`;
+            } else {
+                return `<li><a href="${section.href}" class="${isActive ? 'active' : ''}">${section.name}</a></li>`;
+            }
+        }).join('\n                    ');
+        
+        // Generate sub navigation sections
+        const subNavSections = Object.entries(navSections).map(([sectionKey, section]) => {
+            if (!section.items) return '';
+            
+            const isActive = activeSection === sectionKey;
+            const subItems = section.items.map(item => 
+                `<li><a href="${item.href}" class="${activePage === item.key ? 'active' : ''}">${item.name}</a></li>`
+            ).join('\n                            ');
+            
+            return `
+                        <div class="nav-section ${isActive ? 'active' : ''}" data-section="${sectionKey}">
+                            <ul>
+                                ${subItems}
+                            </ul>
+                        </div>`;
+        }).join('');
+        
+        // Mobile navigation (simplified dropdown version for mobile)
+        const mobileNavItems = Object.values(navSections).map(section => {
+            if (section.items) {
+                const isActive = activeSection === section.key;
+                const subItemsHtml = section.items.map(item => 
+                    `<li><a href="${item.href}" class="${activePage === item.key ? 'active' : ''}">${item.name}</a></li>`
                 ).join('\n                        ');
                 
-                return `<li class="dropdown${isDropdownActive ? ' active' : ''}">
-                        <a href="#" class="dropdown-toggle">${item.name}</a>
+                return `<li class="dropdown${isActive ? ' active' : ''}">
+                        <a href="#" class="dropdown-toggle">${section.name}</a>
                         <ul class="dropdown-menu">
-                            ${dropdownItemsHtml}
+                            ${subItemsHtml}
                         </ul>
                     </li>`;
             } else {
-                // Regular menu item
-                return `<li><a href="${item.href}"${activePage === item.key ? ' class="active"' : ''}>${item.name}</a></li>`;
+                return `<li><a href="${section.href}" class="${activeSection === section.key ? 'active' : ''}">${section.name}</a></li>`;
             }
         }).join('\n                ');
         
         return `
         <nav class="nav">
             <div class="container">
+                <!-- Desktop Navigation -->
+                <div class="nav-main">
+                    <ul>
+                        ${mainNavItems}
+                    </ul>
+                </div>
+                <div class="nav-sub">
+                    ${subNavSections}
+                </div>
+                
+                <!-- Mobile Navigation -->
                 <div class="hamburger" id="hamburger">
                     <span></span>
                     <span></span>
                     <span></span>
                 </div>
-                <ul id="nav-menu">
-                    ${navItemsHtml}
+                <ul id="nav-menu" class="mobile-nav">
+                    ${mobileNavItems}
                 </ul>
             </div>
             <div class="nav-overlay" id="nav-overlay"></div>

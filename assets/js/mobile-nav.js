@@ -63,12 +63,48 @@
         console.log('Mobile navigation initialized successfully');
     }
     
-    // Expose the initialization function globally
+    function initializeDesktopNav() {
+        // Handle desktop navigation section switching
+        document.addEventListener('click', function(e) {
+            if (e.target.hasAttribute('data-section')) {
+                e.preventDefault();
+                
+                const targetSection = e.target.getAttribute('data-section');
+                
+                // Update active states on main nav
+                document.querySelectorAll('.nav-main a').forEach(link => {
+                    link.classList.remove('active');
+                });
+                e.target.classList.add('active');
+                
+                // Show corresponding sub nav section
+                document.querySelectorAll('.nav-section').forEach(section => {
+                    section.classList.remove('active');
+                });
+                
+                const targetNavSection = document.querySelector(`.nav-section[data-section="${targetSection}"]`);
+                if (targetNavSection) {
+                    targetNavSection.classList.add('active');
+                }
+            }
+        });
+        
+        console.log('Desktop navigation initialized successfully');
+    }
+    
+    // Expose the initialization functions globally
     window.RooksMobileNav = {
         init: initializeMobileNav
     };
     
+    window.RooksDesktopNav = {
+        init: initializeDesktopNav
+    };
+    
     // Also initialize on DOMContentLoaded as fallback
-    document.addEventListener('DOMContentLoaded', initializeMobileNav);
+    document.addEventListener('DOMContentLoaded', function() {
+        initializeMobileNav();
+        initializeDesktopNav();
+    });
     
 })();
