@@ -156,6 +156,77 @@ p {
   background-color: #3498db;
 }
 
+/* Dropdown Navigation */
+.nav .dropdown {
+  position: relative;
+}
+
+.nav .dropdown-toggle {
+  position: relative;
+  padding-right: 2rem;
+}
+
+.nav .dropdown-toggle::after {
+  content: "▼";
+  position: absolute;
+  right: 0.5rem;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 0.7rem;
+  transition: transform 0.3s ease;
+}
+
+.nav .dropdown:hover .dropdown-toggle::after {
+  transform: translateY(-50%) rotate(180deg);
+}
+
+.nav .dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #2c3e50;
+  min-width: 200px;
+  border-radius: 5px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-10px);
+  transition: all 0.3s ease;
+  z-index: 1000;
+  padding: 0.5rem 0;
+}
+
+.nav .dropdown:hover .dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.nav .dropdown-menu li {
+  width: 100%;
+}
+
+.nav .dropdown-menu a {
+  padding: 0.6rem 1rem;
+  border-radius: 0;
+  font-size: 0.85rem;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.nav .dropdown-menu li:last-child a {
+  border-bottom: none;
+}
+
+.nav .dropdown-menu a:hover,
+.nav .dropdown-menu a.active {
+  background-color: #3498db;
+  padding-left: 1.5rem;
+}
+
+.nav .dropdown.active > .dropdown-toggle {
+  background-color: #3498db;
+}
+
 /* Hamburger Menu */
 .hamburger {
   display: none;
@@ -468,6 +539,49 @@ li {
   .nav a:hover,
   .nav a.active {
     background-color: #3498db;
+  }
+  
+  /* Mobile Dropdown Navigation */
+  .nav .dropdown-menu {
+    position: static !important;
+    opacity: 0 !important;
+    visibility: hidden !important;
+    height: 0 !important;
+    overflow: hidden !important;
+    background: #2c3e50 !important;
+    box-shadow: none !important;
+    transform: none !important;
+    transition: all 0.3s ease !important;
+    padding: 0 !important;
+    border-radius: 0 !important;
+  }
+  
+  .nav .dropdown.mobile-open .dropdown-menu {
+    opacity: 1 !important;
+    visibility: visible !important;
+    height: auto !important;
+    padding: 0.5rem 0 !important;
+  }
+  
+  .nav .dropdown-toggle::after {
+    content: "▶" !important;
+    font-size: 0.8rem !important;
+  }
+  
+  .nav .dropdown.mobile-open .dropdown-toggle::after {
+    content: "▼" !important;
+  }
+  
+  .nav .dropdown-menu a {
+    padding: 0.8rem 2rem !important;
+    font-size: 0.8rem !important;
+    background: #2c3e50 !important;
+  }
+  
+  .nav .dropdown-menu a:hover,
+  .nav .dropdown-menu a.active {
+    background-color: #3498db !important;
+    padding-left: 2.5rem !important;
   }
   
   /* Mobile overlay */

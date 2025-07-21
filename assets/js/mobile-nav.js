@@ -35,9 +35,13 @@
         // Close menu on overlay click
         navOverlay.addEventListener('click', closeMenu);
         
-        // Close menu on navigation link click (mobile)
+        // Handle dropdown toggles on mobile
         navMenu.addEventListener('click', function(e) {
-            if (e.target.tagName === 'A') {
+            if (e.target.classList.contains('dropdown-toggle')) {
+                e.preventDefault();
+                const dropdown = e.target.closest('.dropdown');
+                dropdown.classList.toggle('mobile-open');
+            } else if (e.target.tagName === 'A' && !e.target.classList.contains('dropdown-toggle')) {
                 closeMenu();
             }
         });

@@ -176,18 +176,77 @@
         
         const navItems = [
             { name: 'Home', href: basePath || '#', key: 'home' },
-            { name: 'Offense', href: `${basePath}offense/`, key: 'offense' },
-            { name: 'Defense', href: `${basePath}defense/`, key: 'defense' },
-            { name: 'Teaching', href: `${basePath}teaching/`, key: 'teaching' },
-            { name: 'Practice', href: `${basePath}practice/`, key: 'practice' },
-            { name: 'Game Day', href: `${basePath}gameday/`, key: 'gameday' },
-            { name: 'Rules', href: `${basePath}rules/`, key: 'rules' },
-            { name: 'Print', href: `${basePath}print/`, key: 'print' }
+            { 
+                name: 'Playbook', 
+                key: 'playbook',
+                items: [
+                    { name: 'Offense', href: `${basePath}offense/`, key: 'offense' },
+                    { name: 'Power Run', href: `${basePath}offense/power-run.html`, key: 'power-run' },
+                    { name: 'Quick Slant', href: `${basePath}offense/quick-slant.html`, key: 'quick-slant' },
+                    { name: 'Deep Post', href: `${basePath}offense/deep-post.html`, key: 'deep-post' },
+                    { name: 'Sweep Right', href: `${basePath}offense/sweep-right.html`, key: 'sweep-right' },
+                    { name: 'Pick Play', href: `${basePath}offense/pick-play.html`, key: 'pick-play' },
+                    { name: 'Defense', href: `${basePath}defense/`, key: 'defense' },
+                    { name: '4-4 Zone', href: `${basePath}defense/basic-44-zone.html`, key: '44-zone' },
+                    { name: 'Goal Line', href: `${basePath}defense/goal-line-defense.html`, key: 'goal-line' },
+                    { name: 'Prevent', href: `${basePath}defense/prevent-defense.html`, key: 'prevent' }
+                ]
+            },
+            { 
+                name: 'Coaching', 
+                key: 'coaching',
+                items: [
+                    { name: 'Teaching Overview', href: `${basePath}teaching/`, key: 'teaching' },
+                    { name: '3-Step Drop', href: `${basePath}teaching/three-step-drop.html`, key: 'three-step-drop' },
+                    { name: 'QB-RB Handoff', href: `${basePath}teaching/qb-rb-handoff.html`, key: 'qb-rb-handoff' },
+                    { name: 'Gap Running', href: `${basePath}teaching/gap-running.html`, key: 'gap-running' }
+                ]
+            },
+            { 
+                name: 'Planning', 
+                key: 'planning',
+                items: [
+                    { name: 'Practice Plans', href: `${basePath}practice/`, key: 'practice' },
+                    { name: 'Game Day Guide', href: `${basePath}gameday/`, key: 'gameday' },
+                    { name: 'Rules', href: `${basePath}rules/`, key: 'rules' }
+                ]
+            },
+            { 
+                name: 'Resources', 
+                key: 'resources',
+                items: [
+                    { name: 'Print Materials', href: `${basePath}print/`, key: 'print' },
+                    { name: 'Complete Playsheet', href: `${basePath}print/complete-playsheet.html`, key: 'complete-playsheet' },
+                    { name: 'Offensive Sheet', href: `${basePath}print/offensive-sheet.html`, key: 'offensive-sheet' },
+                    { name: 'Defensive Sheet', href: `${basePath}print/defensive-sheet.html`, key: 'defensive-sheet' }
+                ]
+            }
         ];
         
-        const navItemsHtml = navItems.map(item => 
-            `<li><a href="${item.href}"${activePage === item.key ? ' class="active"' : ''}>${item.name}</a></li>`
-        ).join('\n                ');
+        // Helper function to check if current page is in dropdown
+        function isInDropdown(dropdownItems, activePage) {
+            return dropdownItems.some(item => item.key === activePage);
+        }
+        
+        const navItemsHtml = navItems.map(item => {
+            if (item.items) {
+                // Dropdown menu item
+                const isDropdownActive = isInDropdown(item.items, activePage);
+                const dropdownItemsHtml = item.items.map(subItem => 
+                    `<li><a href="${subItem.href}"${activePage === subItem.key ? ' class="active"' : ''}>${subItem.name}</a></li>`
+                ).join('\n                        ');
+                
+                return `<li class="dropdown${isDropdownActive ? ' active' : ''}">
+                        <a href="#" class="dropdown-toggle">${item.name}</a>
+                        <ul class="dropdown-menu">
+                            ${dropdownItemsHtml}
+                        </ul>
+                    </li>`;
+            } else {
+                // Regular menu item
+                return `<li><a href="${item.href}"${activePage === item.key ? ' class="active"' : ''}>${item.name}</a></li>`;
+            }
+        }).join('\n                ');
         
         return `
         <nav class="nav">
