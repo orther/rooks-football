@@ -31,7 +31,10 @@
       "Bash(textutil:*)",
       "Bash(pip install:*)",
       "mcp__playwright__browser_snapshot",
-      "mcp__playwright__browser_resize"
+      "mcp__playwright__browser_resize",
+      "Bash(npm init:*)",
+      "Bash(npm install:*)",
+      "Bash(npx:*)"
     ],
     "deny": []
   }

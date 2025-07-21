@@ -118,6 +118,28 @@
             logoPath: '../../assets/rooks-logo-v2.svg',
             basePath: '../../',
             footerMessage: 'Smart coverage prevents big plays!'
+        },
+        // Teaching guide pages
+        'three-step-drop': {
+            title: '3-Step Drop Technique - Rooks 8v8 Flag Football',
+            tagline: 'QB Fundamentals for Young Players',
+            logoPath: '../assets/rooks-logo-v2.svg',
+            basePath: '../',
+            footerMessage: 'Building confident quarterbacks, one step at a time!'
+        },
+        'qb-rb-handoff': {
+            title: 'QB to RB Handoff - Rooks 8v8 Flag Football',
+            tagline: 'Partnership Fundamentals',
+            logoPath: '../assets/rooks-logo-v2.svg',
+            basePath: '../',
+            footerMessage: 'Great partnerships make great plays!'
+        },
+        'gap-running': {
+            title: 'Gap Running Technique - Rooks 8v8 Flag Football',
+            tagline: 'Finding and Hitting Open Spaces',
+            logoPath: '../assets/rooks-logo-v2.svg',
+            basePath: '../',
+            footerMessage: 'Find the gap, hit it fast, and keep running!'
         }
     };
     
