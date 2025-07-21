@@ -9,98 +9,115 @@
             title: 'Rooks 2025 - Pop Warner 8v8 Limited Contact Flag Football',
             tagline: 'Complete System for First-Time Coaches & Parents',
             logoPath: 'assets/rooks-logo-v2.svg',
-            basePath: ''
+            basePath: '',
+            footerMessage: 'Built for successful 8v8 contact flag football coaching.',
+            footerExtra: 'Remember: Our success isn\'t measured by wins and losses, but by kids who love playing football!'
         },
         'offense': {
             title: 'Offensive Playbook - Rooks 8v8 Flag Football',
             tagline: '5 Simple Plays for Success',
             logoPath: '../assets/rooks-logo-v2.svg',
-            basePath: '../'
+            basePath: '../',
+            footerMessage: 'Simple execution beats complex plays!'
         },
         'defense': {
             title: 'Defensive Schemes - Rooks 8v8 Flag Football',
             tagline: '3 Defensive Schemes to Stop Everything',
             logoPath: '../assets/rooks-logo-v2.svg',
-            basePath: '../'
+            basePath: '../',
+            footerMessage: 'Simple, disciplined defense wins games!'
         },
         'teaching': {
             title: 'Teaching System - Rooks 8v8 Flag Football',
             tagline: 'Age-Specific Coaching Techniques',
             logoPath: '../assets/rooks-logo-v2.svg',
-            basePath: '../'
+            basePath: '../',
+            footerMessage: 'Great teachers build great players and great people!'
         },
         'practice': {
             title: 'Practice Plans - Rooks 8v8 Flag Football',
             tagline: '4-Week Progressive Training System',
             logoPath: '../assets/rooks-logo-v2.svg',
-            basePath: '../'
+            basePath: '../',
+            footerMessage: 'Great practices build great teams!'
         },
         'gameday': {
             title: 'Game Day Guide - Rooks 8v8 Flag Football',
             tagline: 'Everything You Need for Game Day Success',
             logoPath: '../assets/rooks-logo-v2.svg',
-            basePath: '../'
+            basePath: '../',
+            footerMessage: 'Great coaching creates great memories!'
         },
         'rules': {
             title: 'Official Rules - Rooks 8v8 Flag Football',
             tagline: '2024 WCC Flag Football - Complete Rule Reference',
             logoPath: '../assets/rooks-logo-v2.svg',
-            basePath: '../'
+            basePath: '../',
+            footerMessage: 'Rule compliance ensures safe, fun football for everyone!'
         },
         'print': {
             title: 'Printable Resources - Rooks 8v8 Flag Football',
             tagline: 'Quick Reference Sheets for Coaches',
             logoPath: '../assets/rooks-logo-v2.svg',
-            basePath: '../'
+            basePath: '../',
+            footerMessage: 'Prepared coaches build confident teams!'
         },
         // Play-specific pages
         'power-run': {
             title: 'Power Run Play - Rooks 8v8 Flag Football',
             tagline: 'Short Yardage Workhorse Play',
             logoPath: '../../assets/rooks-logo-v2.svg',
-            basePath: '../../'
+            basePath: '../../',
+            footerMessage: 'Remember: Simple execution beats complex plays!'
         },
         'quick-slant': {
             title: 'Quick Slant Play - Rooks 8v8 Flag Football',
             tagline: 'Bread & Butter Passing Play',
             logoPath: '../../assets/rooks-logo-v2.svg',
-            basePath: '../../'
+            basePath: '../../',
+            footerMessage: 'Remember: Quick beats complex - trust your timing!'
         },
         'deep-post': {
             title: 'Deep Post Play - Rooks 8v8 Flag Football',
             tagline: 'Big Play Special',
             logoPath: '../../assets/rooks-logo-v2.svg',
-            basePath: '../../'
+            basePath: '../../',
+            footerMessage: 'Remember: Big plays require big patience - trust the system!'
         },
         'sweep-right': {
             title: 'Sweep Right Play - Rooks 8v8 Flag Football',
             tagline: 'Outside Running Attack',
             logoPath: '../../assets/rooks-logo-v2.svg',
-            basePath: '../../'
+            basePath: '../../',
+            footerMessage: 'Remember: Get to the edge, then cut upfield!'
         },
         'pick-play': {
             title: 'Pick Play - Rooks 8v8 Flag Football',
             tagline: 'Coordinated Passing Attack',
             logoPath: '../../assets/rooks-logo-v2.svg',
-            basePath: '../../'
+            basePath: '../../',
+            footerMessage: 'Remember: Timing between WRs is critical!'
         },
         '44-zone': {
             title: '4-4 Zone Defense - Rooks 8v8 Flag Football',
             tagline: 'Base Defensive Scheme',
             logoPath: '../../assets/rooks-logo-v2.svg',
-            basePath: '../../'
+            basePath: '../../',
+            footerMessage: 'Zone discipline and teamwork win games!'
         },
         'goal-line': {
             title: 'Goal Line Defense - Rooks 8v8 Flag Football',
             tagline: 'Short Yardage Stopper',
             logoPath: '../../assets/rooks-logo-v2.svg',
-            basePath: '../../'
+            basePath: '../../',
+            footerMessage: 'Aggressive gap control stops everything!'
         },
         'prevent': {
             title: 'Prevent Defense - Rooks 8v8 Flag Football',
             tagline: 'Big Play Prevention',
             logoPath: '../../assets/rooks-logo-v2.svg',
-            basePath: '../../'
+            basePath: '../../',
+            footerMessage: 'Smart coverage prevents big plays!'
         }
     };
     
@@ -159,11 +176,32 @@
         </nav>`;
     }
     
+    // Create footer HTML
+    function createFooter(pageKey) {
+        const config = PAGE_CONFIGS[pageKey];
+        if (!config) return '';
+        
+        let footerContent = `<p>&copy; 2025 Rooks Football. ${config.footerMessage}</p>`;
+        
+        // Add extra footer content if available (like home page)
+        if (config.footerExtra) {
+            footerContent += `\n            <p>${config.footerExtra}</p>`;
+        }
+        
+        return `
+        <footer class="footer">
+            <div class="container">
+                ${footerContent}
+            </div>
+        </footer>`;
+    }
+    
     // Initialize shared components
     window.RooksSharedComponents = {
         init: function(pageKey, activePage) {
             const headerPlaceholder = document.querySelector('[data-include="header"]');
             const navPlaceholder = document.querySelector('[data-include="navigation"]');
+            const footerPlaceholder = document.querySelector('[data-include="footer"]');
             
             if (headerPlaceholder) {
                 headerPlaceholder.outerHTML = createHeader(pageKey);
@@ -171,6 +209,10 @@
             
             if (navPlaceholder) {
                 navPlaceholder.outerHTML = createNavigation(pageKey, activePage || pageKey);
+            }
+            
+            if (footerPlaceholder) {
+                footerPlaceholder.outerHTML = createFooter(pageKey);
             }
         }
     };

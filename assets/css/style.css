@@ -410,6 +410,11 @@ li {
     left: 0;
   }
   
+  /* Fix for container wrapper */
+  .nav .container ul.active {
+    left: 0;
+  }
+  
   .nav li {
     width: 100%;
     margin: 0;

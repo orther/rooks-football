@@ -8,35 +8,11 @@
     <meta name="description" content="Detailed breakdown of the Power Run play for 8v8 contact flag football with blocking schemes and teaching progression.">
 </head>
 <body>
-    <header class="header">
-        <div class="container">
-            <h1>
-                <img src="../assets/rooks-logo-v2.svg" alt="Rooks Logo" class="logo">
-                Power Run Play
-            </h1>
-            <p class="tagline">Inside Running Play with Blocking</p>
-        </div>
-    </header>
-
-    <nav class="nav">
-        <div class="container">
-            <div class="hamburger" id="hamburger">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-            <ul id="nav-menu">
-                <li><a href="../">Home</a></li>
-                <li><a href="../offense/">Offensive Plays</a></li>
-                <li><a href="../defense/">Defensive Schemes</a></li>
-                <li><a href="../teaching/">Teaching System</a></li>
-                <li><a href="../practice/">Practice Plans</a></li>
-                <li><a href="../gameday/">Game Day</a></li>
-                <li><a href="../print/">Print Sheets</a></li>
-            </ul>
-        </div>
-        <div class="nav-overlay" id="nav-overlay"></div>
-    </nav>
+    <!-- Shared header placeholder -->
+    <div data-include="header"></div>
+    
+    <!-- Shared navigation placeholder -->
+    <div data-include="navigation"></div>
 
     <main class="container">
         <section class="content">
@@ -358,11 +334,15 @@
         </section>
     </main>
 
-    <footer class="footer">
-        <div class="container">
-            <p>&copy; 2025 Rooks Football. Remember: Simple execution beats complex plays!</p>
-        </div>
-    </footer>
+    <!-- Shared footer placeholder -->
+    <div data-include="footer"></div>
+    <script src="../assets/js/shared-header.js"></script>
     <script src="../assets/js/mobile-nav.js"></script>
+    <script>
+        // Initialize shared components for Power Run page
+        document.addEventListener('DOMContentLoaded', function() {
+            RooksSharedComponents.init('power-run', 'power-run');
+        });
+    </script>
 </body>
 </html>
