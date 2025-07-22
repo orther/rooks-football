@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teaching System - Rooks Football 2005</title>
+    <link rel="stylesheet" href="../assets/css/tailwind.css">
+    <link rel="stylesheet" href="../assets/css/simple-sidebar.css">
+    <meta name="description" content="Complete teaching system for 8v8 contact flag football, designed for coaching kids ages 5-7 with progressive learning methods.">
+</head>
+<body class="sidebar-layout">
+    <!-- Mobile Menu Button -->
+    <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Open navigation menu">
+        ☰
+    </button>
+    
+    <!-- Mobile Overlay -->
+    <div class="mobile-overlay" id="mobile-overlay"></div>
+    
+    <!-- Simple Left Sidebar -->
+    <nav class="sidebar" id="sidebar">
+        <div class="sidebar-logo">
+            <img src="../assets/rooks-logo-v2.svg" alt="Rooks Logo">
+            <span>Rooks Football</span>
+        </div>
+        
+        <div class="nav-section">
+            <h3>Main Sections</h3>
+            <ul>
+                <li><a href="../">Home</a></li>
+                <li><a href="../offense/">Offense</a></li>
+                <li><a href="../defense/">Defense</a></li>
+                <li><a href="../teaching/" class="active">Teaching</a></li>
+                <li><a href="../practice/">Practice</a></li>
+                <li><a href="../gameday/">Game Day</a></li>
+                <li><a href="../print/">Printables</a></li>
+                <li><a href="../rules/">Rules</a></li>
+            </ul>
+        </div>
+        
+        <div class="nav-section">
+            <h3>Teaching Topics</h3>
+            <ul>
+                <li><a href="gap-running.html">Gap Running</a></li>
+                <li><a href="qb-rb-handoff.html">QB-RB Handoff</a></li>
+                <li><a href="three-step-drop.html">Three Step Drop</a></li>
+            </ul>
+        </div>
+    </nav>
+    
+    <!-- Main Content Area -->
+    <main class="sidebar-content">
+        <div class="container mx-auto px-6 py-8">
+            <section class="mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-6">📚 Teaching Philosophy for 8v8 Contact Flag Football</h2>
+                
+                <div class="bg-green-50 border border-green-200 rounded-lg p-6 mb-8">
+                    <p class="text-green-900"><strong>Our Teaching Approach:</strong> Safety first, progressive skill building, and fun engagement for kids ages 5-7 who are new to organized sports and contact concepts.</p>
+                </div>
+
+                <h3 class="text-2xl font-semibold text-gray-900 mb-4">Core Teaching Principles</h3>
+                <ul class="space-y-2 mb-8">
+                    <li class="flex items-start">
+                        <span class="text-green-600 mr-2">✓</span>
+                        <span><strong>Safety > Everything</strong> - Contact technique emphasized throughout</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="text-green-600 mr-2">✓</span>
+                        <span><strong>Simple > Complex</strong> - Master basics before advancing</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="text-green-600 mr-2">✓</span>
+                        <span><strong>Fun > Perfect</strong> - Engagement over perfection</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="text-green-600 mr-2">✓</span>
+                        <span><strong>Progressive Learning</strong> - Build skills systematically</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="text-green-600 mr-2">✓</span>
+                        <span><strong>Contact Safety First</strong> - Proper blocking taught from day one</span>
+                    </li>
+                </ul>
+
+                <h3 class="text-2xl font-semibold text-gray-900 mb-4">Age-Specific Considerations (5-7 Years Old)</h3>
+                <div class="overflow-x-auto mb-8">
+                    <table class="min-w-full bg-white border border-gray-200">
+                        <thead class="bg-gray-50">
+                            <tr>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Characteristic</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Teaching Adaptation</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Key Strategy</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-200">
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap font-semibold text-gray-900">Short Attention Span</td>
+                                <td class="px-6 py-4">5-10 minute activity segments</td>
+                                <td class="px-6 py-4">Frequent activity changes</td>
+                            </tr>
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap font-semibold text-gray-900">Need Movement</td>
+                                <td class="px-6 py-4">Teach while moving, not standing</td>
+                                <td class="px-6 py-4">Active demonstrations</td>
+                            </tr>
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap font-semibold text-gray-900">Learn Visually</td>
+                                <td class="px-6 py-4">Show first, explain second</td>
+                                <td class="px-6 py-4">Demonstration over instruction</td>
+                            </tr>
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap font-semibold text-gray-900">Love Stories/Games</td>
+                                <td class="px-6 py-4">Use imagination and narratives</td>
+                                <td class="px-6 py-4">Football as adventure</td>
+                            </tr>
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap font-semibold text-gray-900">Need Positive Feedback</td>
+                                <td class="px-6 py-4">5:1 praise to correction ratio</td>
+                                <td class="px-6 py-4">Celebrate effort over results</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section class="mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-6">🎯 Progressive Learning System</h2>
+
+                <h3 class="text-2xl font-semibold text-gray-900 mb-6">Phase 1: Foundation Skills (Weeks 1-2)</h3>
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-12">
+                    <div class="bg-green-50 border border-green-200 rounded-lg p-6">
+                        <h4 class="text-lg font-semibold text-green-900 mb-4">Safety & Contact Introduction</h4>
+                        <ul class="text-green-800 space-y-2 mb-4">
+                            <li><strong>Proper Athletic Stance</strong> - Balanced, ready position</li>
+                            <li><strong>Basic Blocking Stance</strong> - Low, safe, controlled</li>
+                            <li><strong>Flag Pulling Basics</strong> - Two hands, clean technique</li>
+                            <li><strong>Safety Rules</strong> - What contact is allowed</li>
+                        </ul>
+                        <p class="text-sm font-medium text-green-900"><strong>Teaching Method:</strong> Use pool noodles for safe blocking practice</p>
+                    </div>
+
+                    <div class="bg-blue-50 border border-blue-200 rounded-lg p-6">
+                        <h4 class="text-lg font-semibold text-blue-900 mb-4">Ball Handling Fundamentals</h4>
+                        <ul class="text-blue-800 space-y-2 mb-4">
+                            <li><strong>Snapping the Ball</strong> - Center to QB exchange</li>
+                            <li><strong>Handoff Technique</strong> - QB to RB fundamentals</li>
+                            <li><strong>Catching Basics</strong> - Two hands, secure grip</li>
+                            <li><strong>Ball Security</strong> - Protecting the football</li>
+                        </ul>
+                        <p class="text-sm font-medium text-blue-900"><strong>Teaching Method:</strong> Start with soft foam balls, progress to real footballs</p>
+                    </div>
+
+                    <div class="bg-purple-50 border border-purple-200 rounded-lg p-6">
+                        <h4 class="text-lg font-semibold text-purple-900 mb-4">Basic Positions</h4>
+                        <ul class="text-purple-800 space-y-2 mb-4">
+                            <li><strong>Offensive Positions</strong> - QB, RB, WR, Blockers</li>
+                            <li><strong>Defensive Positions</strong> - Rush, Coverage, Zones</li>
+                            <li><strong>Simple Responsibilities</strong> - "Your job is..."</li>
+                            <li><strong>Team Concepts</strong> - Working together</li>
+                        </ul>
+                        <p class="text-sm font-medium text-purple-900"><strong>Teaching Method:</strong> Use colored cones to mark positions and zones</p>
+                    </div>
+                </div>
+
+                <h3 class="text-2xl font-semibold text-gray-900 mb-6">Phase 2: Basic Plays (Weeks 3-4)</h3>
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-12">
+                    <div class="bg-red-50 border border-red-200 rounded-lg p-6">
+                        <h4 class="text-lg font-semibold text-red-900 mb-4">Offensive Play Introduction</h4>
+                        <p class="text-red-800 mb-3"><strong>Teach in This Order:</strong></p>
+                        <ol class="text-red-800 space-y-2 mb-4 list-decimal list-inside">
+                            <li><strong>Power Run</strong> - Handoff and follow blockers</li>
+                            <li><strong>Quick Slant</strong> - Throw and catch concept</li>
+                            <li><strong>Sweep Right</strong> - Outside running</li>
+                        </ol>
+                        <p class="text-sm font-medium text-red-900"><strong>Method:</strong> Walk through first, add speed gradually</p>
+                    </div>
+
+                    <div class="bg-blue-50 border border-blue-200 rounded-lg p-6">
+                        <h4 class="text-lg font-semibold text-blue-900 mb-4">Defensive Scheme Introduction</h4>
+                        <p class="text-blue-800 mb-3"><strong>Teach in This Order:</strong></p>
+                        <ol class="text-blue-800 space-y-2 mb-4 list-decimal list-inside">
+                            <li><strong>Basic 4-4 Zone</strong> - "Stay in your area"</li>
+                            <li><strong>Goal Line Defense</strong> - "Stop them here"</li>
+                        </ol>
+                        <p class="text-sm font-medium text-blue-900"><strong>Method:</strong> Use story themes like "Protect the castle"</p>
+                    </div>
+
+                    <div class="bg-yellow-50 border border-yellow-200 rounded-lg p-6">
+                        <h4 class="text-lg font-semibold text-yellow-900 mb-4">Contact Skill Progression</h4>
+                        <ul class="text-yellow-800 space-y-2 mb-4">
+                            <li><strong>Week 3:</strong> Light blocking with supervision</li>
+                            <li><strong>Week 4:</strong> Controlled contact in plays</li>
+                            <li><strong>Emphasis:</strong> Safety monitoring at all times</li>
+                            <li><strong>Progression:</strong> Touch → Light push → Proper block</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h3 class="text-2xl font-semibold text-gray-900 mb-6">Phase 3: Game Application (Weeks 5-8)</h3>
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                    <div class="bg-gray-50 border border-gray-200 rounded-lg p-6">
+                        <h4 class="text-lg font-semibold text-gray-900 mb-4">Advanced Concepts</h4>
+                        <ul class="text-gray-800 space-y-2 mb-4">
+                            <li><strong>Play Calling</strong> - QB learns to call plays</li>
+                            <li><strong>Adjustments</strong> - What to do when plays don't work</li>
+                            <li><strong>Game Situations</strong> - Goal line, two-minute drill</li>
+                            <li><strong>Full Contact</strong> - Game-speed with safety monitoring</li>
+                        </ul>
+                        <p class="text-sm font-medium text-gray-900"><strong>Method:</strong> Scrimmage focus with mistake-friendly environment</p>
+                    </div>
+
+                    <div class="bg-gray-50 border border-gray-200 rounded-lg p-6">
+                        <h4 class="text-lg font-semibold text-gray-900 mb-4">Position Rotation</h4>
+                        <ul class="text-gray-800 space-y-2 mb-4">
+                            <li><strong>Everyone Tries Everything</strong> - Build well-rounded players</li>
+                            <li><strong>Find Natural Positions</strong> - See where kids excel</li>
+                            <li><strong>Build Confidence</strong> - Success in different roles</li>
+                            <li><strong>Team Understanding</strong> - Appreciate all positions</li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-gray-50 border border-gray-200 rounded-lg p-6">
+                        <h4 class="text-lg font-semibold text-gray-900 mb-4">Competitive Elements</h4>
+                        <ul class="text-gray-800 space-y-2 mb-4">
+                            <li><strong>Offense vs Defense</strong> - Friendly competitions</li>
+                            <li><strong>Skill Challenges</strong> - Flag pulling contests</li>
+                            <li><strong>Team Goals</strong> - Execute 3 perfect plays</li>
+                            <li><strong>Individual Progress</strong> - Personal improvement tracking</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section class="mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-6">⏰ Daily Teaching Structure (90-Minute Practice)</h2>
+
+                <h3 class="text-2xl font-semibold text-gray-900 mb-4">Recommended Practice Flow</h3>
+                <div class="overflow-x-auto mb-8">
+                    <table class="min-w-full bg-white border border-gray-200">
+                        <thead class="bg-gray-50">
+                            <tr>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Time</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Activity</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Purpose</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Key Points</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-200">
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap font-semibold text-gray-900">0-15 min</td>
+                                <td class="px-6 py-4">Opening & Dynamic Warm-up</td>
+                                <td class="px-6 py-4">Safety check, energy building</td>
+                                <td class="px-6 py-4">Include story theme, check equipment</td>
+                            </tr>
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap font-semibold text-gray-900">15-40 min</td>
+                                <td class="px-6 py-4">Skill Development Stations</td>
+                                <td class="px-6 py-4">Individual technique work</td>
+                                <td class="px-6 py-4">Small groups, rotate every 8 minutes</td>
+                            </tr>
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap font-semibold text-gray-900">40-60 min</td>
+                                <td class="px-6 py-4">Play Teaching</td>
+                                <td class="px-6 py-4">Team concepts, play execution</td>
+                                <td class="px-6 py-4">Walk through → jog → run speed</td>
+                            </tr>
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap font-semibold text-gray-900">60-85 min</td>
+                                <td class="px-6 py-4">Team Scrimmage</td>
+                                <td class="px-6 py-4">Apply skills in game situations</td>
+                                <td class="px-6 py-4">15 min controlled, 10 min free play</td>
+                            </tr>
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap font-semibold text-gray-900">85-90 min</td>
+                                <td class="px-6 py-4">Cool Down & Team Huddle</td>
+                                <td class="px-6 py-4">Recovery and positive reinforcement</td>
+                                <td class="px-6 py-4">Stretch, praise effort, preview next</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="bg-gray-50 border-l-4 border-gray-400 p-6">
+                    <h4 class="text-lg font-semibold text-gray-900 mb-4">Station Teaching Tips</h4>
+                    <ul class="space-y-2">
+                        <li class="flex items-start">
+                            <span class="text-gray-600 mr-2">•</span>
+                            <span><strong>Station 1: Blocking Technique</strong> - Use pool noodles, proper stance, safety first</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-gray-600 mr-2">•</span>
+                            <span><strong>Station 2: Flag Pulling</strong> - Two-hand technique, balance, pursuit angles</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-gray-600 mr-2">•</span>
+                            <span><strong>Station 3: Ball Skills</strong> - Catching, handoffs, ball security</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-gray-600 mr-2">•</span>
+                            <span><strong>Keep Groups Small:</strong> 3-4 players per station maximum</span>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-6">🎭 Age-Specific Teaching Techniques</h2>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-8">
+                    <div class="bg-blue-50 border border-blue-200 rounded-lg p-6">
+                        <h3 class="text-xl font-semibold text-blue-900 mb-4">Ages 5-6 (Micro/Mite Level)</h3>
+                        
+                        <h4 class="text-lg font-semibold text-blue-800 mb-3">Characteristics & Adaptations</h4>
+                        <ul class="text-blue-800 space-y-2 mb-6">
+                            <li><strong>Attention Span:</strong> 3-5 minutes maximum per activity</li>
+                            <li><strong>Learning Style:</strong> Stories and imagination ("We're football superheroes!")</li>
+                            <li><strong>Commands:</strong> Simple directions ("Run to the red cone!")</li>
+                            <li><strong>Feedback:</strong> Constant positive reinforcement (high fives, stickers, cheers)</li>
+                        </ul>
+
+                        <h4 class="text-lg font-semibold text-blue-800 mb-3">Contact Teaching for 5-6 Year Olds</h4>
+                        <ul class="text-blue-800 space-y-2">
+                            <li><strong>Start with No Contact:</strong> Just blocking positions and movements</li>
+                            <li><strong>Use Props:</strong> Pool noodles, soft pads for safe practice</li>
+                            <li><strong>Make it Fun:</strong> "Gentle push like opening a heavy door"</li>
+                            <li><strong>Constant Supervision:</strong> Coach-to-player ratio 1:4 maximum</li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-green-50 border border-green-200 rounded-lg p-6">
+                        <h3 class="text-xl font-semibold text-green-900 mb-4">Ages 7-8 (Junior PeeWee Level)</h3>
+                        
+                        <h4 class="text-lg font-semibold text-green-800 mb-3">Characteristics & Adaptations</h4>
+                        <ul class="text-green-800 space-y-2 mb-6">
+                            <li><strong>Attention Span:</strong> 5-10 minutes per activity</li>
+                            <li><strong>Learning Style:</strong> Beginning strategy ("If they do this, we do that")</li>
+                            <li><strong>Commands:</strong> Simple responsibilities ("Your job is to block #5")</li>
+                            <li><strong>Feedback:</strong> Instruction with encouragement ("Great try! Keep your head up!")</li>
+                        </ul>
+
+                        <h4 class="text-lg font-semibold text-green-800 mb-3">Contact Teaching for 7-8 Year Olds</h4>
+                        <ul class="text-green-800 space-y-2">
+                            <li><strong>Full Plays Possible:</strong> Can learn complete plays with blocking</li>
+                            <li><strong>Position-Specific:</strong> QB coaching separate from linemen</li>
+                            <li><strong>Basic Adjustments:</strong> "If that doesn't work, try this"</li>
+                            <li><strong>Safety Emphasis:</strong> Understanding why we block safely</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section class="mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-6">⚠️ Common Challenges & Solutions</h2>
+
+                <div class="space-y-8">
+                    <div class="bg-yellow-50 border border-yellow-200 rounded-lg p-6">
+                        <h3 class="text-xl font-semibold text-yellow-900 mb-4">Challenge: "Kids Won't Listen"</h3>
+                        <h4 class="text-lg font-semibold text-yellow-800 mb-3">Solutions:</h4>
+                        <ul class="text-yellow-800 space-y-2">
+                            <li class="flex items-start">
+                                <span class="text-yellow-600 mr-2">•</span>
+                                <span><strong>More Movement, Less Talking</strong> - Teach while kids are moving</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-yellow-600 mr-2">•</span>
+                                <span><strong>Shorter Explanations</strong> - 30 seconds maximum</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-yellow-600 mr-2">•</span>
+                                <span><strong>Games Instead of Drills</strong> - Tag games for flag pulling practice</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-yellow-600 mr-2">•</span>
+                                <span><strong>Energy Management</strong> - Match your energy to theirs</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-orange-50 border border-orange-200 rounded-lg p-6">
+                        <h3 class="text-xl font-semibold text-orange-900 mb-4">Challenge: "Some Kids Are Much Better"</h3>
+                        <h4 class="text-lg font-semibold text-orange-800 mb-3">Solutions:</h4>
+                        <ul class="text-orange-800 space-y-2">
+                            <li class="flex items-start">
+                                <span class="text-orange-600 mr-2">•</span>
+                                <span><strong>Skill-Based Stations</strong> - Advanced kids help beginners</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-orange-600 mr-2">•</span>
+                                <span><strong>Different Expectations</strong> - Focus on individual improvement</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-orange-600 mr-2">•</span>
+                                <span><strong>Leadership Roles</strong> - Better players become helpers</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-orange-600 mr-2">•</span>
+                                <span><strong>Position Flexibility</strong> - Try kids in different roles</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-red-50 border border-red-200 rounded-lg p-6">
+                        <h3 class="text-xl font-semibold text-red-900 mb-4">Challenge: "Kids Are Afraid of Contact"</h3>
+                        <h4 class="text-lg font-semibold text-red-800 mb-3">Solutions:</h4>
+                        <ul class="text-red-800 space-y-2">
+                            <li class="flex items-start">
+                                <span class="text-red-600 mr-2">•</span>
+                                <span><strong>Start with No Contact</strong> - Just blocking positions</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-red-600 mr-2">•</span>
+                                <span><strong>Use Soft Equipment</strong> - Pool noodles, soft blocking pads</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-red-600 mr-2">•</span>
+                                <span><strong>Build Gradually</strong> - Light touch → light push → proper block</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-red-600 mr-2">•</span>
+                                <span><strong>Positive Examples</strong> - Show how fun and safe proper blocking is</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-red-600 mr-2">•</span>
+                                <span><strong>Never Force</strong> - Let them progress at their comfort level</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-purple-50 border border-purple-200 rounded-lg p-6">
+                        <h3 class="text-xl font-semibold text-purple-900 mb-4">Challenge: "Parents Want More Complex Plays"</h3>
+                        <h4 class="text-lg font-semibold text-purple-800 mb-3">Solutions:</h4>
+                        <ul class="text-purple-800 space-y-2">
+                            <li class="flex items-start">
+                                <span class="text-purple-600 mr-2">•</span>
+                                <span><strong>Explain the System</strong> - "We master basics before advancing"</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-purple-600 mr-2">•</span>
+                                <span><strong>Show Long-term Plan</strong> - "Here's what they'll learn next year"</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-purple-600 mr-2">•</span>
+                                <span><strong>Focus on Fundamentals</strong> - "Good basics prevent bad habits"</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-purple-600 mr-2">•</span>
+                                <span><strong>Demonstrate Success</strong> - Show how simple plays work well</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section class="mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-6">📊 Teaching Success Indicators</h2>
+
+                <h3 class="text-2xl font-semibold text-gray-900 mb-4">Weekly Progress Metrics</h3>
+                <div class="overflow-x-auto mb-8">
+                    <table class="min-w-full bg-white border border-gray-200">
+                        <thead class="bg-gray-50">
+                            <tr>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Skill Area</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Week 1-2</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Week 3-4</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Week 5-8</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-200">
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap font-semibold text-gray-900">Attention/Focus</td>
+                                <td class="px-6 py-4">Follow basic instructions</td>
+                                <td class="px-6 py-4">Stay engaged for 10 minutes</td>
+                                <td class="px-6 py-4">Focus through full plays</td>
+                            </tr>
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap font-semibold text-gray-900">Safety/Contact</td>
+                                <td class="px-6 py-4">Understand no-contact rules</td>
+                                <td class="px-6 py-4">Light contact with supervision</td>
+                                <td class="px-6 py-4">Safe contact in game situations</td>
+                            </tr>
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap font-semibold text-gray-900">Skill Execution</td>
+                                <td class="px-6 py-4">Attempt basic skills</td>
+                                <td class="px-6 py-4">Execute with prompting</td>
+                                <td class="px-6 py-4">Independent execution</td>
+                            </tr>
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap font-semibold text-gray-900">Team Concepts</td>
+                                <td class="px-6 py-4">Understand positions</td>
+                                <td class="px-6 py-4">Work together in plays</td>
+                                <td class="px-6 py-4">Help teammates succeed</td>
+                            </tr>
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap font-semibold text-gray-900">Enjoyment</td>
+                                <td class="px-6 py-4">Excited to participate</td>
+                                <td class="px-6 py-4">Eager for practice</td>
+                                <td class="px-6 py-4">Love playing football</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="bg-green-50 border border-green-200 rounded-lg p-6">
+                    <p class="text-green-900"><strong>Ultimate Success Measure:</strong> Are the kids excited to come to practice and proud to be part of the team? If yes, everything else will follow!</p>
+                </div>
+            </section>
+
+            <section class="mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-6">🔗 Teaching Resources & Tools</h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="bg-white border border-gray-200 rounded-lg p-6">
+                        <h3 class="text-lg font-semibold text-gray-900 mb-3">Practice Planning</h3>
+                        <ul class="space-y-2">
+                            <li><a href="../practice/" class="text-blue-600 hover:underline">Progressive Practice Plans</a> - Week-by-week structure</li>
+                            <li><a href="../gameday/" class="text-blue-600 hover:underline">Game Day Teaching</a> - Sideline coaching methods</li>
+                            <li><a href="../print/" class="text-blue-600 hover:underline">Printable Teaching Aids</a> - Visual learning tools</li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-white border border-gray-200 rounded-lg p-6">
+                        <h3 class="text-lg font-semibold text-gray-900 mb-3">Skill Development</h3>
+                        <ul class="space-y-2">
+                            <li><a href="../offense/" class="text-blue-600 hover:underline">Offensive Plays</a> - Teaching offensive concepts</li>
+                            <li><a href="../defense/" class="text-blue-600 hover:underline">Defensive Schemes</a> - Teaching defensive concepts</li>
+                            <li><strong class="text-gray-800">Contact Safety Protocols</strong> - Available in practice plans</li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-white border border-gray-200 rounded-lg p-6">
+                        <h3 class="text-lg font-semibold text-gray-900 mb-3">Equipment & Safety</h3>
+                        <ul class="space-y-2">
+                            <li><strong class="text-gray-800">Pool Noodles</strong> - Safe blocking practice</li>
+                            <li><strong class="text-gray-800">Soft Footballs</strong> - Beginning ball handling</li>
+                            <li><strong class="text-gray-800">Colored Cones</strong> - Visual zone marking</li>
+                            <li><strong class="text-gray-800">Flag Belts</strong> - Proper equipment fitting</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="bg-blue-50 border border-blue-200 rounded-lg p-6 mt-8">
+                    <p class="text-blue-900"><strong>Remember:</strong> Your enthusiasm and positive attitude are the most important teaching tools. Kids will mirror your energy and love for the game!</p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2025 Rooks Football. Great teachers build great players and great people!</p>
+        </div>
+    </footer>
+
+    <script>
+        // Navigation functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            // Active state management
+            const currentPath = window.location.pathname;
+            const links = document.querySelectorAll('.sidebar a');
+            
+            links.forEach(link => {
+                const href = link.getAttribute('href');
+                if (href === currentPath || 
+                    (currentPath.includes('/teaching/') && href === '../teaching/')) {
+                    link.classList.add('active');
+                }
+            });
+            
+            // Mobile menu functionality
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const sidebar = document.getElementById('sidebar');
+            const overlay = document.getElementById('mobile-overlay');
+            
+            function openMobileMenu() {
+                sidebar.classList.add('mobile-open');
+                overlay.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            }
+            
+            function closeMobileMenu() {
+                sidebar.classList.remove('mobile-open');
+                overlay.classList.remove('active');
+                document.body.style.overflow = '';
+            }
+            
+            mobileMenuBtn.addEventListener('click', openMobileMenu);
+            overlay.addEventListener('click', closeMobileMenu);
+            
+            // Close menu when clicking on a link
+            links.forEach(link => {
+                link.addEventListener('click', closeMobileMenu);
+            });
+            
+            // Close menu on escape key
+            document.addEventListener('keydown', function(e) {
+                if (e.key === 'Escape' && sidebar.classList.contains('mobile-open')) {
+                    closeMobileMenu();
+                }
+            });
+        });
+    </script>
+</body>
+</html>

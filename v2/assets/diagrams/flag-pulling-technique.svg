@@ -1,0 +1,332 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="480" height="300" viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg">
+  <!-- ==================== DESIGN SYSTEM DEFINITIONS ==================== -->
+  <defs>
+    <!-- PROFESSIONAL GRADIENT SYSTEM -->
+    <linearGradient id="fieldGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#5a8a6b;stop-opacity:1" />
+      <stop offset="30%" style="stop-color:#4a7c59;stop-opacity:1" />
+      <stop offset="70%" style="stop-color:#3e6b4a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2d5035;stop-opacity:1" />
+    </linearGradient>
+    
+    <radialGradient id="fieldSpotlight" cx="50%" cy="30%" r="60%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:0.08" />
+      <stop offset="100%" style="stop-color:#ffffff;stop-opacity:0.02" />
+    </radialGradient>
+    
+    <!-- TEAM BRANDED COLORS -->
+    <linearGradient id="offenseGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f3f4f6;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="defenseGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#3b82f6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1d4ed8;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- INSTRUCTIONAL COLORS -->
+    <linearGradient id="correctGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#10b981;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#059669;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="incorrectGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#ef4444;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#dc2626;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- HAND SKIN TONE -->
+    <linearGradient id="handGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#fdbcb4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f2a6a0;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- PROFESSIONAL SHADOW EFFECTS -->
+    <filter id="dropShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="1" dy="2" stdDeviation="2" flood-color="#000000" flood-opacity="0.3"/>
+    </filter>
+    
+    <filter id="softShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="1" dy="1" stdDeviation="1" flood-color="#000000" flood-opacity="0.2"/>
+    </filter>
+    
+    <filter id="textShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0.5" dy="0.5" stdDeviation="0.5" flood-color="#000000" flood-opacity="0.5"/>
+    </filter>
+    
+    <!-- PROFESSIONAL ARROW MARKERS -->
+    <marker id="primaryArrow" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#fbbf24" stroke="#f59e0b" stroke-width="0.5" filter="url(#softShadow)"/>
+    </marker>
+    
+    <marker id="correctArrow" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#10b981" stroke="#059669" stroke-width="0.5" filter="url(#softShadow)"/>
+    </marker>
+    
+    <marker id="incorrectArrow" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#ef4444" stroke="#dc2626" stroke-width="0.5" filter="url(#softShadow)"/>
+    </marker>
+    
+    <!-- SOPHISTICATED PATTERNS -->
+    <pattern id="fieldPattern" patternUnits="userSpaceOnUse" width="24" height="24" opacity="0.04">
+      <rect width="24" height="24" fill="none"/>
+      <path d="M 0 12 L 24 12 M 12 0 L 12 24" stroke="#ffffff" stroke-width="0.5"/>
+    </pattern>
+    
+    <!-- INSTRUCTION BACKGROUNDS -->
+    <linearGradient id="instructionBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#1f2937;stop-opacity:0.8" />
+      <stop offset="100%" style="stop-color:#111827;stop-opacity:0.8" />
+    </linearGradient>
+  </defs>
+  
+  <!-- ==================== PROFESSIONAL FIELD BACKGROUND ==================== -->
+  <rect width="480" height="300" fill="url(#fieldGradient)" rx="4"/>
+  <rect width="480" height="300" fill="url(#fieldSpotlight)" rx="4"/>
+  <rect width="480" height="300" fill="url(#fieldPattern)" rx="4"/>
+  
+  <!-- ==================== MAIN TITLE ==================== -->
+  <text x="240" y="25" text-anchor="middle" 
+        font-family="'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif" 
+        font-size="18" font-weight="800" 
+        fill="#ffffff" filter="url(#textShadow)"
+        letter-spacing="0.5px">
+    FLAG PULLING TECHNIQUE
+  </text>
+  
+  <!-- ==================== STEP 1: APPROACH ==================== -->
+  <g id="step1">
+    <rect x="20" y="50" width="210" height="90" fill="url(#instructionBg)" rx="6" filter="url(#dropShadow)"/>
+    
+    <text x="30" y="70" 
+          font-family="'Segoe UI', sans-serif" 
+          font-size="12" font-weight="700" 
+          fill="#fbbf24" filter="url(#textShadow)">
+      1. CONTROLLED APPROACH
+    </text>
+    
+    <!-- Ball carrier -->
+    <g transform="translate(90, 90)">
+      <circle cx="0" cy="0" r="12" fill="url(#offenseGradient)" stroke="#d1d5db" stroke-width="2" filter="url(#dropShadow)"/>
+      <text x="0" y="4" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="8" font-weight="700" fill="#000000">RUN</text>
+    </g>
+    
+    <!-- Flag belts -->
+    <rect x="75" y="82" width="5" height="12" fill="#ef4444" rx="2" filter="url(#softShadow)"/>
+    <rect x="100" y="82" width="5" height="12" fill="#ef4444" rx="2" filter="url(#softShadow)"/>
+    
+    <!-- Defender approaching -->
+    <g transform="translate(60, 90)">
+      <rect x="-10" y="-10" width="20" height="20" fill="url(#defenseGradient)" rx="4" filter="url(#dropShadow)"/>
+      <text x="0" y="4" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="8" font-weight="700" fill="#ffffff">DEF</text>
+    </g>
+    
+    <!-- Approach arrow -->
+    <path d="M 70 90 L 78 90" stroke="#fbbf24" stroke-width="2" fill="none" marker-end="url(#primaryArrow)" filter="url(#softShadow)"/>
+    
+    <!-- Instructions -->
+    <text x="130" y="80" 
+          font-family="'Segoe UI', sans-serif" 
+          font-size="9" font-weight="400" 
+          fill="#ffffff">
+      • Run with control
+    </text>
+    <text x="130" y="95" 
+          font-family="'Segoe UI', sans-serif" 
+          font-size="9" font-weight="400" 
+          fill="#ffffff">
+      • Get close to flag
+    </text>
+    <text x="130" y="110" 
+          font-family="'Segoe UI', sans-serif" 
+          font-size="9" font-weight="400" 
+          fill="#ffffff">
+      • Stay balanced
+    </text>
+  </g>
+  
+  <!-- ==================== STEP 2: HAND POSITION ==================== -->
+  <g id="step2">
+    <rect x="250" y="50" width="210" height="90" fill="url(#instructionBg)" rx="6" filter="url(#dropShadow)"/>
+    
+    <text x="260" y="70" 
+          font-family="'Segoe UI', sans-serif" 
+          font-size="12" font-weight="700" 
+          fill="#fbbf24" filter="url(#textShadow)">
+      2. PROPER HAND POSITION
+    </text>
+    
+    <!-- Enhanced hand illustration -->
+    <g transform="translate(310, 90)">
+      <!-- Palm -->
+      <ellipse cx="0" cy="0" rx="18" ry="12" fill="url(#handGradient)" stroke="#d1d5db" stroke-width="1" filter="url(#dropShadow)"/>
+      
+      <!-- Fingers -->
+      <rect x="-15" y="-12" width="6" height="16" fill="url(#handGradient)" stroke="#d1d5db" stroke-width="1" rx="3" filter="url(#softShadow)"/>
+      <rect x="-6" y="-15" width="6" height="20" fill="url(#handGradient)" stroke="#d1d5db" stroke-width="1" rx="3" filter="url(#softShadow)"/>
+      <rect x="3" y="-15" width="6" height="20" fill="url(#handGradient)" stroke="#d1d5db" stroke-width="1" rx="3" filter="url(#softShadow)"/>
+      <rect x="12" y="-12" width="6" height="16" fill="url(#handGradient)" stroke="#d1d5db" stroke-width="1" rx="3" filter="url(#softShadow)"/>
+      
+      <!-- Thumb -->
+      <ellipse cx="-25" cy="-3" rx="4" ry="8" fill="url(#handGradient)" stroke="#d1d5db" stroke-width="1" filter="url(#softShadow)"/>
+      
+      <!-- Flag in hand -->
+      <rect x="3" y="-4" width="12" height="6" fill="#ef4444" rx="2" filter="url(#softShadow)"/>
+      <text x="9" y="1" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="6" font-weight="700" fill="#ffffff">FLAG</text>
+    </g>
+    
+    <!-- Instructions -->
+    <text x="360" y="80" 
+          font-family="'Segoe UI', sans-serif" 
+          font-size="9" font-weight="400" 
+          fill="#ffffff">
+      • Use palm spread
+    </text>
+    <text x="360" y="95" 
+          font-family="'Segoe UI', sans-serif" 
+          font-size="9" font-weight="400" 
+          fill="#ffffff">
+      • Grab flag only
+    </text>
+    <text x="360" y="110" 
+          font-family="'Segoe UI', sans-serif" 
+          font-size="9" font-weight="400" 
+          fill="#ffffff">
+      • Be gentle
+    </text>
+  </g>
+  
+  <!-- ==================== STEP 3: EXECUTION ==================== -->
+  <g id="step3">
+    <rect x="20" y="160" width="210" height="90" fill="url(#instructionBg)" rx="6" filter="url(#dropShadow)"/>
+    
+    <text x="30" y="180" 
+          font-family="'Segoe UI', sans-serif" 
+          font-size="12" font-weight="700" 
+          fill="#fbbf24" filter="url(#textShadow)">
+      3. SAFE EXECUTION
+    </text>
+    
+    <!-- Ball carrier -->
+    <g transform="translate(70, 200)">
+      <circle cx="0" cy="0" r="12" fill="url(#offenseGradient)" stroke="#d1d5db" stroke-width="2" filter="url(#dropShadow)"/>
+      <text x="0" y="4" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="8" font-weight="700" fill="#000000">RUN</text>
+    </g>
+    
+    <!-- Flag being pulled -->
+    <rect x="85" y="192" width="5" height="12" fill="#ef4444" rx="2" filter="url(#softShadow)"/>
+    <path d="M 90 198 L 110 198" stroke="#fbbf24" stroke-width="2" fill="none" marker-end="url(#primaryArrow)" filter="url(#softShadow)"/>
+    
+    <!-- Defender -->
+    <g transform="translate(120, 200)">
+      <rect x="-10" y="-10" width="20" height="20" fill="url(#defenseGradient)" rx="4" filter="url(#dropShadow)"/>
+      <text x="0" y="4" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="8" font-weight="700" fill="#ffffff">DEF</text>
+    </g>
+    
+    <!-- Instructions -->
+    <text x="150" y="190" 
+          font-family="'Segoe UI', sans-serif" 
+          font-size="9" font-weight="400" 
+          fill="#ffffff">
+      • Smooth motion
+    </text>
+    <text x="150" y="205" 
+          font-family="'Segoe UI', sans-serif" 
+          font-size="9" font-weight="400" 
+          fill="#ffffff">
+      • No grabbing
+    </text>
+    <text x="150" y="220" 
+          font-family="'Segoe UI', sans-serif" 
+          font-size="9" font-weight="400" 
+          fill="#ffffff">
+      • Show referee
+    </text>
+  </g>
+  
+  <!-- ==================== WHAT NOT TO DO ==================== -->
+  <g id="whatNotToDo">
+    <rect x="250" y="160" width="100" height="90" fill="rgba(120, 30, 30, 0.8)" rx="6" filter="url(#dropShadow)"/>
+    
+    <text x="260" y="180" 
+          font-family="'Segoe UI', sans-serif" 
+          font-size="12" font-weight="700" 
+          fill="#ef4444" filter="url(#textShadow)">
+      ❌ DON'T:
+    </text>
+    
+    <!-- Wrong technique illustrations -->
+    <g transform="translate(280, 210)">
+      <!-- Grabbing player -->
+      <circle cx="0" cy="0" r="10" fill="url(#offenseGradient)" stroke="#d1d5db" stroke-width="1" filter="url(#softShadow)"/>
+      <rect x="15" y="-8" width="16" height="16" fill="url(#incorrectGradient)" rx="2" filter="url(#softShadow)"/>
+      <path d="M 10 0 L 15 -3" stroke="#ef4444" stroke-width="2" fill="none" marker-end="url(#incorrectArrow)" filter="url(#softShadow)"/>
+      <text x="8" y="20" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="7" font-weight="700" fill="#ef4444">GRAB</text>
+    </g>
+    
+    <!-- Instructions -->
+    <text x="260" y="200" 
+          font-family="'Segoe UI', sans-serif" 
+          font-size="9" font-weight="400" 
+          fill="#ffffff">
+      • No grabbing
+    </text>
+    <text x="260" y="215" 
+          font-family="'Segoe UI', sans-serif" 
+          font-size="9" font-weight="400" 
+          fill="#ffffff">
+      • No pushing
+    </text>
+    <text x="260" y="230" 
+          font-family="'Segoe UI', sans-serif" 
+          font-size="9" font-weight="400" 
+          fill="#ffffff">
+      • No tackling
+    </text>
+  </g>
+  
+  <!-- ==================== COACHING TIPS ==================== -->
+  <g id="coachingTips">
+    <rect x="370" y="160" width="90" height="90" fill="rgba(30, 120, 60, 0.8)" rx="6" filter="url(#dropShadow)"/>
+    
+    <text x="380" y="180" 
+          font-family="'Segoe UI', sans-serif" 
+          font-size="12" font-weight="700" 
+          fill="#10b981" filter="url(#textShadow)">
+      ✓ TIPS:
+    </text>
+    
+    <text x="380" y="200" 
+          font-family="'Segoe UI', sans-serif" 
+          font-size="9" font-weight="400" 
+          fill="#ffffff">
+      • Start slow
+    </text>
+    <text x="380" y="215" 
+          font-family="'Segoe UI', sans-serif" 
+          font-size="9" font-weight="400" 
+          fill="#ffffff">
+      • Practice lots
+    </text>
+    <text x="380" y="230" 
+          font-family="'Segoe UI', sans-serif" 
+          font-size="9" font-weight="400" 
+          fill="#ffffff">
+      • Have fun!
+    </text>
+  </g>
+  
+  <!-- ==================== KEY MESSAGE ==================== -->
+  <text x="240" y="280" text-anchor="middle" 
+        font-family="'Segoe UI', sans-serif" 
+        font-size="12" font-weight="700" 
+        fill="#fbbf24" filter="url(#textShadow)">
+    BE SAFE - PULL FLAGS GENTLY
+  </text>
+  
+  <!-- ==================== ACCESSIBILITY TITLE ==================== -->
+  <title>Embedded Flag Pulling Technique Guide</title>
+  <desc>Compact instructional guide for proper flag pulling technique in youth flag football for embedded display</desc>
+</svg>

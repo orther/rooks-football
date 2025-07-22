@@ -1,0 +1,105 @@
+<svg width="400" height="300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .field { fill: #2d5a27; stroke: white; stroke-width: 2; }
+      .line { stroke: white; stroke-width: 2; fill: none; }
+      .offense { fill: #ffd700; stroke: #333; stroke-width: 2; }
+      .defense { fill: #ff4444; stroke: #333; stroke-width: 2; }
+      .text { font-family: Arial, sans-serif; font-size: 12px; font-weight: bold; text-anchor: middle; }
+      .route { stroke: #00ffff; stroke-width: 3; fill: none; marker-end: url(#arrowhead); }
+      .pass { stroke: #00ff00; stroke-width: 4; fill: none; stroke-dasharray: 8,4; marker-end: url(#arrowhead2); }
+      .block { stroke: #ff6600; stroke-width: 3; fill: none; }
+    </style>
+    <marker id="arrowhead" markerWidth="5" markerHeight="3.5" refX="0" refY="1.75" orient="auto">
+      <polygon points="0 0, 5 1.75, 0 3.5" fill="#00ffff" />
+    </marker>
+    <marker id="arrowhead2" markerWidth="5" markerHeight="3.5" refX="0" refY="1.75" orient="auto">
+      <polygon points="0 0, 5 1.75, 0 3.5" fill="#00ff00" />
+    </marker>
+  </defs>
+  
+  <!-- Field -->
+  <rect class="field" width="400" height="300"/>
+  
+  <!-- Line of Scrimmage -->
+  <line class="line" x1="0" y1="150" x2="400" y2="150"/>
+  
+  <!-- Title -->
+  <text x="200" y="25" class="text" fill="white" font-size="16">Deep Post 8v8 Contact</text>
+  
+  <!-- Offensive Players -->
+  <!-- QB -->
+  <circle class="offense" cx="200" cy="200" r="15"/>
+  <text class="text" x="200" y="205" fill="black">QB</text>
+  
+  <!-- WR -->
+  <circle class="offense" cx="320" cy="180" r="15"/>
+  <text class="text" x="320" y="185" fill="black">WR</text>
+  
+  <!-- Offensive Line -->
+  <circle class="offense" cx="120" cy="180" r="15"/>
+  <text class="text" x="120" y="185" fill="black">LT</text>
+  
+  <circle class="offense" cx="160" cy="180" r="15"/>
+  <text class="text" x="160" y="185" fill="black">LG</text>
+  
+  <circle class="offense" cx="200" cy="180" r="15"/>
+  <text class="text" x="200" y="185" fill="black">C</text>
+  
+  <circle class="offense" cx="240" cy="180" r="15"/>
+  <text class="text" x="240" y="185" fill="black">RG</text>
+  
+  <circle class="offense" cx="280" cy="180" r="15"/>
+  <text class="text" x="280" y="185" fill="black">RT</text>
+  
+  <!-- FB -->
+  <circle class="offense" cx="200" cy="230" r="15"/>
+  <text class="text" x="200" y="235" fill="black">FB</text>
+  
+  <!-- Defensive Players -->
+  <rect class="defense" x="110" y="115" width="20" height="20"/>
+  <text class="text" x="120" y="130" fill="white">LE</text>
+  
+  <rect class="defense" x="150" y="115" width="20" height="20"/>
+  <text class="text" x="160" y="130" fill="white">DT</text>
+  
+  <rect class="defense" x="190" y="115" width="20" height="20"/>
+  <text class="text" x="200" y="130" fill="white">DT</text>
+  
+  <rect class="defense" x="230" y="115" width="20" height="20"/>
+  <text class="text" x="240" y="130" fill="white">RE</text>
+  
+  <rect class="defense" x="140" y="85" width="20" height="20"/>
+  <text class="text" x="150" y="100" fill="white">LB</text>
+  
+  <rect class="defense" x="240" y="85" width="20" height="20"/>
+  <text class="text" x="250" y="100" fill="white">LB</text>
+  
+  <rect class="defense" x="170" y="55" width="20" height="20"/>
+  <text class="text" x="180" y="70" fill="white">S</text>
+  
+  <rect class="defense" x="210" y="55" width="20" height="20"/>
+  <text class="text" x="220" y="70" fill="white">S</text>
+  
+  <!-- Actions -->
+  <!-- Post route -->
+  <path class="route" d="M 320 180 L 320 120 L 290 90 L 250 70 L 200 60"/>
+  
+  <!-- Deep pass -->
+  <path class="pass" d="M 200 185 L 200 60"/>
+  
+  <!-- Extended protection -->
+  <line class="block" x1="120" y1="165" x2="120" y2="135"/>
+  <line class="block" x1="160" y1="165" x2="160" y2="135"/>
+  <line class="block" x1="200" y1="165" x2="200" y2="135"/>
+  <line class="block" x1="240" y1="165" x2="240" y2="135"/>
+  <line class="block" x1="280" y1="165" x2="240" y2="135"/>
+  <line class="block" x1="200" y1="215" x2="150" y2="100"/>
+  
+  <!-- Protection indicator -->
+  <circle cx="200" cy="200" r="80" fill="none" stroke="rgba(255, 255, 0, 0.5)" stroke-width="3" stroke-dasharray="5,5"/>
+  <text x="200" y="270" class="text" fill="yellow" font-size="10">Extended Protection Zone</text>
+  
+  <!-- Legend -->
+  <text x="20" y="295" class="text" fill="white" font-size="10">● = Offense  ■ = Defense  → = Route  ⟶ = Deep Pass  ⟶ = Block</text>
+</svg>

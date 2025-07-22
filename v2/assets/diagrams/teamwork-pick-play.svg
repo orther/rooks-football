@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="350" height="200" viewBox="0 0 350 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Field background -->
+  <rect width="350" height="200" fill="#4a7c59" stroke="#ffffff" stroke-width="1"/>
+  
+  <!-- Field lines -->
+  <line x1="0" y1="100" x2="350" y2="100" stroke="#ffffff" stroke-width="1"/>
+  <line x1="87.5" y1="0" x2="87.5" y2="200" stroke="#ffffff" stroke-width="1" opacity="0.3"/>
+  <line x1="175" y1="0" x2="175" y2="200" stroke="#ffffff" stroke-width="1" opacity="0.3"/>
+  <line x1="262.5" y1="0" x2="262.5" y2="200" stroke="#ffffff" stroke-width="1" opacity="0.3"/>
+  
+  <!-- Title -->
+  <text x="175" y="15" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#ffffff">TEAMWORK - Pick Play</text>
+  
+  <!-- Line of Scrimmage -->
+  <line x1="25" y1="100" x2="325" y2="100" stroke="#ffff00" stroke-width="2"/>
+  
+  <!-- OFFENSE (Below line of scrimmage) -->
+  
+  <!-- Blockers (5 in line) -->
+  <circle cx="100" cy="115" r="8" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+  <text x="100" y="118" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7" font-weight="bold" fill="#000000">B</text>
+  
+  <circle cx="130" cy="115" r="8" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+  <text x="130" y="118" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7" font-weight="bold" fill="#000000">B</text>
+  
+  <circle cx="160" cy="115" r="8" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+  <text x="160" y="118" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7" font-weight="bold" fill="#000000">B</text>
+  
+  <circle cx="190" cy="115" r="8" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+  <text x="190" y="118" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7" font-weight="bold" fill="#000000">B</text>
+  
+  <circle cx="220" cy="115" r="8" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+  <text x="220" y="118" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7" font-weight="bold" fill="#000000">B</text>
+  
+  <!-- Quarterback -->
+  <circle cx="160" cy="145" r="8" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+  <text x="160" y="148" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7" font-weight="bold" fill="#000000">QB</text>
+  
+  <!-- Wide Receiver 1 (pick setter) -->
+  <circle cx="240" cy="95" r="8" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+  <text x="240" y="98" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="6" font-weight="bold" fill="#000000">WR1</text>
+  
+  <!-- Wide Receiver 2 (receiver) -->
+  <circle cx="260" cy="95" r="8" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+  <text x="260" y="98" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="6" font-weight="bold" fill="#000000">WR2</text>
+  
+  <!-- DEFENSE (Above line of scrimmage) -->
+  
+  <!-- Defensive Line (4 rushers) -->
+  <rect x="120" y="78" width="14" height="14" fill="#ff0000" stroke="#000000" stroke-width="1"/>
+  <text x="127" y="88" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7" font-weight="bold" fill="#ffffff">D</text>
+  
+  <rect x="153" y="78" width="14" height="14" fill="#ff0000" stroke="#000000" stroke-width="1"/>
+  <text x="160" y="88" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7" font-weight="bold" fill="#ffffff">D</text>
+  
+  <rect x="183" y="78" width="14" height="14" fill="#ff0000" stroke="#000000" stroke-width="1"/>
+  <text x="190" y="88" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7" font-weight="bold" fill="#ffffff">D</text>
+  
+  <rect x="213" y="78" width="14" height="14" fill="#ff0000" stroke="#000000" stroke-width="1"/>
+  <text x="220" y="88" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7" font-weight="bold" fill="#ffffff">D</text>
+  
+  <!-- Coverage (4 defenders) -->
+  <rect x="93" y="55" width="14" height="14" fill="#ff0000" stroke="#000000" stroke-width="1"/>
+  <text x="100" y="65" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7" font-weight="bold" fill="#ffffff">C</text>
+  
+  <rect x="133" y="55" width="14" height="14" fill="#ff0000" stroke="#000000" stroke-width="1"/>
+  <text x="140" y="65" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7" font-weight="bold" fill="#ffffff">C</text>
+  
+  <!-- Defenders covering WRs -->
+  <rect x="233" y="75" width="14" height="14" fill="#ff0000" stroke="#000000" stroke-width="1"/>
+  <text x="240" y="85" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7" font-weight="bold" fill="#ffffff">C</text>
+  
+  <rect x="253" y="75" width="14" height="14" fill="#ff0000" stroke="#000000" stroke-width="1"/>
+  <text x="260" y="85" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7" font-weight="bold" fill="#ffffff">C</text>
+  
+  <!-- PLAY ACTION ARROWS -->
+  
+  <!-- WR1 sets pick -->
+  <path d="M 240 95 L 240 75" stroke="#00ff00" stroke-width="1" fill="none" marker-end="url(#arrowhead)" stroke-dasharray="2,2"/>
+  <text x="248" y="85" font-family="Arial, Helvetica, sans-serif" font-size="7" font-weight="bold" fill="#00ff00">Pick</text>
+  
+  <!-- WR2 uses pick and breaks open -->
+  <path d="M 260 95 L 260 75 L 240 75" stroke="#00ff00" stroke-width="1" fill="none" marker-end="url(#arrowhead)" stroke-dasharray="2,2"/>
+  
+  <!-- WR2 breaks free behind pick -->
+  <path d="M 240 75 L 210 75" stroke="#ffff00" stroke-width="2" fill="none" marker-end="url(#arrowhead)"/>
+  <text x="215" y="65" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="bold" fill="#ffffff">Break</text>
+  
+  <!-- QB pass to WR2 -->
+  <path d="M 160 145 L 210 75" stroke="#ffff00" stroke-width="2" fill="none" marker-end="url(#arrowhead)" stroke-dasharray="4,2"/>
+  <text x="175" y="115" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="bold" fill="#ffffff">Pass</text>
+  
+  <!-- Pocket protection -->
+  <path d="M 100 115 L 100 92" stroke="#0099ff" stroke-width="1" fill="none" marker-end="url(#arrowhead)"/>
+  <path d="M 130 115 L 130 92" stroke="#0099ff" stroke-width="1" fill="none" marker-end="url(#arrowhead)"/>
+  <path d="M 160 115 L 160 92" stroke="#0099ff" stroke-width="1" fill="none" marker-end="url(#arrowhead)"/>
+  <path d="M 190 115 L 190 92" stroke="#0099ff" stroke-width="1" fill="none" marker-end="url(#arrowhead)"/>
+  <path d="M 220 115 L 220 92" stroke="#0099ff" stroke-width="1" fill="none" marker-end="url(#arrowhead)"/>
+  
+  <!-- Show pick happening -->
+  <circle cx="240" cy="75" r="12" fill="none" stroke="#ff6600" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="223" y="55" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="bold" fill="#ff6600">PICK</text>
+  
+  <!-- Arrow markers -->
+  <defs>
+    <marker id="arrowhead" markerWidth="6" markerHeight="4" refX="5" refY="2" orient="auto">
+      <polygon points="0 0, 6 2, 0 4" fill="#ffff00"/>
+    </marker>
+  </defs>
+  
+  <!-- Key action labels -->
+  <text x="185" y="130" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="bold" fill="#ffffff">Teamwork</text>
+</svg>

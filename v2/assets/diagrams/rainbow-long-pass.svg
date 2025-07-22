@@ -1,0 +1,346 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="350" height="200" viewBox="0 0 350 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- ==================== PROFESSIONAL DESIGN SYSTEM ==================== -->
+  <defs>
+    <!-- PROFESSIONAL GRADIENT SYSTEM -->
+    <linearGradient id="fieldGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#5a8a6b;stop-opacity:1" />
+      <stop offset="30%" style="stop-color:#4a7c59;stop-opacity:1" />
+      <stop offset="70%" style="stop-color:#3e6b4a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2d5035;stop-opacity:1" />
+    </linearGradient>
+    
+    <radialGradient id="fieldSpotlight" cx="50%" cy="30%" r="60%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:0.12" />
+      <stop offset="100%" style="stop-color:#ffffff;stop-opacity:0.02" />
+    </radialGradient>
+    
+    <!-- TEAM BRANDED COLORS -->
+    <linearGradient id="offenseGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f0f0f0;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="defenseGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#dc2626;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#b91c1c;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="primaryActionGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#fbbf24;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f59e0b;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="secondaryActionGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#22d3ee;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0891b2;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="deepPassGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#8b5cf6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#7c3aed;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- PROFESSIONAL SHADOW EFFECTS -->
+    <filter id="dropShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="1" dy="2" stdDeviation="2" flood-color="#000000" flood-opacity="0.25"/>
+    </filter>
+    
+    <filter id="softShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="1" dy="1" stdDeviation="1" flood-color="#000000" flood-opacity="0.15"/>
+    </filter>
+    
+    <filter id="textShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0.5" dy="0.5" stdDeviation="0.5" flood-color="#000000" flood-opacity="0.4"/>
+    </filter>
+    
+    <!-- PROFESSIONAL ARROW MARKERS -->
+    <marker id="primaryArrow" markerWidth="8" markerHeight="6" refX="6" refY="3" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 3, 0 6" fill="#fbbf24" stroke="#f59e0b" stroke-width="0.5" filter="url(#softShadow)"/>
+    </marker>
+    
+    <marker id="deepPassArrow" markerWidth="8" markerHeight="6" refX="6" refY="3" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 3, 0 6" fill="#8b5cf6" stroke="#7c3aed" stroke-width="0.5" filter="url(#softShadow)"/>
+    </marker>
+    
+    <marker id="blockingArrow" markerWidth="6" markerHeight="4" refX="5" refY="2" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 6 2, 0 4" fill="#0891b2" stroke="#0369a1" stroke-width="0.5" filter="url(#softShadow)"/>
+    </marker>
+    
+    <marker id="routeArrow" markerWidth="6" markerHeight="4" refX="5" refY="2" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 6 2, 0 4" fill="#059669" stroke="#047857" stroke-width="0.5" filter="url(#softShadow)"/>
+    </marker>
+    
+    <!-- SOPHISTICATED PATTERNS -->
+    <pattern id="fieldPattern" patternUnits="userSpaceOnUse" width="30" height="30" opacity="0.06">
+      <rect width="30" height="30" fill="none"/>
+      <path d="M 0 15 L 30 15 M 15 0 L 15 30" stroke="#ffffff" stroke-width="0.5"/>
+    </pattern>
+  </defs>
+  
+  <!-- ==================== MAIN FIELD BACKGROUND ==================== -->
+  <rect width="350" height="200" fill="url(#fieldGradient)"/>
+  <rect width="350" height="200" fill="url(#fieldSpotlight)"/>
+  <rect width="350" height="200" fill="url(#fieldPattern)"/>
+  
+  <!-- ==================== FIELD LAYOUT & MARKINGS ==================== -->
+  <!-- Field boundary -->
+  <rect x="0" y="0" width="350" height="200" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.7"/>
+  
+  <!-- Field lines with professional styling -->
+  <line x1="0" y1="100" x2="350" y2="100" stroke="#ffffff" stroke-width="1" opacity="0.8"/>
+  <line x1="87.5" y1="0" x2="87.5" y2="200" stroke="#ffffff" stroke-width="1" opacity="0.3"/>
+  <line x1="175" y1="0" x2="175" y2="200" stroke="#ffffff" stroke-width="1" opacity="0.3"/>
+  <line x1="262.5" y1="0" x2="262.5" y2="200" stroke="#ffffff" stroke-width="1" opacity="0.3"/>
+  
+  <!-- ==================== TITLE & HEADER ==================== -->
+  <text x="175" y="16" text-anchor="middle" 
+        font-family="'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif" 
+        font-size="12" font-weight="800" 
+        fill="#ffffff" filter="url(#textShadow)"
+        letter-spacing="0.5px">
+    RAINBOW - LONG PASS
+  </text>
+  
+  <!-- ==================== LINE OF SCRIMMAGE ==================== -->
+  <line x1="25" y1="100" x2="325" y2="100" stroke="url(#primaryActionGradient)" stroke-width="2" filter="url(#softShadow)"/>
+  
+  <!-- ==================== OFFENSE (Below LOS) ==================== -->
+  
+  <!-- Offensive Line (6 blockers for maximum protection) -->
+  <g transform="translate(85, 115)">
+    <circle cx="0" cy="0" r="8" fill="url(#offenseGradient)" stroke="#d1d5db" stroke-width="1" filter="url(#dropShadow)"/>
+    <text x="0" y="3" text-anchor="middle" 
+          font-family="'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif" 
+          font-size="6" font-weight="700" 
+          fill="#000000">TE</text>
+  </g>
+
+  <g transform="translate(115, 115)">
+    <circle cx="0" cy="0" r="8" fill="url(#offenseGradient)" stroke="#d1d5db" stroke-width="1" filter="url(#dropShadow)"/>
+    <text x="0" y="3" text-anchor="middle" 
+          font-family="'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif" 
+          font-size="6" font-weight="700" 
+          fill="#000000">LT</text>
+  </g>
+
+  <g transform="translate(140, 115)">
+    <circle cx="0" cy="0" r="8" fill="url(#offenseGradient)" stroke="#d1d5db" stroke-width="1" filter="url(#dropShadow)"/>
+    <text x="0" y="3" text-anchor="middle" 
+          font-family="'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif" 
+          font-size="6" font-weight="700" 
+          fill="#000000">LG</text>
+  </g>
+
+  <g transform="translate(175, 115)">
+    <circle cx="0" cy="0" r="8" fill="url(#offenseGradient)" stroke="#d1d5db" stroke-width="1" filter="url(#dropShadow)"/>
+    <text x="0" y="3" text-anchor="middle" 
+          font-family="'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif" 
+          font-size="6" font-weight="700" 
+          fill="#000000">C</text>
+  </g>
+
+  <g transform="translate(210, 115)">
+    <circle cx="0" cy="0" r="8" fill="url(#offenseGradient)" stroke="#d1d5db" stroke-width="1" filter="url(#dropShadow)"/>
+    <text x="0" y="3" text-anchor="middle" 
+          font-family="'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif" 
+          font-size="6" font-weight="700" 
+          fill="#000000">RG</text>
+  </g>
+
+  <g transform="translate(235, 115)">
+    <circle cx="0" cy="0" r="8" fill="url(#offenseGradient)" stroke="#d1d5db" stroke-width="1" filter="url(#dropShadow)"/>
+    <text x="0" y="3" text-anchor="middle" 
+          font-family="'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif" 
+          font-size="6" font-weight="700" 
+          fill="#000000">RT</text>
+  </g>
+
+  <!-- Quarterback -->
+  <g transform="translate(175, 145)">
+    <circle cx="0" cy="0" r="9" fill="url(#offenseGradient)" stroke="#d1d5db" stroke-width="1" filter="url(#dropShadow)"/>
+    <text x="0" y="3" text-anchor="middle" 
+          font-family="'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif" 
+          font-size="7" font-weight="700" 
+          fill="#000000">QB</text>
+  </g>
+
+  <!-- Wide Receiver (deep route) -->
+  <g transform="translate(265, 115)">
+    <circle cx="0" cy="0" r="8" fill="url(#offenseGradient)" stroke="#d1d5db" stroke-width="1" filter="url(#dropShadow)"/>
+    <text x="0" y="3" text-anchor="middle" 
+          font-family="'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif" 
+          font-size="6" font-weight="700" 
+          fill="#000000">WR</text>
+  </g>
+
+  <!-- Running Back (protection) -->
+  <g transform="translate(145, 145)">
+    <circle cx="0" cy="0" r="8" fill="url(#offenseGradient)" stroke="#d1d5db" stroke-width="1" filter="url(#dropShadow)"/>
+    <text x="0" y="3" text-anchor="middle" 
+          font-family="'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif" 
+          font-size="7" font-weight="700" 
+          fill="#000000">RB</text>
+  </g>
+
+  <!-- ==================== DEFENSE (Above LOS) ==================== -->
+  
+  <!-- Defensive Line (4 rushers) -->
+  <g transform="translate(125, 78)">
+    <rect x="-8" y="-8" width="16" height="16" fill="url(#defenseGradient)" rx="2" filter="url(#dropShadow)"/>
+    <text x="0" y="3" text-anchor="middle" 
+          font-family="'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif" 
+          font-size="6" font-weight="700" 
+          fill="#ffffff">DE</text>
+  </g>
+  
+  <g transform="translate(150, 78)">
+    <rect x="-8" y="-8" width="16" height="16" fill="url(#defenseGradient)" rx="2" filter="url(#dropShadow)"/>
+    <text x="0" y="3" text-anchor="middle" 
+          font-family="'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif" 
+          font-size="6" font-weight="700" 
+          fill="#ffffff">DT</text>
+  </g>
+  
+  <g transform="translate(200, 78)">
+    <rect x="-8" y="-8" width="16" height="16" fill="url(#defenseGradient)" rx="2" filter="url(#dropShadow)"/>
+    <text x="0" y="3" text-anchor="middle" 
+          font-family="'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif" 
+          font-size="6" font-weight="700" 
+          fill="#ffffff">DT</text>
+  </g>
+  
+  <g transform="translate(225, 78)">
+    <rect x="-8" y="-8" width="16" height="16" fill="url(#defenseGradient)" rx="2" filter="url(#dropShadow)"/>
+    <text x="0" y="3" text-anchor="middle" 
+          font-family="'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif" 
+          font-size="6" font-weight="700" 
+          fill="#ffffff">DE</text>
+  </g>
+  
+  <!-- Linebackers -->
+  <g transform="translate(100, 55)">
+    <rect x="-8" y="-8" width="16" height="16" fill="url(#defenseGradient)" rx="2" filter="url(#dropShadow)"/>
+    <text x="0" y="3" text-anchor="middle" 
+          font-family="'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif" 
+          font-size="6" font-weight="700" 
+          fill="#ffffff">LB</text>
+  </g>
+  
+  <g transform="translate(175, 55)">
+    <rect x="-8" y="-8" width="16" height="16" fill="url(#defenseGradient)" rx="2" filter="url(#dropShadow)"/>
+    <text x="0" y="3" text-anchor="middle" 
+          font-family="'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif" 
+          font-size="6" font-weight="700" 
+          fill="#ffffff">LB</text>
+  </g>
+  
+  <g transform="translate(250, 55)">
+    <rect x="-8" y="-8" width="16" height="16" fill="url(#defenseGradient)" rx="2" filter="url(#dropShadow)"/>
+    <text x="0" y="3" text-anchor="middle" 
+          font-family="'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif" 
+          font-size="6" font-weight="700" 
+          fill="#ffffff">LB</text>
+  </g>
+  
+  <!-- Secondary (Deep Coverage) -->
+  <g transform="translate(85, 35)">
+    <rect x="-8" y="-8" width="16" height="16" fill="url(#defenseGradient)" rx="2" filter="url(#dropShadow)"/>
+    <text x="0" y="3" text-anchor="middle" 
+          font-family="'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif" 
+          font-size="6" font-weight="700" 
+          fill="#ffffff">CB</text>
+  </g>
+  
+  <g transform="translate(175, 25)">
+    <rect x="-8" y="-8" width="16" height="16" fill="url(#defenseGradient)" rx="2" filter="url(#dropShadow)"/>
+    <text x="0" y="3" text-anchor="middle" 
+          font-family="'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif" 
+          font-size="6" font-weight="700" 
+          fill="#ffffff">S</text>
+  </g>
+  
+  <g transform="translate(265, 35)">
+    <rect x="-8" y="-8" width="16" height="16" fill="url(#defenseGradient)" rx="2" filter="url(#dropShadow)"/>
+    <text x="0" y="3" text-anchor="middle" 
+          font-family="'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif" 
+          font-size="6" font-weight="700" 
+          fill="#ffffff">CB</text>
+  </g>
+
+  <!-- ==================== PLAY ACTION ARROWS ==================== -->
+  
+  <!-- WR Deep Route -->
+  <path d="M 265 115 L 265 80 L 265 50 L 265 30 L 300 20" stroke="url(#secondaryActionGradient)" stroke-width="2" fill="none" 
+        marker-end="url(#routeArrow)" filter="url(#softShadow)"/>
+  <text x="275" y="70" 
+        font-family="'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif" 
+        font-size="8" font-weight="700" 
+        fill="#22d3ee" filter="url(#textShadow)">
+    Deep Route
+  </text>
+  
+  <!-- Long pass trajectory (rainbow arc) -->
+  <path d="M 175 145 Q 235 80 300 20" stroke="url(#deepPassGradient)" stroke-width="3" fill="none" 
+        marker-end="url(#deepPassArrow)" stroke-dasharray="5,3" filter="url(#softShadow)"/>
+  <text x="220" y="95" 
+        font-family="'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif" 
+        font-size="8" font-weight="700" 
+        fill="#8b5cf6" filter="url(#textShadow)">
+    RAINBOW
+  </text>
+  
+  <!-- Extended pocket protection -->
+  <path d="M 85 115 L 85 92" stroke="#0891b2" stroke-width="1" fill="none" 
+        marker-end="url(#blockingArrow)" filter="url(#softShadow)"/>
+  <path d="M 115 115 L 115 92" stroke="#0891b2" stroke-width="1" fill="none" 
+        marker-end="url(#blockingArrow)" filter="url(#softShadow)"/>
+  <path d="M 140 115 L 140 92" stroke="#0891b2" stroke-width="1" fill="none" 
+        marker-end="url(#blockingArrow)" filter="url(#softShadow)"/>
+  <path d="M 175 115 L 175 92" stroke="#0891b2" stroke-width="1" fill="none" 
+        marker-end="url(#blockingArrow)" filter="url(#softShadow)"/>
+  <path d="M 210 115 L 210 92" stroke="#0891b2" stroke-width="1" fill="none" 
+        marker-end="url(#blockingArrow)" filter="url(#softShadow)"/>
+  <path d="M 235 115 L 235 92" stroke="#0891b2" stroke-width="1" fill="none" 
+        marker-end="url(#blockingArrow)" filter="url(#softShadow)"/>
+  
+  <!-- RB protection -->
+  <path d="M 145 145 L 145 120" stroke="#0891b2" stroke-width="1" fill="none" 
+        marker-end="url(#blockingArrow)" filter="url(#softShadow)"/>
+  <text x="155" y="135" 
+        font-family="'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif" 
+        font-size="7" font-weight="600" 
+        fill="#0891b2" filter="url(#textShadow)">
+    Block
+  </text>
+  
+  <!-- ==================== LEGEND ==================== -->
+  <g transform="translate(20, 180)">
+    <text x="0" y="0" 
+          font-family="'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif" 
+          font-size="8" font-weight="600" 
+          fill="#ffffff">
+      LEGEND:
+    </text>
+    <circle cx="40" cy="8" r="5" fill="url(#offenseGradient)" stroke="#d1d5db" stroke-width="1"/>
+    <text x="50" y="11" 
+          font-family="'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif" 
+          font-size="7" font-weight="400" 
+          fill="#ffffff">
+      Offense
+    </text>
+    <rect x="80" y="3" width="10" height="10" fill="url(#defenseGradient)" rx="1" stroke="#b91c1c" stroke-width="1"/>
+    <text x="95" y="11" 
+          font-family="'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif" 
+          font-size="7" font-weight="400" 
+          fill="#ffffff">
+      Defense
+    </text>
+    <text x="140" y="11" 
+          font-family="'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif" 
+          font-size="7" font-weight="400" 
+          fill="#8b5cf6">
+      • Deep rainbow pass
+    </text>
+  </g>
+</svg>

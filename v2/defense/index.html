@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Defensive Schemes - Rooks Football 2005</title>
+    <link rel="stylesheet" href="../assets/css/tailwind.css">
+    <link rel="stylesheet" href="../assets/css/simple-sidebar.css">
+    <meta name="description" content="3 simple defensive schemes for 8v8 contact flag football, designed for beginners with zone coverage and proper flag pulling.">
+</head>
+<body class="sidebar-layout">
+    <!-- Mobile Menu Button -->
+    <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Open navigation menu">
+        ☰
+    </button>
+    
+    <!-- Mobile Overlay -->
+    <div class="mobile-overlay" id="mobile-overlay"></div>
+    
+    <!-- Simple Left Sidebar -->
+    <nav class="sidebar" id="sidebar">
+        <div class="sidebar-logo">
+            <img src="../assets/rooks-logo-v2.svg" alt="Rooks Logo">
+            <span>Rooks Football</span>
+        </div>
+        
+        <div class="nav-section">
+            <h3>Main Sections</h3>
+            <ul>
+                <li><a href="../">Home</a></li>
+                <li><a href="../offense/">Offense</a></li>
+                <li><a href="../defense/" class="active">Defense</a></li>
+                <li><a href="../teaching/">Teaching</a></li>
+                <li><a href="../practice/">Practice</a></li>
+                <li><a href="../gameday/">Game Day</a></li>
+                <li><a href="../print/">Printables</a></li>
+                <li><a href="../rules/">Rules</a></li>
+            </ul>
+        </div>
+        
+        <div class="nav-section">
+            <h3>Defensive Schemes</h3>
+            <ul>
+                <li><a href="basic-44-zone.html">Basic 4-4 Zone</a></li>
+                <li><a href="goal-line-defense.html">Goal Line Defense</a></li>
+                <li><a href="prevent-defense.html">Prevent Defense</a></li>
+            </ul>
+        </div>
+    </nav>
+    
+    <!-- Main Content Area -->
+    <main class="sidebar-content">
+        <div class="container mx-auto px-6 py-8">
+            <section class="mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-6">🛡️ Defensive Philosophy: Master 3 Schemes, Stop Everything</h2>
+                
+                <div class="bg-green-50 border border-green-200 rounded-lg p-6 mb-8">
+                    <p class="text-green-900"><strong>Our Approach:</strong> Simple, effective, teachable defense. These 3 schemes, properly executed, can handle any offensive situation while building confidence in young players.</p>
+                </div>
+
+                <h3 class="text-2xl font-semibold text-gray-900 mb-4">8v8 Contact Format Defensive Advantages</h3>
+                <ul class="space-y-2 mb-8">
+                    <li class="flex items-start">
+                        <span class="text-blue-600 mr-2">•</span>
+                        <span><strong>Zone coverage</strong> - Easier to teach than man-to-man</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="text-blue-600 mr-2">•</span>
+                        <span><strong>Multiple rushers</strong> - 2-4 players can rush QB</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="text-blue-600 mr-2">•</span>
+                        <span><strong>Deep protection</strong> - Safeties prevent big plays</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="text-blue-600 mr-2">•</span>
+                        <span><strong>Flag pulling focus</strong> - Primary method to stop offense</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="text-blue-600 mr-2">•</span>
+                        <span><strong>Team communication</strong> - All 8 players work together</span>
+                    </li>
+                </ul>
+
+                <h3 class="text-2xl font-semibold text-gray-900 mb-4">Defensive Positions & Responsibilities</h3>
+                <div class="overflow-x-auto mb-8">
+                    <table class="min-w-full bg-white border border-gray-200">
+                        <thead class="bg-gray-50">
+                            <tr>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Position</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Primary Role</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Key Skills</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-200">
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap font-semibold text-gray-900">LE/RE (Ends)</td>
+                                <td class="px-6 py-4">Rush QB, contain outside</td>
+                                <td class="px-6 py-4">Controlled rush, flag pulling</td>
+                            </tr>
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap font-semibold text-gray-900">LDT/RDT (Tackles)</td>
+                                <td class="px-6 py-4">Rush QB, control inside gaps</td>
+                                <td class="px-6 py-4">Gap control, pursuit</td>
+                            </tr>
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap font-semibold text-gray-900">LLB/RLB (Linebackers)</td>
+                                <td class="px-6 py-4">Cover short zones, run support</td>
+                                <td class="px-6 py-4">Zone coverage, communication</td>
+                            </tr>
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap font-semibold text-gray-900">LS/RS (Safeties)</td>
+                                <td class="px-6 py-4">Cover deep zones, prevent big plays</td>
+                                <td class="px-6 py-4">Deep coverage, flag pulling</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section class="mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-6">📋 The 3 Essential Defensive Schemes</h2>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 xl:grid-cols-3 gap-8">
+                    <div class="bg-blue-50 border border-blue-200 rounded-lg p-6">
+                        <h3 class="text-xl font-semibold text-blue-900 mb-4">1. Basic 4-4 Zone Defense</h3>
+                        <div class="mb-4">
+                            <img src="../assets/diagrams/basic-44-zone.svg" alt="Basic 4-4 Zone Defense Diagram" class="w-full h-auto rounded">
+                        </div>
+                        <p class="text-blue-800 mb-2"><strong>Formation:</strong> 4 rushers on line, 4 coverage players behind</p>
+                        <p class="text-blue-800 mb-2"><strong>When to Use:</strong> Base defense, every down, when unsure what to call</p>
+                        <p class="text-blue-800 mb-4"><strong>Key Points:</strong> Zone coverage, controlled rush, communication</p>
+                        <a href="basic-44-zone.html" class="inline-block bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700">View Details</a>
+                    </div>
+
+                    <div class="bg-red-50 border border-red-200 rounded-lg p-6">
+                        <h3 class="text-xl font-semibold text-red-900 mb-4">2. Goal Line Defense</h3>
+                        <div class="mb-4">
+                            <img src="../assets/diagrams/goal-line-defense.svg" alt="Goal Line Defense Diagram" class="w-full h-auto rounded">
+                        </div>
+                        <p class="text-red-800 mb-2"><strong>Formation:</strong> 6 players on line, 2 safeties deep</p>
+                        <p class="text-red-800 mb-2"><strong>When to Use:</strong> Goal line, short yardage, must-stop situations</p>
+                        <p class="text-red-800 mb-4"><strong>Key Points:</strong> Aggressive rush, gap control, stop runs immediately</p>
+                        <a href="goal-line-defense.html" class="inline-block bg-red-600 text-white px-4 py-2 rounded hover:bg-red-700">View Details</a>
+                    </div>
+
+                    <div class="bg-green-50 border border-green-200 rounded-lg p-6">
+                        <h3 class="text-xl font-semibold text-green-900 mb-4">3. Prevent Defense</h3>
+                        <div class="mb-4">
+                            <img src="../assets/diagrams/prevent-defense.svg" alt="Prevent Defense Diagram" class="w-full h-auto rounded">
+                        </div>
+                        <p class="text-green-800 mb-2"><strong>Formation:</strong> 2 rushers, 6 coverage players</p>
+                        <p class="text-green-800 mb-2"><strong>When to Use:</strong> Long yardage, end of game, prevent big plays</p>
+                        <p class="text-green-800 mb-4"><strong>Key Points:</strong> Deep coverage, controlled rush, no big plays</p>
+                        <a href="prevent-defense.html" class="inline-block bg-green-600 text-white px-4 py-2 rounded hover:bg-green-700">View Details</a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-6">📊 Defensive Play Calling Strategy</h2>
+
+                <h3 class="text-2xl font-semibold text-gray-900 mb-4">Situational Defense Calling</h3>
+                <div class="overflow-x-auto mb-8">
+                    <table class="min-w-full bg-white border border-gray-200">
+                        <thead class="bg-gray-50">
+                            <tr>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Situation</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Primary Defense</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Backup Option</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Notes</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-200">
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap font-semibold text-gray-900">1st & 10</td>
+                                <td class="px-6 py-4">4-4 Zone</td>
+                                <td class="px-6 py-4">Goal Line</td>
+                                <td class="px-6 py-4">Base defense</td>
+                            </tr>
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap font-semibold text-gray-900">2nd & Long</td>
+                                <td class="px-6 py-4">4-4 Zone</td>
+                                <td class="px-6 py-4">Prevent</td>
+                                <td class="px-6 py-4">Stop big plays</td>
+                            </tr>
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap font-semibold text-gray-900">2nd & Short</td>
+                                <td class="px-6 py-4">Goal Line</td>
+                                <td class="px-6 py-4">4-4 Zone</td>
+                                <td class="px-6 py-4">Stop the run</td>
+                            </tr>
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap font-semibold text-gray-900">3rd & Long</td>
+                                <td class="px-6 py-4">Prevent</td>
+                                <td class="px-6 py-4">4-4 Zone</td>
+                                <td class="px-6 py-4">No big plays</td>
+                            </tr>
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap font-semibold text-gray-900">3rd & Short</td>
+                                <td class="px-6 py-4">Goal Line</td>
+                                <td class="px-6 py-4">4-4 Zone</td>
+                                <td class="px-6 py-4">Must stop</td>
+                            </tr>
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap font-semibold text-gray-900">Goal Line</td>
+                                <td class="px-6 py-4">Goal Line</td>
+                                <td class="px-6 py-4">4-4 Zone</td>
+                                <td class="px-6 py-4">Stop touchdown</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h3 class="text-2xl font-semibold text-gray-900 mb-4">Game Flow Strategy</h3>
+                <div class="bg-gray-50 border-l-4 border-gray-400 p-6 mb-8">
+                    <h4 class="text-lg font-semibold text-gray-900 mb-4">Quarter-by-Quarter Approach</h4>
+                    <ul class="space-y-2">
+                        <li class="flex items-start">
+                            <span class="text-gray-600 mr-2">•</span>
+                            <span><strong>1st Quarter:</strong> Use 4-4 Zone to see what offense does</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-gray-600 mr-2">•</span>
+                            <span><strong>2nd Quarter:</strong> Adjust based on offensive tendencies</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-gray-600 mr-2">•</span>
+                            <span><strong>3rd Quarter:</strong> Use what's working, stay disciplined</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-gray-600 mr-2">•</span>
+                            <span><strong>4th Quarter:</strong> Match situation (Goal Line for stops, Prevent for big plays)</span>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-6">🎯 Fundamental Defensive Rules</h2>
+                
+                <div class="bg-yellow-50 border border-yellow-200 rounded-lg p-6 mb-8">
+                    <p class="text-yellow-900"><strong>Contact Guidelines for 8v8 Defense:</strong> All contact must be light and controlled while pursuing ball carriers and rushing the QB.</p>
+                </div>
+
+                <h3 class="text-2xl font-semibold text-gray-900 mb-4">Universal Defensive Rules</h3>
+                <ul class="space-y-2 mb-8">
+                    <li class="flex items-start">
+                        <span class="text-green-600 mr-2">✓</span>
+                        <span><strong>Stay in your zone</strong> until ball comes to you</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="text-green-600 mr-2">✓</span>
+                        <span><strong>Communicate constantly</strong> - "Ball!" "Help!" "Switch!"</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="text-green-600 mr-2">✓</span>
+                        <span><strong>Swarm to ball carrier</strong> - everyone goes to ball</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="text-green-600 mr-2">✓</span>
+                        <span><strong>Pull flags cleanly</strong> - grab with both hands, no tackling</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="text-green-600 mr-2">✓</span>
+                        <span><strong>Work together</strong> - help your teammates</span>
+                    </li>
+                </ul>
+
+                <h3 class="text-2xl font-semibold text-gray-900 mb-4">Flag Pulling Technique</h3>
+                <ul class="space-y-2 mb-8">
+                    <li class="flex items-start">
+                        <span class="text-blue-600 mr-2">❇️</span>
+                        <span>Approach controlled - don't run past ball carrier</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="text-blue-600 mr-2">❇️</span>
+                        <span>Get close - arms length distance</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="text-blue-600 mr-2">❇️</span>
+                        <span>Both hands - grab flags with palms, fingers spread</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="text-blue-600 mr-2">❇️</span>
+                        <span>Clean pull - flags not player</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="text-blue-600 mr-2">❇️</span>
+                        <span>Stay balanced - don't lunge or dive</span>
+                    </li>
+                </ul>
+
+                <div class="bg-gray-50 border-l-4 border-gray-400 p-6">
+                    <h4 class="text-lg font-semibold text-gray-900 mb-4">Teaching Flag Pulling to Young Players</h4>
+                    <p class="text-gray-700 mb-4">For 5-7 year olds, flag pulling must be taught progressively:</p>
+                    <ol class="space-y-2">
+                        <li class="text-gray-700"><strong>Week 1:</strong> Stationary flag pulling practice</li>
+                        <li class="text-gray-700"><strong>Week 2:</strong> Slow motion flag pulling with movement</li>
+                        <li class="text-gray-700"><strong>Week 3:</strong> Game speed flag pulling with proper technique</li>
+                        <li class="text-gray-700"><strong>Week 4:</strong> Advanced flag pulling in game situations</li>
+                    </ol>
+                </div>
+            </section>
+
+            <section class="mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-6">🚨 Rush Technique & Coverage</h2>
+
+                <h3 class="text-2xl font-semibold text-gray-900 mb-4">Rush Technique (4-4 Zone & Goal Line)</h3>
+                <ul class="space-y-2 mb-8">
+                    <li class="flex items-start">
+                        <span class="text-red-600 mr-2">•</span>
+                        <span><strong>Get off low</strong> - fire off snap, stay below blockers</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="text-red-600 mr-2">•</span>
+                        <span><strong>Use hands</strong> - push blockers, don't grab jerseys</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="text-red-600 mr-2">•</span>
+                        <span><strong>Controlled speed</strong> - don't run past QB</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="text-red-600 mr-2">•</span>
+                        <span><strong>Keep QB in front</strong> - contain, don't let escape</span>
+                    </li>
+                </ul>
+
+                <h3 class="text-2xl font-semibold text-gray-900 mb-4">Coverage Technique (All Schemes)</h3>
+                <ul class="space-y-2 mb-8">
+                    <li class="flex items-start">
+                        <span class="text-purple-600 mr-2">•</span>
+                        <span><strong>Eyes on QB</strong> first, then find receivers in your zone</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="text-purple-600 mr-2">•</span>
+                        <span><strong>Backpedal</strong> - stay between receiver and goal line</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="text-purple-600 mr-2">•</span>
+                        <span><strong>Break on ball</strong> - when QB throws, go get it</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="text-purple-600 mr-2">•</span>
+                        <span><strong>Communicate</strong> - tell teammates what you see</span>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-6">🔗 Quick Links</h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="bg-white border border-gray-200 rounded-lg p-6">
+                        <h3 class="text-lg font-semibold text-gray-900 mb-3">Individual Scheme Details</h3>
+                        <p class="text-gray-700 mb-4">Detailed breakdowns of each defensive scheme with coaching points:</p>
+                        <ul class="space-y-2">
+                            <li><a href="basic-44-zone.html" class="text-blue-600 hover:underline">Basic 4-4 Zone Details</a></li>
+                            <li><a href="goal-line-defense.html" class="text-blue-600 hover:underline">Goal Line Defense Details</a></li>
+                            <li><a href="prevent-defense.html" class="text-blue-600 hover:underline">Prevent Defense Details</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-white border border-gray-200 rounded-lg p-6">
+                        <h3 class="text-lg font-semibold text-gray-900 mb-3">Related Resources</h3>
+                        <ul class="space-y-2">
+                            <li><a href="../offense/" class="text-blue-600 hover:underline">Offensive Plays</a> - What we're defending against</li>
+                            <li><a href="../teaching/" class="text-blue-600 hover:underline">Teaching System</a> - Age-appropriate coaching methods</li>
+                            <li><a href="../practice/" class="text-blue-600 hover:underline">Practice Plans</a> - Week-by-week progression</li>
+                            <li><a href="../print/defensive-sheet.html" class="text-blue-600 hover:underline">Printable Quick Reference</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2025 Rooks Football. Simple, disciplined defense wins games!</p>
+        </div>
+    </footer>
+
+    <script>
+        // Navigation functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            // Active state management
+            const currentPath = window.location.pathname;
+            const links = document.querySelectorAll('.sidebar a');
+            
+            links.forEach(link => {
+                const href = link.getAttribute('href');
+                if (href === currentPath || 
+                    (currentPath.includes('/defense/') && href === '../defense/')) {
+                    link.classList.add('active');
+                }
+            });
+            
+            // Mobile menu functionality
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const sidebar = document.getElementById('sidebar');
+            const overlay = document.getElementById('mobile-overlay');
+            
+            function openMobileMenu() {
+                sidebar.classList.add('mobile-open');
+                overlay.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            }
+            
+            function closeMobileMenu() {
+                sidebar.classList.remove('mobile-open');
+                overlay.classList.remove('active');
+                document.body.style.overflow = '';
+            }
+            
+            mobileMenuBtn.addEventListener('click', openMobileMenu);
+            overlay.addEventListener('click', closeMobileMenu);
+            
+            // Close menu when clicking on a link
+            links.forEach(link => {
+                link.addEventListener('click', closeMobileMenu);
+            });
+            
+            // Close menu on escape key
+            document.addEventListener('keydown', function(e) {
+                if (e.key === 'Escape' && sidebar.classList.contains('mobile-open')) {
+                    closeMobileMenu();
+                }
+            });
+        });
+    </script>
+</body>
+</html>
