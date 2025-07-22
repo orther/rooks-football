@@ -1,0 +1,320 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom base styles */
+@layer base {
+  body {
+    @apply bg-background text-gray-700 leading-relaxed;
+  }
+  
+  h1 {
+    @apply text-3xl md:text-4xl font-bold text-secondary-800 mb-4;
+  }
+  
+  h2 {
+    @apply text-2xl md:text-3xl font-semibold text-secondary-800 mb-3;
+  }
+  
+  h3 {
+    @apply text-xl md:text-2xl font-medium text-secondary-700 mb-2;
+  }
+  
+  h4 {
+    @apply text-lg md:text-xl font-medium text-secondary-700 mb-2;
+  }
+  
+  p {
+    @apply mb-4 leading-relaxed;
+  }
+  
+  a {
+    @apply text-primary-500 hover:text-primary-700 transition-colors duration-200;
+  }
+}
+
+/* Component library */
+@layer components {
+  /* Container */
+  .container {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+  
+  /* Header */
+  .header {
+    @apply bg-secondary-800 text-white py-6 mb-8;
+  }
+  
+  .header h1 {
+    @apply text-white text-2xl md:text-3xl font-bold mb-2;
+  }
+  
+  .header .tagline {
+    @apply text-secondary-200 text-sm md:text-base opacity-90;
+  }
+  
+  /* Navigation System */
+  .nav {
+    @apply bg-secondary-800 sticky top-0 z-50 shadow-lg mb-8;
+  }
+  
+  .nav-mobile-header {
+    @apply flex items-center justify-between p-4;
+  }
+  
+  .nav-mobile-toggle {
+    @apply inline-flex items-center p-2 rounded-md text-primary-200 hover:text-white hover:bg-secondary-700 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-primary-500 transition-colors;
+  }
+  
+  .nav-icon {
+    @apply w-6 h-6;
+  }
+  
+  .nav-desktop {
+    @apply px-4 py-0;
+  }
+  
+  .nav-menu {
+    @apply flex flex-wrap items-center space-x-8;
+  }
+  
+  .nav-item {
+    @apply relative;
+  }
+  
+  .nav-item-dropdown {
+    @apply relative;
+  }
+  
+  .nav-link {
+    @apply text-primary-100 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-primary-500;
+  }
+  
+  .nav-dropdown-trigger {
+    @apply text-primary-100 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-primary-500 inline-flex items-center;
+  }
+  
+  .nav-dropdown-icon {
+    @apply w-4 h-4 ml-1 transition-transform duration-200;
+  }
+  
+  .nav-dropdown-menu {
+    @apply absolute top-full left-0 mt-2 w-56 bg-white rounded-md shadow-lg ring-1 ring-black ring-opacity-5 focus:outline-none z-50 opacity-0 invisible transform scale-95 transition-all duration-200;
+  }
+  
+  .nav-dropdown-menu[aria-hidden="false"] {
+    @apply opacity-100 visible transform scale-100;
+  }
+  
+  .nav-dropdown-link {
+    @apply block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-gray-900 transition-colors duration-150;
+  }
+  
+  /* Mobile Navigation */
+  .nav-mobile {
+    @apply bg-secondary-800 border-t border-secondary-700;
+  }
+  
+  .nav-mobile-section {
+    @apply border-b border-secondary-700 last:border-b-0;
+  }
+  
+  .nav-mobile-trigger {
+    @apply w-full flex items-center justify-between px-4 py-3 text-left text-primary-100 hover:text-white hover:bg-secondary-700 transition-colors duration-200;
+  }
+  
+  .nav-mobile-icon {
+    @apply w-5 h-5 transition-transform duration-200;
+  }
+  
+  .nav-mobile-submenu {
+    @apply bg-secondary-900;
+  }
+  
+  .nav-mobile-link {
+    @apply block px-6 py-3 text-sm text-primary-200 hover:text-white hover:bg-secondary-700 transition-colors duration-200;
+  }
+  
+  /* Card Components */
+  .card {
+    @apply bg-white rounded-lg shadow-md overflow-hidden transition-shadow duration-300 hover:shadow-lg;
+  }
+  
+  .card-offense {
+    @apply card border-l-4 border-offense-500;
+  }
+  
+  .card-defense {
+    @apply card border-l-4 border-defense-500;
+  }
+  
+  .card-teaching {
+    @apply card border-l-4 border-teaching-500;
+  }
+  
+  .card-print {
+    @apply card border-l-4 border-print-500;
+  }
+  
+  .card-header {
+    @apply px-6 py-4 border-b border-gray-100;
+  }
+  
+  .card-body {
+    @apply px-6 py-4;
+  }
+  
+  .card-title {
+    @apply text-xl font-semibold text-secondary-800 mb-2;
+  }
+  
+  .card-subtitle {
+    @apply text-sm font-medium text-gray-500 uppercase tracking-wide mb-3;
+  }
+  
+  /* Alert Components */
+  .alert {
+    @apply p-4 rounded-lg border-l-4 mb-6;
+  }
+  
+  .alert-success {
+    @apply alert bg-defense-50 border-defense-500 text-defense-800;
+  }
+  
+  .alert-warning {
+    @apply alert bg-teaching-50 border-teaching-500 text-teaching-800;
+  }
+  
+  .alert-danger {
+    @apply alert bg-offense-50 border-offense-500 text-offense-800;
+  }
+  
+  .alert-info {
+    @apply alert bg-primary-50 border-primary-500 text-primary-800;
+  }
+  
+  /* Button Components */
+  .btn {
+    @apply px-4 py-2 rounded-md font-medium transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2;
+  }
+  
+  .btn-primary {
+    @apply btn bg-primary-500 text-white hover:bg-primary-600 focus:ring-primary-500;
+  }
+  
+  .btn-offense {
+    @apply btn bg-offense-500 text-white hover:bg-offense-600 focus:ring-offense-500;
+  }
+  
+  .btn-defense {
+    @apply btn bg-defense-500 text-white hover:bg-defense-600 focus:ring-defense-500;
+  }
+  
+  .btn-teaching {
+    @apply btn bg-teaching-500 text-white hover:bg-teaching-600 focus:ring-teaching-500;
+  }
+  
+  .btn-print {
+    @apply btn bg-print-500 text-white hover:bg-print-600 focus:ring-print-500;
+  }
+  
+  /* Grid Layouts */
+  .cards-grid {
+    @apply grid gap-6 grid-cols-1 md:grid-cols-2 lg:grid-cols-3;
+  }
+  
+  /* Content Areas */
+  .content {
+    @apply max-w-none;
+  }
+  
+  .content-section {
+    @apply mb-12;
+  }
+  
+  /* Coaching Points */
+  .coaching-points {
+    @apply bg-gray-50 rounded-lg p-6 mb-6;
+  }
+  
+  .coaching-points h4 {
+    @apply text-lg font-semibold text-secondary-800 mb-3 border-b border-gray-200 pb-2;
+  }
+  
+  .coaching-points ul {
+    @apply space-y-2;
+  }
+  
+  .coaching-points li {
+    @apply flex items-start space-x-2;
+  }
+  
+  .coaching-points li strong {
+    @apply font-semibold text-secondary-700;
+  }
+  
+  /* Diagrams */
+  .diagram {
+    @apply mx-auto my-8 max-w-full;
+  }
+  
+  .diagram svg {
+    @apply w-full h-auto;
+  }
+  
+  /* Footer */
+  .footer {
+    @apply bg-secondary-800 text-white py-8 mt-16;
+  }
+  
+  .footer p {
+    @apply text-secondary-200 text-center mb-0;
+  }
+}
+
+/* Print Styles */
+@layer utilities {
+  @media print {
+    .print\:text-black * {
+      color: black !important;
+    }
+    
+    .print\:bg-white * {
+      background: white !important;
+    }
+    
+    .print\:no-shadow {
+      box-shadow: none !important;
+    }
+    
+    .print\:border-black {
+      border-color: black !important;
+    }
+    
+    /* Print-specific typography */
+    .print\:text-xs {
+      font-size: 0.75rem !important;
+    }
+    
+    .print\:text-sm {
+      font-size: 0.875rem !important;
+    }
+    
+    .print\:leading-tight {
+      line-height: 1.25 !important;
+    }
+    
+    /* Print layout utilities */
+    .print\:break-before-page {
+      break-before: page !important;
+    }
+    
+    .print\:break-after-page {
+      break-after: page !important;
+    }
+    
+    .print\:break-inside-avoid {
+      break-inside: avoid !important;
+    }
+  }
+}

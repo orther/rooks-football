@@ -36,7 +36,19 @@
       "Bash(npm install:*)",
       "Bash(npx:*)",
       "mcp__playwright__browser_hover",
-      "mcp__playwright__browser_wait_for"
+      "mcp__playwright__browser_wait_for",
+      "Bash(git checkout:*)",
+      "Bash(npm run build-css-prod:*)",
+      "Bash(bun install:*)",
+      "Bash(bun run:*)",
+      "Bash(bun test:*)",
+      "Bash(bun:*)",
+      "WebFetch(domain:bun.sh)",
+      "Bash(mv:*)",
+      "Bash(curl:*)",
+      "mcp__playwright__browser_install",
+      "Bash(pkill:*)",
+      "Bash(true)"
     ],
     "deny": []
   }
