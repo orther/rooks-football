@@ -1,0 +1,346 @@
+/* ===================================================================
+   DAILY PRACTICE WORKSHEET UTILITY LIBRARY
+   A comprehensive CSS utility system for printable practice schedules
+   =================================================================== */
+
+/* ===================================================================
+   DESIGN TOKENS & CSS CUSTOM PROPERTIES
+   =================================================================== */
+
+:root {
+  /* Typography Scale - Based on 1.25 ratio for clear hierarchy */
+  --text-xs: 10px;
+  --text-sm: 11px; 
+  --text-base: 14px;
+  --text-lg: 16px;
+  --text-xl: 20px;
+  --text-2xl: 24px;
+
+  /* Line Heights - Optimized for print readability */
+  --leading-tight: 1.1;
+  --leading-snug: 1.25;
+  --leading-normal: 1.4;
+  --leading-relaxed: 1.5;
+
+  /* Spacing Scale - 8px base unit for consistent rhythm */
+  --space-1: 4px;   /* 0.5 base units */
+  --space-2: 8px;   /* 1 base unit */
+  --space-3: 12px;  /* 1.5 base units */
+  --space-4: 16px;  /* 2 base units */
+  --space-5: 20px;  /* 2.5 base units */
+  --space-6: 24px;  /* 3 base units */
+  --space-8: 32px;  /* 4 base units */
+  --space-12: 48px; /* 6 base units */
+
+  /* Color System - Semantic color palette */
+  --color-primary: #1a1a1a;
+  --color-secondary: #4a5568;
+  --color-muted: #718096;
+  --color-light: #e2e8f0;
+  --color-white: #ffffff;
+  --color-black: #000000;
+
+  /* Status Colors */
+  --color-success: #38a169;
+  --color-warning: #d69e2e;
+  --color-danger: #e53e3e;
+  --color-info: #3182ce;
+
+  /* Contact Level Colors */
+  --color-contact-none: #48bb78;    /* Green */
+  --color-contact-light: #ed8936;   /* Orange */
+  --color-contact-controlled: #e53e3e; /* Red */
+  --color-contact-game: #805ad5;    /* Purple */
+
+  /* Station Colors */
+  --color-station-a: #e53e3e;  /* Red */
+  --color-station-b: #3182ce;  /* Blue */  
+  --color-station-c: #38a169;  /* Green */
+
+  /* Background Tints */
+  --bg-gray-50: #f7fafc;
+  --bg-gray-100: #edf2f7;
+  --bg-yellow-50: #fffff0;
+  --bg-red-50: #fed7d7;
+  --bg-blue-50: #ebf8ff;
+
+  /* Borders & Shadows */
+  --border-width-1: 1px;
+  --border-width-2: 2px;
+  --border-width-3: 3px;
+  --border-radius-sm: 3px;
+  --border-radius: 6px;
+
+  /* Print Scale Factor - Adjusts sizing for print */
+  --print-scale: 1;
+}
+
+/* Print-specific design token adjustments */
+@media print {
+  :root {
+    --print-scale: 0.9;
+    --text-xs: calc(10px * var(--print-scale));
+    --text-sm: calc(11px * var(--print-scale));
+    --text-base: calc(14px * var(--print-scale));
+    --text-lg: calc(16px * var(--print-scale));
+    --text-xl: calc(20px * var(--print-scale));
+    --text-2xl: calc(24px * var(--print-scale));
+  }
+}
+
+/* ===================================================================
+   TYPOGRAPHY UTILITIES
+   =================================================================== */
+
+.text-xs { font-size: var(--text-xs); }
+.text-sm { font-size: var(--text-sm); }
+.text-base { font-size: var(--text-base); }
+.text-lg { font-size: var(--text-lg); }
+.text-xl { font-size: var(--text-xl); }
+.text-2xl { font-size: var(--text-2xl); }
+
+.leading-tight { line-height: var(--leading-tight); }
+.leading-snug { line-height: var(--leading-snug); }
+.leading-normal { line-height: var(--leading-normal); }
+.leading-relaxed { line-height: var(--leading-relaxed); }
+
+.font-normal { font-weight: 400; }
+.font-medium { font-weight: 500; }
+.font-semibold { font-weight: 600; }
+.font-bold { font-weight: 700; }
+
+.text-left { text-align: left; }
+.text-center { text-align: center; }
+.text-right { text-align: right; }
+
+.text-primary { color: var(--color-primary); }
+.text-secondary { color: var(--color-secondary); }
+.text-muted { color: var(--color-muted); }
+.text-success { color: var(--color-success); }
+.text-warning { color: var(--color-warning); }
+.text-danger { color: var(--color-danger); }
+.text-info { color: var(--color-info); }
+
+.uppercase { text-transform: uppercase; }
+.italic { font-style: italic; }
+
+/* ===================================================================
+   SPACING UTILITIES
+   =================================================================== */
+
+/* Margin utilities */
+.m-0 { margin: 0; }
+.m-1 { margin: var(--space-1); }
+.m-2 { margin: var(--space-2); }
+.m-3 { margin: var(--space-3); }
+.m-4 { margin: var(--space-4); }
+.m-6 { margin: var(--space-6); }
+
+.mt-0 { margin-top: 0; }
+.mt-1 { margin-top: var(--space-1); }
+.mt-2 { margin-top: var(--space-2); }
+.mt-3 { margin-top: var(--space-3); }
+.mt-4 { margin-top: var(--space-4); }
+.mt-6 { margin-top: var(--space-6); }
+
+.mb-0 { margin-bottom: 0; }
+.mb-1 { margin-bottom: var(--space-1); }
+.mb-2 { margin-bottom: var(--space-2); }
+.mb-3 { margin-bottom: var(--space-3); }
+.mb-4 { margin-bottom: var(--space-4); }
+.mb-6 { margin-bottom: var(--space-6); }
+
+.ml-0 { margin-left: 0; }
+.ml-1 { margin-left: var(--space-1); }
+.ml-2 { margin-left: var(--space-2); }
+.ml-3 { margin-left: var(--space-3); }
+.ml-4 { margin-left: var(--space-4); }
+.ml-6 { margin-left: var(--space-6); }
+
+.mr-0 { margin-right: 0; }
+.mr-1 { margin-right: var(--space-1); }
+.mr-2 { margin-right: var(--space-2); }
+.mr-3 { margin-right: var(--space-3); }
+.mr-4 { margin-right: var(--space-4); }
+.mr-6 { margin-right: var(--space-6); }
+
+/* Padding utilities */
+.p-0 { padding: 0; }
+.p-1 { padding: var(--space-1); }
+.p-2 { padding: var(--space-2); }
+.p-3 { padding: var(--space-3); }
+.p-4 { padding: var(--space-4); }
+.p-6 { padding: var(--space-6); }
+
+.pt-0 { padding-top: 0; }
+.pt-1 { padding-top: var(--space-1); }
+.pt-2 { padding-top: var(--space-2); }
+.pt-3 { padding-top: var(--space-3); }
+.pt-4 { padding-top: var(--space-4); }
+.pt-6 { padding-top: var(--space-6); }
+
+.pb-0 { padding-bottom: 0; }
+.pb-1 { padding-bottom: var(--space-1); }
+.pb-2 { padding-bottom: var(--space-2); }
+.pb-3 { padding-bottom: var(--space-3); }
+.pb-4 { padding-bottom: var(--space-4); }
+.pb-6 { padding-bottom: var(--space-6); }
+
+.pl-0 { padding-left: 0; }
+.pl-1 { padding-left: var(--space-1); }
+.pl-2 { padding-left: var(--space-2); }
+.pl-3 { padding-left: var(--space-3); }
+.pl-4 { padding-left: var(--space-4); }
+.pl-6 { padding-left: var(--space-6); }
+
+.pr-0 { padding-right: 0; }
+.pr-1 { padding-right: var(--space-1); }
+.pr-2 { padding-right: var(--space-2); }
+.pr-3 { padding-right: var(--space-3); }
+.pr-4 { padding-right: var(--space-4); }
+.pr-6 { padding-right: var(--space-6); }
+
+/* Vertical spacing between children */
+.space-y-1 > * + * { margin-top: var(--space-1); }
+.space-y-2 > * + * { margin-top: var(--space-2); }
+.space-y-3 > * + * { margin-top: var(--space-3); }
+.space-y-4 > * + * { margin-top: var(--space-4); }
+.space-y-6 > * + * { margin-top: var(--space-6); }
+
+/* ===================================================================
+   LAYOUT UTILITIES
+   =================================================================== */
+
+/* Display utilities */
+.block { display: block; }
+.inline-block { display: inline-block; }
+.inline { display: inline; }
+.flex { display: flex; }
+.grid { display: grid; }
+.hidden { display: none; }
+
+/* Flex utilities */
+.flex-row { flex-direction: row; }
+.flex-col { flex-direction: column; }
+.flex-wrap { flex-wrap: wrap; }
+.items-start { align-items: flex-start; }
+.items-center { align-items: center; }
+.items-end { align-items: flex-end; }
+.justify-start { justify-content: flex-start; }
+.justify-center { justify-content: center; }
+.justify-between { justify-content: space-between; }
+.justify-end { justify-content: flex-end; }
+
+.flex-1 { flex: 1; }
+.flex-2 { flex: 2; }
+.flex-none { flex: none; }
+
+/* Grid utilities */
+.grid-cols-1 { grid-template-columns: repeat(1, 1fr); }
+.grid-cols-2 { grid-template-columns: repeat(2, 1fr); }
+.grid-cols-3 { grid-template-columns: repeat(3, 1fr); }
+.grid-cols-time { grid-template-columns: 80px 1fr; }
+.gap-2 { gap: var(--space-2); }
+.gap-4 { gap: var(--space-4); }
+
+/* Width and height utilities */
+.w-full { width: 100%; }
+.w-auto { width: auto; }
+.h-full { height: 100%; }
+.h-auto { height: auto; }
+
+/* ===================================================================
+   BACKGROUND & BORDER UTILITIES
+   =================================================================== */
+
+/* Background colors */
+.bg-white { background-color: var(--color-white); }
+.bg-gray-50 { background-color: var(--bg-gray-50); }
+.bg-gray-100 { background-color: var(--bg-gray-100); }
+.bg-yellow-50 { background-color: var(--bg-yellow-50); }
+.bg-red-50 { background-color: var(--bg-red-50); }
+.bg-blue-50 { background-color: var(--bg-blue-50); }
+
+/* Border utilities */
+.border { border: var(--border-width-1) solid var(--color-light); }
+.border-2 { border: var(--border-width-2) solid var(--color-primary); }
+.border-b { border-bottom: var(--border-width-1) solid var(--color-light); }
+.border-b-2 { border-bottom: var(--border-width-2) solid var(--color-primary); }
+.border-l-2 { border-left: var(--border-width-2) solid var(--color-primary); }
+.border-l-3 { border-left: var(--border-width-3) solid var(--color-primary); }
+
+.border-station-a { border-left: var(--border-width-3) solid var(--color-station-a); }
+.border-station-b { border-left: var(--border-width-3) solid var(--color-station-b); }
+.border-station-c { border-left: var(--border-width-3) solid var(--color-station-c); }
+
+.border-success { border: var(--border-width-1) solid var(--color-success); }
+.border-warning { border: var(--border-width-1) solid var(--color-warning); }
+.border-danger { border: var(--border-width-1) solid var(--color-danger); }
+
+.rounded { border-radius: var(--border-radius); }
+.rounded-sm { border-radius: var(--border-radius-sm); }
+
+/* ===================================================================
+   PRINT UTILITIES
+   =================================================================== */
+
+/* Print visibility */
+.print-hidden { display: block; }
+.print-only { display: none; }
+
+@media print {
+  .print-hidden { display: none; }
+  .print-only { display: block; }
+  
+  /* Page break utilities */
+  .print-page-break-before { page-break-before: always; }
+  .print-page-break-after { page-break-after: always; }
+  .print-page-break-inside-avoid { page-break-inside: avoid; }
+  .print-page-break-after-avoid { page-break-after: avoid; }
+}
+
+/* ===================================================================
+   INDENTATION UTILITIES FOR HIERARCHICAL STRUCTURE
+   =================================================================== */
+
+.indent-0 { margin-left: 0; }
+.indent-1 { margin-left: var(--space-4); }
+.indent-2 { margin-left: var(--space-8); }
+.indent-3 { margin-left: calc(var(--space-8) + var(--space-4)); }
+
+.indent-border-1 { padding-left: var(--space-4); border-left: var(--border-width-2) solid var(--color-light); }
+.indent-border-2 { padding-left: var(--space-6); border-left: var(--border-width-1) solid var(--color-light); margin-left: var(--space-4); }
+
+/* ===================================================================
+   RESPONSIVE PRINT ADJUSTMENTS
+   =================================================================== */
+
+@media print {
+  /* Ensure consistent print output across browsers */
+  * {
+    -webkit-print-color-adjust: exact !important;
+    color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  /* Optimize for better paper utilization */
+  body {
+    font-family: Arial, sans-serif;
+    margin: 0.3in;
+    /* Removed max-width constraint to use full paper width */
+  }
+
+  /* Prevent page breaks in critical areas */
+  .keep-together {
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  /* Maintain hierarchy visual cues in print */
+  .border-l-3,
+  .border-station-a,
+  .border-station-b, 
+  .border-station-c {
+    border-left-width: calc(var(--border-width-3) * var(--print-scale)) !important;
+  }
+}
